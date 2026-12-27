@@ -2,6 +2,8 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
+> 本清单共收录 **84 个工具**，分为 12 个分类，每类 7 个。更新于 2026-12-28。
+
 ## 工具分类
 
 ### 1. 大语言模型与推理
@@ -11,13 +13,21 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Ollama | 本地运行大语言模型，一条命令拉取与运行模型 | MIT |
 | llama.cpp | 高效的 LLM 推理引擎，支持 CPU/GPU 与量化 | MIT |
 | vLLM | 高吞吐 LLM 推理与服务引擎 | Apache-2.0 |
+| SGLang | 高性能 LLM 推理框架，支持结构化生成 | Apache-2.0 |
+| TensorRT-LLM | NVIDIA GPU 上的 LLM 推理优化库 | Apache-2.0 |
+| GPT4All | 本地运行开源大模型的桌面应用与 SDK | MIT |
+| LocalAI | 本地自托管的 OpenAI 兼容 API 服务 | MIT |
 
 ### 2. 应用开发框架
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | LangChain | 构建 LLM 应用、链与智能体的开发框架 | MIT |
-| Transformers | 预训练模型加载、推理与微调 | Apache-2.0 |
+| LlamaIndex | 面向 RAG 的数据连接与索引框架 | MIT |
+| Haystack | 构建搜索、问答与 RAG 管线的框架 | Apache-2.0 |
+| Semantic Kernel | 微软的 LLM 应用编排 SDK | MIT |
+| CrewAI | 多智能体协作编排框架 | MIT |
+| AutoGen | 多智能体对话与协作框架 | MIT（代码） |
 | Dify | LLM 应用开发平台，含工作流与知识库 | Apache-2.0（附附加条件，见上游） |
 
 ### 3. 深度学习与机器学习
@@ -26,42 +36,132 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | --- | --- | --- |
 | PyTorch | 深度学习框架，训练与部署 | BSD-3-Clause |
 | TensorFlow | 机器学习平台 | Apache-2.0 |
+| JAX | 高性能数值计算与自动微分库 | Apache-2.0 |
+| Keras | 高层神经网络 API | Apache-2.0 |
 | scikit-learn | 传统机器学习算法库 | BSD-3-Clause |
-| ONNX | 模型交换格式与运行时生态 | Apache-2.0 |
+| XGBoost | 梯度提升树算法库 | Apache-2.0 |
+| LightGBM | 高效梯度提升框架 | MIT |
 
-### 4. 图像生成与视觉
+### 4. 模型库与微调
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Transformers | 预训练模型加载、推理与微调 | Apache-2.0 |
+| PEFT | LoRA 等参数高效微调方法库 | Apache-2.0 |
+| TRL | RLHF、DPO 等后训练工具库 | Apache-2.0 |
+| Axolotl | 大模型微调工具，配置驱动 | Apache-2.0 |
+| LLaMA-Factory | 统一的大模型微调框架与 Web UI | Apache-2.0 |
+| Unsloth | 加速大模型微调并降低显存占用 | Apache-2.0 |
+| Diffusers | 扩散模型推理与训练库 | Apache-2.0 |
+
+### 5. 图像生成与视觉
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | ComfyUI | 节点式扩散模型工作流界面 | GPL-3.0 |
 | Stable Diffusion WebUI | 文生图 Web 界面 | AGPL-3.0 |
+| InvokeAI | 扩散模型创作工作台 | Apache-2.0 |
+| Fooocus | 简化参数的文生图界面 | GPL-3.0 |
 | OpenCV | 计算机视觉库 | Apache-2.0 |
+| Ultralytics | YOLO 目标检测与分割框架 | AGPL-3.0 |
+| SAM 2 | 图像与视频通用分割模型 | Apache-2.0 |
 
-### 5. 语音与多模态
+### 6. 语音与多模态
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | Whisper | 语音识别（ASR） | MIT |
+| faster-whisper | 基于 CTranslate2 的快速 Whisper 推理 | MIT |
+| Coqui TTS | 语音合成（TTS）工具库 | MPL-2.0 |
+| Kokoro | 轻量级语音合成模型与推理库 | Apache-2.0 |
+| Bark | 生成式文本转语音模型 | MIT |
+| RVC | 检索式语音转换（变声）Web UI | MIT |
+| FunASR | 中文语音识别与语音处理工具包 | MIT |
 
-### 6. MLOps 与实验管理
+### 7. 向量数据库与检索
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Milvus | 云原生向量数据库 | Apache-2.0 |
+| Qdrant | 向量相似度搜索数据库 | Apache-2.0 |
+| Weaviate | 向量数据库，支持混合检索 | BSD-3-Clause |
+| Chroma | 面向 LLM 应用的嵌入数据库 | Apache-2.0 |
+| pgvector | PostgreSQL 向量检索扩展 | PostgreSQL License |
+| FAISS | 高效向量相似度搜索库 | MIT |
+| LanceDB | 嵌入式向量数据库 | Apache-2.0 |
+
+### 8. MLOps 与实验管理
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | MLflow | 实验跟踪、模型管理与部署 | Apache-2.0 |
+| DVC | 数据与模型版本控制 | Apache-2.0 |
+| Kubeflow | Kubernetes 上的机器学习平台 | Apache-2.0 |
+| Apache Airflow | 工作流调度与编排 | Apache-2.0 |
+| Prefect | 数据与 ML 工作流编排 | Apache-2.0 |
+| ZenML | MLOps 管线框架 | Apache-2.0 |
+| BentoML | 模型打包与在线服务框架 | Apache-2.0 |
+
+### 9. 数据处理与标注
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| pandas | 表格数据处理与分析库 | BSD-3-Clause |
+| Polars | 高性能 DataFrame 库 | MIT |
+| DuckDB | 嵌入式分析型数据库 | MIT |
+| Label Studio | 多类型数据标注平台 | Apache-2.0 |
+| CVAT | 计算机视觉数据标注工具 | MIT |
+| Argilla | 数据集构建与人工反馈平台 | Apache-2.0 |
+| Datasets | 数据集加载与处理库 | Apache-2.0 |
+
+### 10. AI 编程助手
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Continue | 开源 AI 代码助手（IDE 插件） | Apache-2.0 |
+| Aider | 终端中的 AI 结对编程工具 | Apache-2.0 |
+| OpenHands | 自主软件开发智能体平台 | MIT |
+| Cline | VS Code 中的自主编程智能体 | Apache-2.0 |
+| Roo Code | VS Code AI 编程智能体插件 | Apache-2.0 |
+| Tabby | 自托管 AI 代码补全服务 | Apache-2.0 |
+| GPT Engineer | 由提示生成代码库的工具 | MIT |
+
+### 11. 智能体与工作流
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LangGraph | 有状态智能体工作流编排 | MIT |
+| n8n | 工作流自动化平台 | Sustainable Use License（源码可用，非 OSI 开源） |
+| Flowise | 可视化构建 LLM 流程与智能体 | Apache-2.0 |
+| Langflow | 可视化构建 AI 应用与智能体 | MIT |
+| MetaGPT | 多智能体软件开发框架 | MIT |
+| AgentScope | 多智能体应用开发框架 | Apache-2.0 |
+| OpenAI Agents SDK | 构建智能体与多智能体交接的 SDK | MIT |
+
+### 12. 模型部署与服务
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ONNX | 模型交换格式与运行时生态 | Apache-2.0 |
+| Triton Inference Server | 多框架模型推理服务 | BSD-3-Clause |
+| TorchServe | PyTorch 模型服务框架 | Apache-2.0 |
+| Ray | 分布式计算与 Ray Serve 模型服务 | Apache-2.0 |
+| KServe | Kubernetes 模型推理平台 | Apache-2.0 |
+| Text Generation Inference | Hugging Face 大模型推理服务 | Apache-2.0 |
+| Xinference | 分布式模型推理与服务平台 | Apache-2.0 |
 
 ## 许可证说明
 
 - **MIT**：宽松许可证，可自由使用、修改与商用，需保留版权与许可声明。
 - **Apache-2.0**：宽松许可证，可商用，需保留声明并标注修改，含专利授权条款。
 - **BSD-3-Clause**：宽松许可证，可商用，不得借原作者名义背书推广。
+- **MPL-2.0**：弱 copyleft 许可证，修改过的文件需以 MPL-2.0 开源，可与专有代码组合。
+- **PostgreSQL License**：宽松许可证，类似 MIT/BSD，可自由使用与商用。
 - **GPL-3.0 / AGPL-3.0**：强 copyleft 许可证，分发衍生作品（AGPL 还包括通过网络提供服务）时通常需以相同许可证开源。
+- **Sustainable Use License**：源码可用许可证，并非 OSI 认定的开源许可证，使用范围受上游条款限制。
 - **模型权重许可证**：代码许可证不等于模型权重许可证。许多模型另有使用限制，下载与商用前请单独核查模型卡与权重条款。
 - 本清单的许可证标注仅供选型参考，不构成法律意见；以各上游仓库最新 LICENSE 为准。
 
-## 本仓库许可证
+## 参与贡献
 
-本仓库内容采用 MIT License 发布，见 LICENSE 文件。
-
-## 贡献
-
-欢迎通过 Issue 或 Pull Request 补充工具：请注明分类、用途与上游许可证，并附官方仓库链接。
+欢迎通过 Issue 或 Pull Request 推荐工具。新增条目请注明工具名称、官方仓库链接、中文用途说明与上游许可证，并确保工具仍在维护。
