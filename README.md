@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **840 个工具**，分为 120 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **882 个工具**，分为 126 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1447,6 +1447,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | WildFly | Java 应用服务器 | LGPL-2.1 |
 | Eclipse GlassFish | Jakarta EE 应用服务器 | EPL-2.0 / GPL-2.0 |
 | Lighttpd | 轻量 Web 服务器 | BSD-3-Clause |
+
+### 121. 容器镜像与注册表
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Harbor | 云原生容器镜像注册表 | Apache-2.0 |
+| Quay | 容器镜像注册表 | Apache-2.0 |
+| Distribution | OCI 镜像分发与注册表实现 | Apache-2.0 |
+| BuildKit | 高效的容器镜像构建工具包 | Apache-2.0 |
+| Kaniko | 在 Kubernetes 中构建镜像的工具 | Apache-2.0 |
+| Buildah | OCI 容器镜像构建工具 | Apache-2.0 |
+| Skopeo | 容器镜像复制与检查工具 | Apache-2.0 |
+
+### 122. 服务发现与配置中心
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Nacos | 服务发现与配置管理平台 | Apache-2.0 |
+| Apollo | 分布式配置中心 | Apache-2.0 |
+| Eureka | 服务发现组件 | Apache-2.0 |
+| Apache ZooKeeper | 分布式协调服务 | Apache-2.0 |
+| CoreDNS | 云原生 DNS 服务器 | Apache-2.0 |
+| Spring Cloud Config | 分布式配置服务 | Apache-2.0 |
+| Polaris | 服务发现与治理平台 | Apache-2.0 |
+
+### 123. 限流熔断与系统韧性
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Resilience4j | Java 容错库 | Apache-2.0 |
+| Sentinel | 流量控制与熔断组件 | Apache-2.0 |
+| Hystrix | 延迟与容错库 | Apache-2.0 |
+| Polly | .NET 弹性与瞬时故障处理库 | BSD-3-Clause |
+| Failsafe | Java 故障处理库 | Apache-2.0 |
+| go-resiliency | Go 弹性模式库 | MIT |
+| Bucket4j | Java 令牌桶限流库 | Apache-2.0 |
+
+### 124. 分布式事务与数据库中间件
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Seata | 分布式事务解决方案 | Apache-2.0 |
+| DTM | 分布式事务管理器 | MIT |
+| Apache ShardingSphere | 分布式数据库中间件 | Apache-2.0 |
+| Vitess | MySQL 集群扩展系统 | Apache-2.0 |
+| TiDB | 分布式 SQL 数据库 | Apache-2.0 |
+| CockroachDB | 分布式 SQL 数据库 | BSL-1.1（源码可用） |
+| YugabyteDB | 分布式 SQL 数据库 | Apache-2.0 |
+
+### 125. 规则引擎与流程引擎
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Drools | 业务规则管理系统 | Apache-2.0 |
+| Easy Rules | 简单的 Java 规则引擎 | MIT |
+| Flowable | 业务流程引擎 | Apache-2.0 |
+| Camunda | 流程自动化平台 | Apache-2.0 |
+| Activiti | 工作流引擎 | Apache-2.0 |
+| jBPM | 业务流程管理套件 | Apache-2.0 |
+| LiteFlow | 轻量规则引擎框架 | Apache-2.0 |
+
+### 126. 网络爬虫框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Scrapy | Python 网络爬虫框架 | BSD-3-Clause |
+| Colly | Go 爬虫框架 | Apache-2.0 |
+| Apache Nutch | 可扩展的网络爬虫 | Apache-2.0 |
+| Heritrix | 网络归档爬虫 | AGPL-3.0 |
+| StormCrawler | 分布式爬虫框架 | Apache-2.0 |
+| WebMagic | Java 爬虫框架 | Apache-2.0 |
+| Apache ManifoldCF | 内容连接框架 | Apache-2.0 |
 
 ## 许可证说明
 
