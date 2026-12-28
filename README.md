@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **4200 个工具**，分为 600 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **4242 个工具**，分为 606 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3025,7 +3025,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | AutoDock Vina | 分子对接程序 | Apache-2.0 |
-| GNINA | 深度学习分子对接工具 | Apache-2.0 |
+| EquiBind | 等变图分子对接模型 | MIT |
 | DiffDock | 扩散模型分子对接工具 | MIT |
 | Pocket2Mol | 口袋条件分子生成模型 | MIT |
 | REINVENT | 分子生成强化学习框架 | Apache-2.0 |
@@ -7207,6 +7207,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | SSI-DDI | 子结构相互作用预测 | MIT |
 | MDF-SA-DDI | 多模态药物相互作用预测 | MIT |
 | DeepPDDs | 药物组合预测模型 | MIT |
+
+### 601. 蛋白质配体对接补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GNINA | 深度学习分子对接工具 | Apache-2.0 |
+| TankBind | 盲对接预测模型 | MIT |
+| Uni-Mol | 分子三维预训练模型 | MIT |
+| KarmaDock | 快速分子对接模型 | MIT |
+| DSDP | 扩散式分子对接模型 | MIT |
+| SurfDock | 表面扩散对接模型 | MIT |
+| DiffBindFR | 柔性受体对接模型 | MIT |
+
+### 602. 分子生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MolDQN | 深度强化学习分子优化 | MIT |
+| HierVAE | 层次分子生成模型 | MIT |
+| MOSES | 分子生成基准平台 | MIT |
+| GraphAF | 自回归流分子生成 | MIT |
+| GCPN | 图卷积策略分子生成 | MIT |
+| MolGAN | 生成对抗分子模型 | MIT |
+| JT-VAE | 连接树变分自编码器 | MIT |
+
+### 603. 逆合成规划工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AiZynthFinder | 逆合成路线规划工具 | MIT |
+| ASKCOS | 合成规划辅助系统 | MIT |
+| Retro* | 神经符号逆合成规划 | MIT |
+| GraphRetro | 图神经逆合成模型 | MIT |
+| LocalRetro | 局部反应模板逆合成 | MIT |
+| RetroXpert | 逆合成预测模型 | MIT |
+| Syntheseus | 合成规划基准库 | MIT |
+
+### 604. 化学反应预测工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Molecular Transformer | 反应预测变换器 | MIT |
+| Graph2SMILES | 图到 SMILES 反应预测 | MIT |
+| MEGAN | 图编辑反应预测模型 | MIT |
+| RetroSim | 相似性逆合成预测 | MIT |
+| NeuralSym | 神经符号反应预测 | MIT |
+| ReactionT5 | 反应预测语言模型 | MIT |
+| Chemformer | 化学反应预训练模型 | MIT |
+
+### 605. 材料性质预测补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CGCNN | 晶体图卷积神经网络 | MIT |
+| MEGNet | 图网络材料性质预测 | BSD-3-Clause |
+| SchNet | 连续滤波分子模型 | MIT |
+| DimeNet | 方向消息传递网络 | MIT |
+| GemNet | 几何消息传递网络 | MIT |
+| ALIGNN | 原子线图神经网络 | MIT |
+| CrabNet | 成分注意力材料预测 | MIT |
+
+### 606. 晶体结构生成工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CDVAE | 晶体扩散变分自编码器 | MIT |
+| DiffCSP | 晶体结构扩散生成 | MIT |
+| MatterGen | 无机材料生成模型 | MIT |
+| WyCryst | Wyckoff 晶体生成模型 | MIT |
+| CrystalFormer | 晶体结构变换器模型 | MIT |
+| FlowMM | 流匹配晶体生成模型 | MIT |
+| SymmCD | 对称感知晶体扩散模型 | MIT |
 
 ## 许可证说明
 
