@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **294 个工具**，分为 42 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **336 个工具**，分为 48 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -509,6 +509,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | pygame | Python 游戏开发库 | LGPL-2.1 |
 | Ren'Py | 视觉小说与叙事游戏引擎 | MIT |
 | Ink | 交互叙事脚本语言与运行时 | MIT |
+
+### 43. 移动与桌面智能体
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Lusor | 云端真机 iPhone/Android 机群，面向移动智能体的技能与 MCP 服务 | MIT（部分组件 AGPL-3.0/BSD-3-Clause，见上游） |
+| Appium | 跨平台移动应用自动化测试框架 | Apache-2.0 |
+| Maestro | 声明式移动与 Web UI 自动化测试工具 | Apache-2.0 |
+| Midscene | 基于视觉模型的 UI 自动化与智能体操作框架 | MIT |
+| OSWorld | 桌面操作系统多模态智能体基准与环境 | Apache-2.0 |
+| AndroidWorld | Android 智能体任务基准与环境 | Apache-2.0 |
+| scrcpy | Android 设备屏幕镜像与键鼠控制工具 | Apache-2.0 | 
+
+### 44. 编程智能体界面与终端
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Pi Web | pi 编程智能体的本地 Web 界面，支持会话续聊与分支 | MIT |
+| OpenCode | 终端 AI 编程智能体 | MIT |
+| Codex CLI | OpenAI 的终端编程智能体 | Apache-2.0 |
+| Gemini CLI | Google 的终端 AI 编程助手 | Apache-2.0 |
+| Goose | 本地可扩展的 AI 编程智能体 | Apache-2.0 |
+| SWE-agent | 面向软件工程任务的智能体框架 | MIT |
+| mini-SWE-agent | 极简的软件工程智能体实现 | MIT | 
+
+### 45. 游戏素材与互动创作
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| agent-sprite-forge | 智能体技能：由参考图生成 2D 游戏角色、动作、地图与可玩游戏 | MIT |
+| LDtk | 2D 关卡编辑器，导出 JSON | MIT |
+| Tiled | 通用 2D 地图编辑器 | GPL-2.0/BSD-2-Clause（双许可，见上游） |
+| Phaser | HTML5 2D 游戏开发框架 | MIT |
+| PixiJS | Web 2D 渲染引擎 | MIT |
+| three.js | Web 3D 渲染库 | MIT |
+| Krita | 数字绘画与逐帧动画软件 | GPL-3.0 | 
+
+### 46. 仿真与物理引擎
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NVIDIA Warp | GPU 加速的仿真与图形计算框架，支持自动微分 | Apache-2.0 |
+| Genesis | 通用物理仿真平台，面向机器人与具身智能 | Apache-2.0 |
+| PyBullet | Bullet 物理引擎的 Python 接口 | zlib |
+| ManiSkill | 机器人操作技能仿真与基准 | Apache-2.0 |
+| Brax | JAX 上的可微物理仿真引擎 | Apache-2.0 |
+| Drake | 机器人动力学与控制工具箱 | BSD-3-Clause |
+| SAPIEN | 机器人仿真平台，支持物理、渲染与传感器模拟 | Apache-2.0 | 
+
+### 47. 工作流调度与数据管道
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Dagster | 数据资产编排与管道平台 | Apache-2.0 |
+| Argo Workflows | Kubernetes 原生工作流引擎 | Apache-2.0 |
+| Temporal | 持久化工作流编排平台 | MIT |
+| Flyte | 机器学习与数据管道编排平台 | Apache-2.0 |
+| Kestra | 声明式数据与 AI 工作流编排平台 | Apache-2.0 |
+| Luigi | Spotify 开源的批处理管道框架 | Apache-2.0 |
+| dbt Core | 数据仓库中的 SQL 转换与建模工具 | Apache-2.0 | 
+
+### 48. 实时音视频与流媒体
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LiveKit | 实时音视频基础设施与智能体框架 | Apache-2.0 |
+| mediasoup | WebRTC SFU 媒体服务器库 | ISC |
+| Janus | 通用 WebRTC 服务器 | GPL-3.0 |
+| coturn | TURN/STUN 服务器 | BSD-3-Clause |
+| SRS | 实时流媒体服务器，支持 RTMP/WebRTC 等协议 | MIT |
+| OBS Studio | 直播与录屏软件 | GPL-2.0 |
+| GStreamer | 多媒体管线框架 | LGPL-2.1 | 
 
 ## 许可证说明
 
