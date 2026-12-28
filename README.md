@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1512 个工具**，分为 216 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1554 个工具**，分为 222 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2599,6 +2599,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | OneTrainer | 扩散模型训练工具 | Apache-2.0 |
 | SimpleTuner | 扩散模型微调工具 | GPL-3.0 |
 | ai-toolkit | 扩散模型训练工具包 | MIT |
+
+### 217. 视频理解模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Video-LLaVA | 视频多模态模型 | Apache-2.0 |
+| LLaVA-NeXT-Video | 视频理解模型 | Apache-2.0 |
+| InternVideo | 视频理解模型 | MIT |
+| VideoChat | 视频对话模型 | Apache-2.0 |
+| TimeChat | 时间感知视频对话模型 | Apache-2.0 |
+| PLLaVA | 视频理解模型 | Apache-2.0 |
+| VTimeLLM | 视频时间定位模型 | Apache-2.0 |
+
+### 218. 音频理解与生成补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Qwen2-Audio | 音频理解模型 | Apache-2.0 |
+| SALMONN | 音频语言模型 | MIT |
+| AudioGPT | 音频生成与理解系统 | MIT |
+| Stable Audio Tools | 音频生成工具 | MIT |
+| AudioLDM | 文本到音频生成模型 | MIT |
+| Tango | 文本到音频生成模型 | MIT |
+| Make-An-Audio | 文本到音频生成模型 | Apache-2.0 |
+
+### 219. 代码生成模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| StarCoder | 代码生成模型 | BigCode OpenRAIL-M（源码可用） |
+| Code Llama | 代码生成模型 | Llama Community License（源码可用） |
+| DeepSeek-Coder | 代码生成模型 | MIT |
+| Qwen2.5-Coder | 代码生成模型 | Apache-2.0 |
+| Magicoder | 代码生成模型 | MIT |
+| WizardCoder | 代码生成模型 | Apache-2.0 |
+| OpenCoder | 代码生成模型 | Apache-2.0 |
+
+### 220. 数学与推理模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DeepSeek-Math | 数学推理模型 | MIT |
+| Qwen2.5-Math | 数学推理模型 | Apache-2.0 |
+| InternLM2-Math | 数学推理模型 | Apache-2.0 |
+| MathCoder | 数学代码推理模型 | MIT |
+| ToRA | 工具集成推理模型 | MIT |
+| MAmmoTH | 数学推理模型 | Apache-2.0 |
+| OpenMathInstruct | 数学指令数据集工具 | CC-BY-4.0 |
+
+### 221. 多模态文档理解
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Nougat | 学术文档 OCR 模型 | MIT |
+| Donut | 文档理解模型 | MIT |
+| Pix2Struct | 截图到结构化文本模型 | Apache-2.0 |
+| LayoutLMv3 | 文档版面理解模型 | CC-BY-NC-SA-4.0 |
+| UDOP | 通用文档处理模型 | MIT |
+| mPLUG-DocOwl | 文档多模态模型 | Apache-2.0 |
+| TextMonkey | 文档多模态模型 | Apache-2.0 |
+
+### 222. 具身智能与 VLA 模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenVLA | 视觉语言动作模型 | MIT |
+| Octo | 机器人策略模型 | MIT |
+| openpi | 机器人基础模型工具 | Apache-2.0 |
+| Isaac GR00T | 人形机器人基础模型 | NVIDIA Open Model License（源码可用） |
+| RDT-1B | 机器人扩散模型 | MIT |
+| CogACT | 认知动作模型 | MIT |
+| RoboMamba | 机器人多模态模型 | Apache-2.0 |
 
 ## 许可证说明
 
