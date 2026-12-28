@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3444 个工具**，分为 492 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3486 个工具**，分为 498 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5911,6 +5911,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | OPT | 开放预训练模型 | 源码可用 |
 | Pythia | 语言模型套件 | Apache-2.0 |
 | MPT | 语言模型 | Apache-2.0 |
+
+### 493. 机器翻译模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| mBART | 多语言翻译模型 | MIT |
+| M2M-100 | 多语言翻译模型 | MIT |
+| MarianMT | 机器翻译模型 | MIT |
+| SMaLL-100 | 多语言翻译模型 | MIT |
+| TowerLLM | 翻译大模型 | 源码可用 |
+| ALMA | 翻译大模型 | Apache-2.0 |
+| DeltaLM | 多语言翻译模型 | MIT |
+
+### 494. 语法纠错与改写工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GECToR | 语法纠错模型 | MIT |
+| Gramformer | 语法纠错工具 | Apache-2.0 |
+| ERRANT | 语法纠错评测工具 | MIT |
+| CoEdIT | 文本编辑模型 | MIT |
+| DIPPER | 文本改写模型 | MIT |
+| ParaNMT | 改写模型 | MIT |
+| T5-GEC | 语法纠错模型 | MIT |
+
+### 495. 对话生成模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DialoGPT | 对话生成模型 | MIT |
+| BlenderBot | 对话生成模型 | MIT |
+| GODEL | 目标导向对话模型 | MIT |
+| PLATO | 对话生成模型 | Apache-2.0 |
+| CDial-GPT | 中文对话模型 | MIT |
+| EVA (对话) | 中文对话模型 | MIT |
+| COSMO | 对话生成模型 | MIT |
+
+### 496. 指令跟随模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Flan-T5 | 指令微调模型 | Apache-2.0 |
+| Tk-Instruct | 指令微调模型 | Apache-2.0 |
+| Vicuna | 指令跟随大模型 | 源码可用 |
+| WizardLM | 指令跟随大模型 | 源码可用 |
+| OpenHermes | 指令跟随大模型 | Apache-2.0 |
+| Zephyr-7B | 指令跟随大模型 | MIT |
+| Starling | 指令跟随大模型 | 源码可用 |
+
+### 497. 长文本语言模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LongChat | 长文本对话模型 | Apache-2.0 |
+| LongAlpaca | 长文本指令模型 | Apache-2.0 |
+| Yarn-Llama | 长文本语言模型 | Llama Community License |
+| LongWriter | 长文本生成模型 | Apache-2.0 |
+| Gradient Long | 长文本语言模型 | Apache-2.0 |
+| MiniCPM Long | 长文本语言模型 | Apache-2.0 |
+| ChatGLM3-6B-32K | 长文本对话模型 | 源码可用 |
+
+### 498. 多语言大模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Aya | 多语言大模型 | CC-BY-NC |
+| BLOOMZ | 多语言指令模型 | BigScience RAIL |
+| mT5 | 多语言文本模型 | Apache-2.0 |
+| XGLM | 多语言语言模型 | MIT |
+| PolyLM | 多语言语言模型 | MIT |
+| SeaLLM | 东南亚多语言大模型 | 源码可用 |
+| EuroLLM | 欧洲多语言大模型 | Apache-2.0 |
 
 ## 许可证说明
 
