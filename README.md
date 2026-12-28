@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1554 个工具**，分为 222 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1596 个工具**，分为 228 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2671,6 +2671,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | RDT-1B | 机器人扩散模型 | MIT |
 | CogACT | 认知动作模型 | MIT |
 | RoboMamba | 机器人多模态模型 | Apache-2.0 |
+
+### 223. 医疗 AI 模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| BioGPT | 生物医学语言模型 | MIT |
+| BioBERT | 生物医学预训练模型 | Apache-2.0 |
+| ClinicalBERT | 临床文本预训练模型 | MIT |
+| LLaVA-Med | 医疗多模态模型 | Apache-2.0 |
+| HuatuoGPT | 中文医疗大模型 | Apache-2.0 |
+| DoctorGLM | 中文医疗对话模型 | Apache-2.0 |
+| OpenBioLLM | 生物医学大模型 | Apache-2.0 |
+
+### 224. 金融 AI 模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FinGPT | 金融大语言模型 | MIT |
+| FinBERT | 金融情感分析模型 | Apache-2.0 |
+| FinRL | 金融强化学习框架 | MIT |
+| FinNLP | 金融自然语言处理工具 | MIT |
+| PIXIU | 金融大模型与基准 | MIT |
+| FinanceBench | 金融问答基准工具 | MIT |
+| FinMA | 金融大模型 | Apache-2.0 |
+
+### 225. 法律 AI 模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ChatLaw | 中文法律大模型 | Apache-2.0 |
+| LawGPT | 中文法律大模型 | Apache-2.0 |
+| DISC-LawLLM | 法律大模型 | Apache-2.0 |
+| LexiLaw | 中文法律大模型 | Apache-2.0 |
+| SaulLM | 法律语言模型 | Apache-2.0 |
+| Lawyer LLaMA | 法律大模型 | Apache-2.0 |
+| Legal-BERT | 法律预训练模型 | CC-BY-4.0 |
+
+### 226. 教育 AI 模型工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| EduChat | 教育对话模型 | Apache-2.0 |
+| SocraticLM | 苏格拉底式教学模型 | Apache-2.0 |
+| MathTutor | 数学辅导模型 | MIT |
+| DeepTutor | 智能辅导系统 | Apache-2.0 |
+| Tutor-GPT | 辅导智能体工具 | MIT |
+| SchoolGPT | 教育问答模型 | MIT |
+| OpenTutorAI | 开源辅导系统 | MIT |
+
+### 227. 农业 AI 工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FarmVibes.AI | 农业 AI 工具集 | MIT |
+| PlantVillage | 植物病害数据集与模型 | CC-BY-4.0 |
+| DeepWeeds | 杂草识别数据集与模型 | Apache-2.0 |
+| AgML | 农业机器学习工具 | Apache-2.0 |
+| OpenAg | 开放农业技术平台 | MIT |
+| CropDeep | 作物识别模型工具 | Apache-2.0 |
+| AgriGPT | 农业大模型 | Apache-2.0 |
+
+### 228. 气候与天气预报 AI
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ClimaX | 气候基础模型 | MIT |
+| GraphCast | 天气预报模型 | Apache-2.0 |
+| Pangu-Weather | 天气预报模型 | BSD-3-Clause |
+| FourCastNet | 天气预报模型 | MIT |
+| Aurora | 地球系统基础模型 | MIT |
+| WeatherBench | 天气预报基准工具 | Apache-2.0 |
+| NeuralGCM | 神经大气环流模型 | Apache-2.0 |
 
 ## 许可证说明
 
