@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3276 个工具**，分为 468 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3318 个工具**，分为 474 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2546,9 +2546,9 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | --- | --- | --- |
 | Mask2Former | 通用图像分割模型 | MIT |
 | DETR | Transformer 目标检测 | Apache-2.0 |
-| RT-DETR | 实时目标检测模型 | Apache-2.0 |
+| YOLOv9 | 实时目标检测模型 | GPL-3.0 |
 | EfficientDet | 高效目标检测模型 | Apache-2.0 |
-| CenterNet | 目标检测模型 | MIT |
+| RetinaNet | 目标检测模型 | MIT |
 | YOLOv10 | 实时目标检测模型 | AGPL-3.0 |
 | RF-DETR | 实时检测 Transformer | Apache-2.0 |
 
@@ -2658,7 +2658,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | LayoutLMv3 | 文档版面理解模型 | CC-BY-NC-SA-4.0 |
 | UDOP | 通用文档处理模型 | MIT |
 | mPLUG-DocOwl | 文档多模态模型 | Apache-2.0 |
-| TextMonkey | 文档多模态模型 | Apache-2.0 |
+| MonkeyOCR | 文档解析模型 | Apache-2.0 |
 
 ### 222. 具身智能与 VLA 模型
 
@@ -5623,6 +5623,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ALBERT | 轻量语言理解模型 | Apache-2.0 |
 | XLNet | 语言理解预训练模型 | Apache-2.0 |
 | T5 | 文本到文本预训练模型 | Apache-2.0 |
+
+### 469. 目标检测模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| YOLOv9 | 实时目标检测模型 | GPL-3.0 |
+| YOLOX | 目标检测模型 | Apache-2.0 |
+| DINO (检测) | 目标检测模型 | Apache-2.0 |
+| YOLO-NAS | 目标检测模型 | 源码可用 |
+| PP-YOLOE | 目标检测模型 | Apache-2.0 |
+| Faster R-CNN | 目标检测模型 | MIT |
+| RetinaNet | 目标检测模型 | MIT |
+
+### 470. 图像分割模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DeepLabV3+ | 语义分割模型 | Apache-2.0 |
+| U-Net | 图像分割模型 | MIT |
+| Mask R-CNN | 实例分割模型 | MIT |
+| SegFormer | 语义分割模型 | 源码可用 |
+| HRNet | 语义分割模型 | MIT |
+| PSPNet | 语义分割模型 | MIT |
+| FastSAM | 快速分割模型 | AGPL-3.0 |
+
+### 471. 人脸识别模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ArcFace | 人脸识别模型 | MIT |
+| InsightFace | 人脸识别工具 | MIT |
+| DeepFace | 人脸识别框架 | MIT |
+| FaceNet | 人脸识别模型 | MIT |
+| RetinaFace | 人脸检测模型 | MIT |
+| MTCNN | 人脸检测模型 | MIT |
+| dlib | 人脸与机器学习库 | BSL-1.0 |
+
+### 472. OCR 模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| EasyOCR | 文字识别工具 | Apache-2.0 |
+| Surya | 文档 OCR 工具 | GPL-3.0 |
+| docTR | 文档 OCR 工具 | Apache-2.0 |
+| MMOCR | 文字识别工具箱 | Apache-2.0 |
+| CnOCR | 中文文字识别工具 | Apache-2.0 |
+| TrOCR | Transformer 文字识别模型 | MIT |
+| GOT-OCR | 文档 OCR 模型 | Apache-2.0 |
+
+### 473. 表格理解模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TAPAS | 表格问答模型 | Apache-2.0 |
+| TableFormer | 表格结构识别模型 | MIT |
+| TUTA | 表格理解模型 | MIT |
+| StrucTexT | 表格与文档理解模型 | MIT |
+| TableMaster | 表格识别模型 | MIT |
+| DiT | 文档图像 Transformer | MIT |
+| UniTable | 表格识别模型 | MIT |
+
+### 474. 文档理解模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LayoutLM | 文档布局理解模型 | MIT |
+| LayoutXLM | 多语言文档理解模型 | MIT |
+| LiLT | 文档理解模型 | MIT |
+| UReader | 文档多模态模型 | Apache-2.0 |
+| DocLayout-YOLO | 文档版面检测模型 | AGPL-3.0 |
+| MonkeyOCR | 文档解析模型 | Apache-2.0 |
+| DocOwl2 | 文档多模态模型 | Apache-2.0 |
 
 ## 许可证说明
 
