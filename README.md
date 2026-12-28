@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3486 个工具**，分为 498 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3528 个工具**，分为 504 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5983,6 +5983,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | PolyLM | 多语言语言模型 | MIT |
 | SeaLLM | 东南亚多语言大模型 | 源码可用 |
 | EuroLLM | 欧洲多语言大模型 | Apache-2.0 |
+
+### 499. 奖励模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ArmoRM | 多目标奖励模型 | Apache-2.0 |
+| OffsetBias | 奖励模型 | Apache-2.0 |
+| PairRM | 奖励模型 | Apache-2.0 |
+| Prometheus (评估) | 评估奖励模型 | Apache-2.0 |
+| UltraRM | 奖励模型 | Apache-2.0 |
+| Starling-RM | 奖励模型 | 源码可用 |
+| Eurus-RM | 奖励模型 | Apache-2.0 |
+
+### 500. 过程奖励模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Math-Shepherd | 过程奖励模型 | MIT |
+| OmegaPRM | 过程奖励模型 | Apache-2.0 |
+| GenPRM | 生成式过程奖励模型 | MIT |
+| ProcessBench | 过程奖励评测基准 | Apache-2.0 |
+| Qwen2.5-Math-PRM | 数学过程奖励模型 | Apache-2.0 |
+| Skywork-PRM | 过程奖励模型 | 源码可用 |
+| RLHFlow-PRM | 过程奖励模型 | Apache-2.0 |
+
+### 501. 评估裁判模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Prometheus 2 | 评估裁判模型 | Apache-2.0 |
+| JudgeLM | 评估裁判模型 | Apache-2.0 |
+| PandaLM | 评估裁判模型 | MIT |
+| Auto-J | 评估裁判模型 | Apache-2.0 |
+| Con-J | 评估裁判模型 | Apache-2.0 |
+| Shepherd | 批评评估模型 | MIT |
+| CritiqueLLM | 批评评估模型 | MIT |
+
+### 502. 安全分类模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WildGuard | 安全分类模型 | Apache-2.0 |
+| ShieldGemma | 安全分类模型 | Gemma 许可证 |
+| Granite Guardian | 安全分类模型 | Apache-2.0 |
+| Aegis | 安全分类模型 | 源码可用 |
+| Llama Guard 3 | 安全分类模型 | Llama Community License |
+| Prompt Guard | 提示注入检测模型 | Llama Community License |
+| ShieldLM | 安全对齐模型 | MIT |
+
+### 503. 毒性与偏见检测补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Perspective API | 毒性检测服务 | 源码可用 |
+| HateBERT | 仇恨言论检测模型 | MIT |
+| Unitary Toxic-BERT | 毒性检测模型 | MIT |
+| HurtLex | 冒犯性词汇资源 | CC-BY |
+| CrowS-Pairs | 偏见评测基准 | CC-BY-SA |
+| StereoSet | 偏见评测基准 | MIT |
+| BBQ | 偏见评测基准 | CC-BY |
+
+### 504. 事实核查模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MiniCheck | 事实核查模型 | MIT |
+| AlignScore | 事实一致性评估模型 | MIT |
+| FactCC | 事实一致性评估模型 | MIT |
+| QAFactEval | 事实一致性评估模型 | MIT |
+| SummaC | 摘要事实评估模型 | MIT |
+| FactGraph | 事实评估模型 | MIT |
+| Lynx | 幻觉检测模型 | Apache-2.0 |
 
 ## 许可证说明
 
