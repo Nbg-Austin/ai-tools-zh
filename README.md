@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1428 个工具**，分为 204 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1470 个工具**，分为 210 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2455,6 +2455,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | idpbuilder | 内部开发者平台构建工具 | Apache-2.0 |
 | Scaffolder | Backstage 脚手架插件 | Apache-2.0 |
 | Mia-Platform | 内部开发者平台 | Apache-2.0 |
+
+### 205. 数据质量与数据目录
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Great Expectations | 数据质量验证框架 | Apache-2.0 |
+| Soda Core | 数据质量检查工具 | Apache-2.0 |
+| DataHub | 数据目录与元数据平台 | Apache-2.0 |
+| OpenMetadata | 元数据管理平台 | Apache-2.0 |
+| Amundsen | 数据发现与目录平台 | Apache-2.0 |
+| Marquez | 数据血缘收集服务 | Apache-2.0 |
+| Data Contract CLI | 数据契约工具 | MIT |
+
+### 206. 数据版本与特征存储
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| lakeFS | 数据湖版本管理 | Apache-2.0 |
+| Pachyderm | 数据版本与流水线 | Apache-2.0 |
+| Feast | 特征存储平台 | Apache-2.0 |
+| Hopsworks | 特征存储与机器学习平台 | AGPL-3.0 |
+| Featureform | 虚拟特征存储 | MPL-2.0 |
+| Feathr | 特征存储平台 | MIT |
+| ByteHub | 特征存储平台 | Apache-2.0 |
+
+### 207. 机器学习平台补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ClearML | 机器学习运维平台 | Apache-2.0 |
+| Determined AI | 深度学习训练平台 | Apache-2.0 |
+| SkyPilot | 多云 AI 任务调度 | Apache-2.0 |
+| OpenML | 机器学习数据集平台 | BSD-3-Clause |
+| Aim | 实验跟踪工具 | Apache-2.0 |
+| Guild AI | 机器学习实验管理 | Apache-2.0 |
+| Polyaxon | 机器学习运维平台 | Apache-2.0 |
+
+### 208. 向量检索算法库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| txtai | 语义搜索框架 | Apache-2.0 |
+| Marqo | 向量搜索引擎 | Apache-2.0 |
+| Vald | 分布式向量搜索引擎 | Apache-2.0 |
+| ScaNN | 向量相似度搜索库 | Apache-2.0 |
+| Annoy | 近似最近邻搜索库 | Apache-2.0 |
+| hnswlib | HNSW 向量搜索库 | Apache-2.0 |
+| DiskANN | 磁盘向量搜索算法 | MIT |
+
+### 209. 大模型推理优化补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ExLlamaV2 | 本地大模型推理库 | MIT |
+| Aphrodite Engine | 大模型推理引擎 | AGPL-3.0 |
+| MLC LLM | 跨平台大模型部署 | Apache-2.0 |
+| PowerInfer | 消费级 GPU 推理引擎 | MIT |
+| FlexGen | 大模型推理优化 | Apache-2.0 |
+| DeepSpeed-FastGen | 大模型推理加速 | MIT |
+| LMDeploy | 大模型部署工具包 | Apache-2.0 |
+
+### 210. AI 智能体框架补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| smolagents | 轻量智能体框架 | Apache-2.0 |
+| Agno | 智能体框架 | MPL-2.0 |
+| AutoGPT | 自主智能体平台 | MIT |
+| BabyAGI | 任务驱动智能体框架 | MIT |
+| CAMEL-AI | 多智能体框架 | Apache-2.0 |
+| Swarm | 轻量多智能体框架 | MIT |
+| Microsoft Agent Framework | 智能体开发框架 | MIT |
 
 ## 许可证说明
 
