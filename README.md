@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3822 个工具**，分为 546 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3864 个工具**，分为 552 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6559,6 +6559,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ToolEmu | 工具智能体风险评测 | MIT |
 | SafeArena | 网页智能体安全基准 | MIT |
 | RedCode | 代码智能体安全基准 | MIT |
+
+### 547. 医学基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MedQA | 医学考试问答基准 | MIT |
+| MedMCQA | 医学多选题基准 | MIT |
+| PubMedQA | 生物医学问答基准 | MIT |
+| HeadQA | 医疗考试问答基准 | MIT |
+| MedBullets | 医学要点问答基准 | MIT |
+| JAMA Clinical Challenge | 临床病例挑战基准 | 源码可用 |
+| MedXpertQA | 专家级医学问答基准 | MIT |
+
+### 548. 法律基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LegalBench | 法律推理基准 | MIT |
+| LawBench | 中文法律基准 | MIT |
+| LexGLUE | 法律理解基准套件 | MIT |
+| CaseHOLD | 法律判例持有基准 | MIT |
+| CUAD | 合同理解基准 | CC-BY-4.0 |
+| MAUD | 并购协议理解基准 | CC-BY-4.0 |
+| LEDGAR | 合同条款分类基准 | MIT |
+
+### 549. 金融基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FinQA | 金融数值问答基准 | MIT |
+| TAT-QA | 表格文本金融问答 | MIT |
+| ConvFinQA | 对话金融问答基准 | MIT |
+| DocFinQA | 长文档金融问答 | MIT |
+| FinBen | 金融大模型基准 | MIT |
+| FLUE | 金融语言理解基准 | MIT |
+| BizBench | 商业量化推理基准 | MIT |
+
+### 550. 语音基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Switchboard | 电话对话语音基准 | 源码可用 |
+| LibriTTS | 语音合成基准 | CC-BY-4.0 |
+| AISHELL | 中文语音识别基准 | Apache-2.0 |
+| WenetSpeech | 中文语音识别数据集 | CC-BY-4.0 |
+| GigaSpeech | 大规模英语语音基准 | Apache-2.0 |
+| VoxPopuli | 多语言语音基准 | CC0-1.0 |
+| FLEURS | 多语言语音理解基准 | CC-BY-4.0 |
+
+### 551. 图像基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| STL-10 | 图像分类基准 | MIT |
+| LVIS | 长尾实例分割基准 | CC-BY-4.0 |
+| CIFAR-10 | 图像分类基准 | MIT |
+| CIFAR-100 | 细粒度图像分类基准 | MIT |
+| Places365 | 场景识别基准 | MIT |
+| iNaturalist | 物种识别基准 | CC-BY-4.0 |
+| ObjectNet | 目标识别鲁棒性基准 | MIT |
+
+### 552. 视频基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Kinetics-700 | 动作识别基准 | CC-BY-4.0 |
+| Something-Something V2 | 手势动作基准 | 源码可用 |
+| UCF101 | 动作识别基准 | MIT |
+| HMDB51 | 人体动作基准 | MIT |
+| ActivityNet | 活动理解基准 | MIT |
+| Moments in Time | 动态场景基准 | MIT |
+| Epic-Kitchens | 第一视角厨房基准 | CC-BY-NC-4.0 |
 
 ## 许可证说明
 
