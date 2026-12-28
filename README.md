@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **756 个工具**，分为 108 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **798 个工具**，分为 114 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1303,6 +1303,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | CopyQ | 高级剪贴板管理器 | GPL-3.0 |
 | Ditto | Windows 剪贴板扩展工具 | GPL-3.0 |
 | Flameshot | 功能强大的截图工具 | GPL-3.0 |
+
+### 109. 前端 UI 组件库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Material UI | React 的 Material Design 组件库 | MIT |
+| Ant Design | 企业级 React UI 组件库 | MIT |
+| Chakra UI | 模块化 React 组件库 | MIT |
+| shadcn/ui | 可复制的 React 组件集合 | MIT |
+| Radix UI | 无样式可访问 React 组件库 | MIT |
+| Vuetify | Vue 的 Material Design 组件框架 | MIT |
+| PrimeVue | Vue UI 组件库 | MIT |
+
+### 110. CSS 框架与工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Tailwind CSS | 实用优先的 CSS 框架 | MIT |
+| Bootstrap | 流行的前端 CSS 框架 | MIT |
+| Bulma | 基于 Flexbox 的 CSS 框架 | MIT |
+| UnoCSS | 即时原子化 CSS 引擎 | MIT |
+| Sass | 成熟的 CSS 预处理器 | MIT |
+| Less | CSS 预处理器 | Apache-2.0 |
+| PostCSS | 以插件转换 CSS 的工具 | MIT |
+
+### 111. 后端 Web 框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Spring Boot | Java 应用开发框架 | Apache-2.0 |
+| Laravel | PHP Web 应用框架 | MIT |
+| Ruby on Rails | Ruby Web 应用框架 | MIT |
+| ASP.NET Core | 跨平台 .NET Web 框架 | MIT |
+| Gin | Go 高性能 Web 框架 | MIT |
+| Fiber | 受 Express 启发的 Go Web 框架 | MIT |
+| Phoenix | Elixir Web 框架 | MIT |
+
+### 112. ORM 与数据库工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Prisma | TypeScript ORM | Apache-2.0 |
+| Drizzle ORM | TypeScript SQL ORM | Apache-2.0 |
+| TypeORM | TypeScript ORM | MIT |
+| SQLAlchemy | Python SQL 工具包与 ORM | MIT |
+| Hibernate | Java ORM 框架 | LGPL-2.1 |
+| GORM | Go ORM 库 | MIT |
+| Sequelize | Node.js ORM | MIT |
+
+### 113. 消息队列与事件流
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RabbitMQ | 消息代理 | MPL-2.0 |
+| Apache Pulsar | 云原生消息与事件流平台 | Apache-2.0 |
+| NATS | 云原生消息系统 | Apache-2.0 |
+| Apache RocketMQ | 分布式消息中间件 | Apache-2.0 |
+| ZeroMQ | 高性能异步消息库 | MPL-2.0 |
+| Apache ActiveMQ | 消息代理 | Apache-2.0 |
+| Redpanda | Kafka 兼容的事件流平台 | BSL-1.1（源码可用） |
+
+### 114. 缓存与键值存储
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Memcached | 分布式内存缓存系统 | BSD-3-Clause |
+| Dragonfly | 现代内存数据存储 | BSL-1.1（源码可用） |
+| KeyDB | 高性能键值数据库 | BSD-3-Clause |
+| Hazelcast | 分布式内存数据网格 | Apache-2.0 |
+| Ehcache | Java 缓存库 | Apache-2.0 |
+| Caffeine | 高性能 Java 缓存库 | Apache-2.0 |
+| Garnet | 微软的远程缓存存储 | MIT |
 
 ## 许可证说明
 
