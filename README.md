@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1596 个工具**，分为 228 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1638 个工具**，分为 234 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2743,6 +2743,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Aurora | 地球系统基础模型 | MIT |
 | WeatherBench | 天气预报基准工具 | Apache-2.0 |
 | NeuralGCM | 神经大气环流模型 | Apache-2.0 |
+
+### 229. 能源预测与电网 AI
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| pvlib | 光伏系统建模库 | BSD-3-Clause |
+| Grid2Op | 电网运行强化学习平台 | MPL-2.0 |
+| Solar Forecast Arbiter | 太阳能预测评估框架 | Apache-2.0 |
+| OpenSTEF | 短期能源预测工具 | MPL-2.0 |
+| Electricity Maps | 电力碳强度地图 | AGPL-3.0 |
+| OpenGridGym | 电网强化学习环境 | MIT |
+| PowerSimulations | 电力系统仿真工具 | BSD-3-Clause |
+
+### 230. 智能交通信号控制
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CityFlow | 交通仿真与信号控制 | Apache-2.0 |
+| Flow | 交通强化学习框架 | MIT |
+| LibSignal | 交通信号控制库 | Apache-2.0 |
+| TLight | 交通信号控制研究工具 | MIT |
+| PressLight | 压力驱动信号控制 | MIT |
+| CoLight | 协作信号控制模型 | MIT |
+| MPLight | 交通信号控制模型 | MIT |
+
+### 231. 边缘计算与工业物联网
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NASA Open MCT | 任务控制数据可视化 | Apache-2.0 |
+| KubeEdge | 边缘容器编排平台 | Apache-2.0 |
+| EdgeX Foundry | 边缘物联网平台 | Apache-2.0 |
+| Eclipse Ditto | 数字孪生平台 | EPL-2.0 |
+| Azure IoT Edge | 边缘物联网运行时 | MIT |
+| AWS IoT Greengrass | 边缘物联网运行时 | Apache-2.0 |
+| Eclipse Hono | 物联网设备连接平台 | EPL-2.0 |
+
+### 232. 推荐系统框架补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RecTools | 推荐系统工具库 | Apache-2.0 |
+| Elliot | 推荐系统评估框架 | MIT |
+| Recommenders | 推荐系统最佳实践库 | MIT |
+| NVIDIA Merlin | 推荐系统框架 | Apache-2.0 |
+| TensorFlow Recommenders | 推荐模型构建库 | Apache-2.0 |
+| TorchRec | 推荐系统训练库 | BSD-3-Clause |
+| DeepCTR | 点击率预测模型库 | Apache-2.0 |
+
+### 233. 广告投放与变现工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Prebid.js | 头部竞价库 | Apache-2.0 |
+| Prebid Server | 头部竞价服务器 | Apache-2.0 |
+| Revive Adserver | 开源广告服务器 | GPL-2.0 |
+| OpenRTB | 实时竞价协议规范 | Apache-2.0 |
+| AdCP | 广告上下文协议 | Apache-2.0 |
+| FLEDGE | 隐私广告 API 实现 | Apache-2.0 |
+| Topics API | 隐私兴趣分类 API | Apache-2.0 |
+
+### 234. 体育数据分析工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| socceraction | 足球事件数据分析 | MIT |
+| kloppy | 足球追踪数据处理 | MIT |
+| floodlight | 体育运动数据分析 | MIT |
+| Roboflow Sports | 体育计算机视觉工具 | MIT |
+| DataBall | 足球数据分析工具 | MIT |
+| statsbombpy | StatsBomb 数据接口 | Apache-2.0 |
+| mplsoccer | 足球数据可视化 | MIT |
 
 ## 许可证说明
 
