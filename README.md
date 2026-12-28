@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2856 个工具**，分为 408 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2898 个工具**，分为 414 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4903,6 +4903,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Wizard of Wikipedia | 知识型对话数据集 | CC BY 4.0 |
 | EmpatheticDialogues | 共情对话数据集 | CC BY 4.0 |
 | DSTC | 对话系统技术挑战赛 | 源码可用 |
+
+### 409. 推理与逻辑基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ARC (AI2) | 科学推理基准 | CC BY-SA 4.0 |
+| HellaSwag | 常识推理基准 | MIT |
+| Winogrande | 常识推理基准 | CC BY 4.0 |
+| PIQA | 物理常识推理基准 | 源码可用 |
+| OpenBookQA | 科学问答基准 | Apache-2.0 |
+| CommonsenseQA | 常识问答基准 | MIT |
+| StrategyQA | 策略推理问答基准 | MIT |
+
+### 410. 多语言评测基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| XNLI | 跨语言推理基准 | CC BY-NC 4.0 |
+| MLQA | 多语言问答基准 | CC BY-SA 3.0 |
+| TyDi QA | 多语言问答基准 | Apache-2.0 |
+| XQuAD | 跨语言问答基准 | CC BY-SA 4.0 |
+| Belebele | 多语言阅读理解基准 | CC BY-SA 4.0 |
+| FLORES-200 | 多语言翻译基准 | CC BY-SA 4.0 |
+| MasakhaNER | 非洲语言命名实体基准 | CC BY 4.0 |
+
+### 411. 长上下文基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LongBench | 长上下文理解基准 | MIT |
+| Needle In A Haystack | 长上下文检索测试 | MIT |
+| RULER | 长上下文评测基准 | Apache-2.0 |
+| InfiniteBench | 超长上下文基准 | Apache-2.0 |
+| L-Eval | 长上下文评测基准 | MIT |
+| BABILong | 长上下文推理基准 | Apache-2.0 |
+| ZeroSCROLLS | 长文本零样本基准 | Apache-2.0 |
+
+### 412. 智能体基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AgentBench | 智能体评测基准 | Apache-2.0 |
+| WebArena | 网页智能体基准 | Apache-2.0 |
+| GAIA | 通用智能体基准 | CC BY 4.0 |
+| WorkArena | 企业任务智能体基准 | Apache-2.0 |
+| VisualWebArena | 视觉网页智能体基准 | Apache-2.0 |
+| TAU-bench | 工具智能体基准 | MIT |
+| Mind2Web | 网页智能体基准 | MIT |
+
+### 413. 安全评测基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AdvBench | 对抗性安全基准 | MIT |
+| JailbreakBench | 越狱安全基准 | MIT |
+| ToxiGen | 毒性生成基准 | 源码可用 |
+| RealToxicityPrompts | 毒性提示基准 | Apache-2.0 |
+| XSTest | 夸大安全评测基准 | CC BY 4.0 |
+| Do-Not-Answer | 安全拒绝基准 | Apache-2.0 |
+| BeaverTails | 安全对齐数据集 | CC BY-NC 4.0 |
+
+### 414. 事实性与幻觉评测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TruthfulQA | 真实性问答基准 | Apache-2.0 |
+| HaluEval | 幻觉评测基准 | MIT |
+| FActScore | 事实性评测工具 | MIT |
+| SelfCheckGPT | 幻觉检测工具 | MIT |
+| Hallucination Leaderboard | 幻觉评测排行榜 | Apache-2.0 |
+| FaithDial | 对话忠实性数据集 | MIT |
+| SummEval | 摘要评测基准 | MIT |
 
 ## 许可证说明
 
