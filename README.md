@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **420 个工具**，分为 60 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **462 个工具**，分为 66 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -563,7 +563,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | Dagster | 数据资产编排与管道平台 | Apache-2.0 |
-| Argo Workflows | Kubernetes 原生工作流引擎 | Apache-2.0 |
+| Apache Oozie | Hadoop 工作流调度系统 | Apache-2.0 |
 | Temporal | 持久化工作流编排平台 | MIT |
 | Flyte | 机器学习与数据管道编排平台 | Apache-2.0 |
 | Kestra | 声明式数据与 AI 工作流编排平台 | Apache-2.0 |
@@ -727,6 +727,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | MkDocs | 以 Markdown 构建项目文档的工具 | BSD-2-Clause |
 | VitePress | Vue 生态的静态站点生成器 | MIT |
 | Hexo | 快速简洁的博客框架 | MIT |
+
+### 61. 移动应用开发
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Flutter | Google 的跨平台 UI 框架，一套代码多端运行 | BSD-3-Clause |
+| React Native | 用 React 构建原生移动应用的框架 | MIT |
+| Kotlin | 现代编程语言，Android 官方开发语言 | Apache-2.0 |
+| Swift | Apple 平台的现代编程语言 | Apache-2.0 |
+| Ionic | 基于 Web 技术的跨平台移动应用框架 | MIT |
+| Capacitor | 将 Web 应用打包为原生移动应用的运行时 | MIT |
+| Tauri | 用 Web 前端构建轻量桌面与移动应用的框架 | MIT / Apache-2.0 |
+
+### 62. 桌面应用开发
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Electron | 用 Web 技术构建跨平台桌面应用的框架 | MIT |
+| Qt | 跨平台 C++ GUI 与应用开发框架 | LGPL-3.0 / GPL-3.0（开源版） |
+| wxWidgets | 跨平台 C++ GUI 工具包 | wxWindows Library Licence |
+| GTK | 跨平台 GUI 工具包，GNOME 的基础库 | LGPL-2.1+ |
+| Avalonia | .NET 跨平台 UI 框架 | MIT |
+| Neutralinojs | 轻量级跨平台桌面应用框架 | MIT |
+| NW.js | 以 Web 技术构建桌面应用的运行时 | MIT |
+
+### 63. 游戏引擎与框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Bevy | Rust 的数据驱动游戏引擎 | MIT / Apache-2.0 |
+| raylib | 简单易用的 C 语言游戏编程库 | zlib |
+| LÖVE | 以 Lua 编写 2D 游戏的框架 | zlib |
+| MonoGame | 跨平台 .NET 游戏框架 | MS-PL |
+| Panda3D | Python 与 C++ 的 3D 游戏引擎 | BSD-3-Clause |
+| OpenRA | 开源即时战略游戏引擎 | GPL-3.0 |
+| Defold | 轻量跨平台游戏引擎 | Defold License（源码可用） |
+
+### 64. 数据可视化与 BI
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Chart.js | 简单灵活的 JavaScript 图表库 | MIT |
+| Bokeh | Python 交互式可视化库 | BSD-3-Clause |
+| Altair | Python 声明式统计可视化库 | BSD-3-Clause |
+| Apache Superset | 现代数据探索与可视化平台 | Apache-2.0 |
+| Metabase | 开源商业智能与数据分析平台 | AGPL-3.0 |
+| Redash | 以 SQL 查询构建仪表盘的工具 | BSD-2-Clause |
+| Vega-Lite | 声明式交互可视化语法库 | BSD-3-Clause |
+
+### 65. 任务调度与工作流
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Quartz | Java 企业级任务调度框架 | Apache-2.0 |
+| Celery | Python 分布式任务队列 | BSD-3-Clause |
+| Hangfire | .NET 后台任务调度库 | LGPL-3.0 |
+| XXL-JOB | 分布式任务调度平台 | GPL-3.0 |
+| Apache DolphinScheduler | 分布式可视化工作流调度平台 | Apache-2.0 |
+| Azkaban | 批处理工作流调度器 | Apache-2.0 |
+| Apache Oozie | Hadoop 工作流调度系统 | Apache-2.0 |
+
+### 66. API 网关与微服务
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Kong | 云原生 API 网关 | Apache-2.0 |
+| Nginx | 高性能反向代理与 Web 服务器 | BSD-2-Clause |
+| Traefik | 云原生反向代理与负载均衡器 | MIT |
+| Envoy | 云原生高性能边缘与服务代理 | Apache-2.0 |
+| Istio | Kubernetes 服务网格平台 | Apache-2.0 |
+| Linkerd | 轻量级 Kubernetes 服务网格 | Apache-2.0 |
+| gRPC | 高性能远程过程调用框架 | Apache-2.0 |
 
 ## 许可证说明
 
