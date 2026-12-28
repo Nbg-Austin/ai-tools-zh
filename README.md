@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3234 个工具**，分为 462 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3276 个工具**，分为 468 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5551,6 +5551,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | StableLM | 小语言模型 | Apache-2.0 |
 | OpenELM | 小语言模型 | Apple 源码许可证 |
 | Llama 3.2 | 小语言模型 | Llama Community License |
+
+### 463. 图像生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FLUX.1 | 文生图模型 | 源码可用 |
+| HunyuanDiT | 文生图模型 | 源码可用 |
+| PixArt-α | 文生图模型 | OpenRAIL |
+| Kolors | 文生图模型 | 源码可用 |
+| Lumina-T2X | 多模态生成模型 | Apache-2.0 |
+| Playground v2.5 | 文生图模型 | 源码可用 |
+| AuraFlow | 文生图模型 | Apache-2.0 |
+
+### 464. 视频生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mochi 1 | 文生视频模型 | Apache-2.0 |
+| LTX-Video | 文生视频模型 | 源码可用 |
+| Pyramid Flow | 文生视频模型 | MIT |
+| Allegro | 文生视频模型 | Apache-2.0 |
+| Open-Sora Plan | 文生视频模型 | MIT |
+| Show-1 | 文生视频模型 | 源码可用 |
+| VideoCrafter2 | 文生视频模型 | 源码可用 |
+
+### 465. 音乐生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MusicGen | 文本生成音乐模型 | MIT |
+| Stable Audio Open | 文本生成音频模型 | 源码可用 |
+| SongGen | 歌曲生成模型 | Apache-2.0 |
+| DiffRhythm | 歌曲生成模型 | Apache-2.0 |
+| LeVo | 歌曲生成模型 | Apache-2.0 |
+| Mustango | 文本生成音乐模型 | MIT |
+| MusicLDM | 文本生成音乐模型 | MIT |
+
+### 466. 3D 生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Hunyuan3D | 文生 3D 模型 | 源码可用 |
+| Shap-E | 文生 3D 模型 | MIT |
+| Point-E | 文生 3D 模型 | MIT |
+| DreamFusion | 文生 3D 方法 | Apache-2.0 |
+| Magic3D | 文生 3D 方法 | 源码可用 |
+| LRM | 单图重建 3D 模型 | MIT |
+| TriplaneGaussian | 单图重建 3D 模型 | Apache-2.0 |
+
+### 467. 语音识别模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Parakeet | 语音识别模型 | 源码可用 |
+| Canary | 多语言语音识别模型 | 源码可用 |
+| SenseVoice | 语音理解模型 | 源码可用 |
+| Paraformer | 语音识别模型 | Apache-2.0 |
+| wav2vec 2.0 | 语音表征模型 | MIT |
+| HuBERT | 语音表征模型 | MIT |
+| MMS | 多语言语音模型 | 源码可用 |
+
+### 468. 自然语言理解模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| BERT | 语言理解预训练模型 | Apache-2.0 |
+| RoBERTa | 语言理解预训练模型 | MIT |
+| DeBERTa | 语言理解预训练模型 | MIT |
+| ELECTRA | 语言理解预训练模型 | Apache-2.0 |
+| ALBERT | 轻量语言理解模型 | Apache-2.0 |
+| XLNet | 语言理解预训练模型 | Apache-2.0 |
+| T5 | 文本到文本预训练模型 | Apache-2.0 |
 
 ## 许可证说明
 
