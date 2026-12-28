@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **126 个工具**，分为 18 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **168 个工具**，分为 24 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -221,6 +221,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Jan | 离线运行开源大模型的桌面应用 | AGPL-3.0 |
 | Cherry Studio | 多模型 AI 桌面客户端，支持知识库 | AGPL-3.0 |
 | Khoj | 个人 AI 助手，可索引本地文档与笔记 | AGPL-3.0 |
+
+### 19. 强化学习与机器人
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Gymnasium | 强化学习环境标准接口与基准环境库 | MIT |
+| Stable-Baselines3 | 基于 PyTorch 的强化学习算法实现库 | MIT |
+| CleanRL | 单文件实现的深度强化学习算法库 | MIT |
+| MuJoCo | 高性能物理仿真引擎，常用于机器人与强化学习 | Apache-2.0 |
+| Isaac Lab | NVIDIA 机器人学习与仿真训练框架 | BSD-3-Clause |
+| LeRobot | Hugging Face 的机器人学习模型与数据集工具 | Apache-2.0 |
+| ROS 2 | 机器人操作系统中间件与工具链 | Apache-2.0 |
+
+### 20. 自然语言处理与文本挖掘
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| spaCy | 工业级自然语言处理流水线库 | MIT |
+| NLTK | 经典自然语言处理工具包与语料接口 | Apache-2.0 |
+| HanLP | 面向中文的多任务自然语言处理库 | Apache-2.0 |
+| jieba | 中文分词工具，支持自定义词典 | MIT |
+| Stanza | 斯坦福多语言自然语言处理流水线 | Apache-2.0 |
+| Gensim | 主题建模与词向量训练库 | LGPL-2.1 |
+| PaddleNLP | 百度飞桨自然语言处理开发库 | Apache-2.0 |
+
+### 21. 推荐系统与搜索排序
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RecBole | 统一的推荐系统算法与评测框架 | MIT |
+| LightFM | 混合推荐算法库，结合协同过滤与内容特征 | Apache-2.0 |
+| implicit | 隐式反馈协同过滤算法库 | MIT |
+| OpenSearch | 分布式搜索与分析引擎 | Apache-2.0 |
+| Vespa | 大规模实时搜索、推荐与排序引擎 | Apache-2.0 |
+| Meilisearch | 轻量快速的全文搜索引擎 | MIT |
+| Typesense | 面向开发者的容错全文搜索引擎 | GPL-3.0 |
+
+### 22. 隐私计算与联邦学习
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Flower | 联邦学习框架，支持多种机器学习框架 | Apache-2.0 |
+| FATE | 微众银行的联邦学习工业级框架 | Apache-2.0 |
+| OpenFL | Intel 的联邦学习框架 | Apache-2.0 |
+| PySyft | 隐私保护机器学习与数据治理库 | Apache-2.0 |
+| TenSEAL | 基于同态加密的加密张量运算库 | Apache-2.0 |
+| Opacus | PyTorch 差分隐私训练库 | Apache-2.0 |
+| CrypTen | 安全多方计算的机器学习框架 | MIT |
+
+### 23. AI 安全与红队测试
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| garak | 大语言模型漏洞扫描与红队测试工具 | Apache-2.0 |
+| PyRIT | 微软的生成式 AI 红队测试框架 | MIT |
+| HarmBench | 大语言模型有害行为评测基准 | MIT |
+| NeMo Guardrails | 为 LLM 应用添加对话护栏与规则 | Apache-2.0 |
+| Guardrails AI | LLM 输出校验与结构化约束框架 | Apache-2.0 |
+| Detoxify | 毒性评论与有害文本分类模型 | Apache-2.0 |
+| Llama Guard | Meta 的大语言模型输入输出安全分类模型 | Llama Community License |
+
+### 24. 图机器学习与时序预测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PyTorch Geometric | 基于 PyTorch 的图神经网络库 | MIT |
+| DGL | Deep Graph Library 图深度学习框架 | Apache-2.0 |
+| StellarGraph | 图机器学习算法与模型库 | Apache-2.0 |
+| NeuralForecast | 神经网络时间序列预测模型库 | Apache-2.0 |
+| Darts | 时间序列预测与异常检测库 | Apache-2.0 |
+| Prophet | Meta 的可解释时间序列预测工具 | MIT |
+| Chronos | 亚马逊的时间序列基础预测模型 | Apache-2.0 |
 
 ## 许可证说明
 
