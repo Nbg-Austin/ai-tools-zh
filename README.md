@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **924 个工具**，分为 132 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **966 个工具**，分为 138 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1591,6 +1591,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | git-crypt | Git 仓库透明加密工具 | GPL-3.0 |
 | Sealed Secrets | Kubernetes 加密密钥控制器 | Apache-2.0 |
 | External Secrets Operator | 外部密钥同步到 Kubernetes 的控制器 | Apache-2.0 |
+
+### 133. 移动端跨平台框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Expo | React Native 应用开发平台 | MIT |
+| NativeScript | 原生移动应用框架 | Apache-2.0 |
+| .NET MAUI | 跨平台应用开发框架 | MIT |
+| Uno Platform | 跨平台 .NET 应用框架 | Apache-2.0 |
+| Kivy | Python 跨平台应用框架 | MIT |
+| BeeWare | Python 原生应用工具集 | BSD-3-Clause |
+| Apache Cordova | 移动应用开发框架 | Apache-2.0 |
+
+### 134. 跨平台图形与 GUI
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Dear ImGui | 即时模式 GUI 库 | MIT |
+| egui | Rust 即时模式 GUI 库 | MIT / Apache-2.0 |
+| Slint | 跨平台 GUI 工具包 | GPL-3.0 / 商业许可 |
+| Fyne | Go 跨平台 GUI 工具包 | BSD-3-Clause |
+| Gio | Go 即时模式 GUI 库 | MIT / Unlicense |
+| Wails | Go 与 Web 技术桌面应用框架 | MIT |
+| Nuklear | 单头文件即时模式 GUI 库 | MIT |
+
+### 135. 数据科学笔记本
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Jupyter Notebook | 交互式笔记本 | BSD-3-Clause |
+| JupyterLab | 下一代笔记本界面 | BSD-3-Clause |
+| marimo | 反应式 Python 笔记本 | Apache-2.0 |
+| Pluto.jl | Julia 反应式笔记本 | MIT |
+| Apache Zeppelin | 数据分析笔记本 | Apache-2.0 |
+| Polynote | 多语言笔记本 | Apache-2.0 |
+| Voilà | 将笔记本转为 Web 应用的工具 | BSD-3-Clause |
+
+### 136. 统计与数值计算
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NumPy | Python 数值计算基础库 | BSD-3-Clause |
+| Julia | 高性能科学计算语言 | MIT |
+| R | 统计计算与图形语言 | GPL-2.0 |
+| GNU Octave | 数值计算语言与环境 | GPL-3.0 |
+| SymPy | Python 符号计算库 | BSD-3-Clause |
+| statsmodels | Python 统计建模库 | BSD-3-Clause |
+| Armadillo | C++ 线性代数库 | Apache-2.0 |
+
+### 137. 地理空间数据处理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GDAL | 地理空间数据抽象库 | MIT |
+| GeoPandas | Python 地理空间数据分析库 | BSD-3-Clause |
+| Shapely | Python 平面几何库 | BSD-3-Clause |
+| Fiona | Python 地理空间文件读写库 | BSD-3-Clause |
+| Rasterio | Python 栅格数据处理库 | BSD-3-Clause |
+| Turf.js | JavaScript 地理空间分析库 | MIT |
+| Osmium | OpenStreetMap 数据处理工具 | BSD-2-Clause / GPL-3.0 |
+
+### 138. 天文与科学计算
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Astropy | Python 天文学库 | BSD-3-Clause |
+| SunPy | 太阳物理 Python 库 | BSD-2-Clause |
+| yt | 体积数据分析与可视化工具 | BSD-3-Clause |
+| ParaView | 科学数据可视化应用 | BSD-3-Clause |
+| VTK | 可视化工具包 | BSD-3-Clause |
+| ROOT | 高能物理数据分析框架 | LGPL-2.1 |
+| Geant4 | 粒子输运模拟工具包 | Geant4 License |
 
 ## 许可证说明
 
