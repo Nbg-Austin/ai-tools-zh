@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1764 个工具**，分为 252 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1806 个工具**，分为 258 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3031,6 +3031,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | REINVENT | 分子生成强化学习框架 | Apache-2.0 |
 | GuacaMol | 分子生成基准框架 | MIT |
 | DeepPurpose | 药物靶点相互作用预测库 | GPL-3.0 |
+
+### 253. 单细胞组学分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Scanpy | 单细胞数据分析工具包 | BSD-3-Clause |
+| Seurat | 单细胞基因组学工具包 | GPL-3.0 |
+| scvi-tools | 单细胞深度生成模型库 | BSD-3-Clause |
+| STARsolo | 单细胞转录组比对工具 | GPL-3.0 |
+| kallisto | 伪比对转录定量工具 | BSD-2-Clause |
+| alevin-fry | 单细胞定量处理工具 | GPL-3.0 |
+| scran | 单细胞差异分析包 | GPL-3.0 |
+
+### 254. 空间转录组学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Squidpy | 空间单细胞分析框架 | BSD-3-Clause |
+| SpatialData | 空间组学数据框架 | BSD-3-Clause |
+| cell2location | 空间细胞类型定位模型 | MIT |
+| Tangram | 空间转录组映射工具 | GPL-3.0 |
+| RCTD | 空间转录组细胞类型分解 | GPL-3.0 |
+| Stereoscope | 空间转录组概率模型 | MIT |
+| BANKSY | 空间组学聚类算法 | GPL-3.0 |
+
+### 255. 宏基因组学分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| QIIME 2 | 微生物组分析平台 | BSD-3-Clause |
+| Kraken2 | 宏基因组分类工具 | MIT |
+| MetaPhlAn | 微生物群落谱分析工具 | MIT |
+| HUMAnN | 微生物功能谱分析工具 | MIT |
+| MEGAHIT | 宏基因组组装工具 | GPL-3.0 |
+| metaSPAdes | 宏基因组组装工具 | GPL-2.0 |
+| CheckM | 基因组质量评估工具 | GPL-3.0 |
+
+### 256. 系统生物学建模
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| COPASI | 生化网络模拟工具 | Artistic-2.0 |
+| CellDesigner | 生物通路建模工具 | GPL-2.0 |
+| Tellurium | 系统生物学建模环境 | Apache-2.0 |
+| BioNetGen | 规则型生化建模工具 | GPL-3.0 |
+| VCell | 细胞建模与模拟平台 | MIT |
+| Morpheus | 多细胞系统建模环境 | BSD-3-Clause |
+| PhysiCell | 多细胞物理模拟框架 | BSD-3-Clause |
+
+### 257. 神经科学模拟
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NEURON | 神经元模拟环境 | GPL-2.0 |
+| Brian2 | 脉冲神经网络模拟器 | CeCILL |
+| NEST | 神经网络模拟器 | GPL-2.0 |
+| NetPyNE | 神经网络建模工具 | GPL-2.0 |
+| Arbor | 多尺度神经模拟库 | BSD-3-Clause |
+| GENESIS | 神经系统模拟器 | GPL-2.0 |
+| TVB | 全脑模拟平台 | GPL-3.0 |
+
+### 258. 演化与系统发育
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IQ-TREE | 最大似然系统发育推断 | GPL-2.0 |
+| RAxML-NG | 系统发育树推断工具 | AGPL-3.0 |
+| BEAST2 | 贝叶斯演化分析平台 | LGPL-3.0 |
+| MrBayes | 贝叶斯系统发育推断 | GPL-2.0 |
+| MAFFT | 多序列比对程序 | BSD-3-Clause |
+| MUSCLE | 多序列比对程序 | GPL-3.0 |
+| PhyloPhlAn | 系统发育谱分析工具 | MIT |
 
 ## 许可证说明
 
