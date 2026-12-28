@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3318 个工具**，分为 474 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3360 个工具**，分为 480 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5695,6 +5695,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | DocLayout-YOLO | 文档版面检测模型 | AGPL-3.0 |
 | MonkeyOCR | 文档解析模型 | Apache-2.0 |
 | DocOwl2 | 文档多模态模型 | Apache-2.0 |
+
+### 475. 深度估计模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Depth Anything | 单目深度估计模型 | Apache-2.0 |
+| MiDaS | 单目深度估计模型 | MIT |
+| ZoeDepth | 深度估计模型 | MIT |
+| Marigold | 深度估计模型 | Apache-2.0 |
+| DepthPro | 深度估计模型 | 源码可用 |
+| UniDepth | 深度估计模型 | Apache-2.0 |
+| Metric3D | 度量深度估计模型 | BSD-2-Clause |
+
+### 476. 光流与点跟踪模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RAFT | 光流估计模型 | BSD-3-Clause |
+| CoTracker | 点跟踪模型 | 源码可用 |
+| TAPIR | 点跟踪模型 | Apache-2.0 |
+| PIPs | 点跟踪模型 | MIT |
+| GMFlow | 光流估计模型 | MIT |
+| FlowFormer | 光流估计模型 | MIT |
+| UniMatch | 光流与立体匹配模型 | MIT |
+
+### 477. 图像分类模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ResNet | 图像分类模型 | MIT |
+| EfficientNet | 图像分类模型 | Apache-2.0 |
+| ConvNeXt | 图像分类模型 | MIT |
+| ViT | 视觉 Transformer 模型 | Apache-2.0 |
+| Swin Transformer | 视觉 Transformer 模型 | MIT |
+| MobileNet | 轻量图像分类模型 | Apache-2.0 |
+| RegNet | 图像分类模型 | MIT |
+
+### 478. 异常检测模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PatchCore | 工业异常检测模型 | Apache-2.0 |
+| PaDiM | 异常检测模型 | MIT |
+| FastFlow | 异常检测模型 | Apache-2.0 |
+| DRAEM | 异常检测模型 | MIT |
+| WinCLIP | 零样本异常检测模型 | MIT |
+| AnomalyCLIP | 零样本异常检测模型 | MIT |
+| SimpleNet | 异常检测模型 | MIT |
+
+### 479. 点云处理模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PointNet | 点云深度学习模型 | MIT |
+| PointNet++ | 点云深度学习模型 | MIT |
+| Point Transformer | 点云 Transformer 模型 | MIT |
+| KPConv | 点云卷积模型 | MIT |
+| RandLA-Net | 点云分割模型 | MIT |
+| MinkowskiNet | 稀疏卷积点云模型 | MIT |
+| SPVCNN | 点云分割模型 | MIT |
+
+### 480. 遥感基础模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SatMAE | 遥感预训练模型 | MIT |
+| Prithvi | 地球观测基础模型 | Apache-2.0 |
+| Clay | 地球观测基础模型 | Apache-2.0 |
+| SkySense | 遥感基础模型 | 源码可用 |
+| RingMo | 遥感基础模型 | 源码可用 |
+| DOFA | 遥感基础模型 | MIT |
+| RemoteCLIP | 遥感图文模型 | MIT |
 
 ## 许可证说明
 
