@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1176 个工具**，分为 168 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1218 个工具**，分为 174 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2023,6 +2023,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | UnifiedPush | 去中心化推送协议 | Apache-2.0 |
 | Pushsafer | 推送通知服务客户端 | MIT |
 | Matterbridge | 聊天平台消息桥接 | Apache-2.0 |
+
+### 169. 产品分析与用户行为
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Plausible | 隐私友好的网站分析 | AGPL-3.0 |
+| Umami | 隐私友好的网站分析 | MIT |
+| Matomo | 开源网站分析平台 | GPL-3.0 |
+| PostHog | 产品分析平台 | MIT |
+| OpenReplay | 会话回放与分析 | Elastic License 2.0（源码可用） |
+| Rybbit | 开源网站分析 | AGPL-3.0 |
+| Ackee | 自托管网站分析 | MIT |
+
+### 170. 客服与对话机器人
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Papercups | 开源在线客服聊天 | MIT |
+| Tiledesk | 客服与聊天机器人平台 | GPL-3.0 |
+| Botpress | 对话机器人平台 | AGPL-3.0 |
+| Rasa | 对话式 AI 框架 | Apache-2.0 |
+| ChatterBot | 聊天机器人库 | BSD-3-Clause |
+| Live Helper Chat | 在线客服系统 | Apache-2.0 |
+| Microsoft Bot Framework | 对话机器人开发框架 | MIT |
+
+### 171. 预约与日程管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Cal.com | 开源日程预约平台 | AGPL-3.0 |
+| Easy!Appointments | 预约管理系统 | GPL-3.0 |
+| Rallly | 活动时间投票工具 | AGPL-3.0 |
+| Framadate | 日期投票工具 | GPL-3.0 |
+| Radicale | CalDAV 与 CardDAV 服务器 | GPL-3.0 |
+| Baïkal | CalDAV 与 CardDAV 服务器 | GPL-3.0 |
+| AgenDAV | CalDAV 网页客户端 | GPL-3.0 |
+
+### 172. 论坛与社区平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Discourse | 现代论坛平台 | GPL-2.0 |
+| Flarum | 轻量论坛软件 | MIT |
+| NodeBB | Node.js 论坛平台 | GPL-3.0 |
+| Lemmy | 联邦式链接聚合社区 | AGPL-3.0 |
+| Mastodon | 联邦式社交网络 | AGPL-3.0 |
+| Misskey | 联邦式社交平台 | AGPL-3.0 |
+| Pleroma | 联邦式社交服务器 | AGPL-3.0 |
+
+### 173. 维基与问答平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MediaWiki | 维基软件平台 | GPL-2.0 |
+| XWiki | 企业维基平台 | LGPL-2.1 |
+| Question2Answer | 问答平台软件 | GPL-2.0 |
+| Apache Answer | 问答社区软件 | Apache-2.0 |
+| Scoold | 问答与知识共享平台 | Apache-2.0 |
+| Gollum | Git 驱动的维基引擎 | MIT |
+| TiddlyWiki | 单文件维基笔记本 | BSD-3-Clause |
+
+### 174. 博客与出版平台补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WriteFreely | 联邦式博客平台 | AGPL-3.0 |
+| Plume | 联邦式博客平台 | AGPL-3.0 |
+| Zola | 静态站点生成器 | MIT |
+| Pelican | Python 静态站点生成器 | AGPL-3.0 |
+| Nikola | 静态站点与博客生成器 | MIT |
+| Grav | 扁平文件内容管理系统 | MIT |
+| October CMS | Laravel 内容管理系统 | MIT |
 
 ## 许可证说明
 
