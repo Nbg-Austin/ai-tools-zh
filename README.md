@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1134 个工具**，分为 162 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1176 个工具**，分为 168 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1951,6 +1951,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Phosphor Icons | 灵活图标家族 | MIT |
 | Iconify | 图标框架与集合 | MIT |
 | Simple Icons | 品牌图标库 | CC0-1.0 |
+
+### 163. 无障碍与辅助技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NVDA | Windows 屏幕阅读器 | GPL-2.0 |
+| Orca | GNOME 屏幕阅读器 | LGPL-2.1 |
+| axe-core | Web 无障碍检测引擎 | MPL-2.0 |
+| Pa11y | 无障碍自动测试工具 | LGPL-3.0 |
+| Accessibility Insights | 无障碍检测工具集 | MIT |
+| eSpeak NG | 文本转语音合成器 | GPL-3.0 |
+| MaryTTS | 文本转语音系统 | LGPL-3.0 |
+
+### 164. 本地化与翻译管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Weblate | 持续本地化平台 | GPL-3.0 |
+| Pontoon | Mozilla 本地化平台 | BSD-3-Clause |
+| Tolgee | 开源本地化平台 | Apache-2.0 |
+| Translate Toolkit | 本地化文件工具集 | GPL-2.0 |
+| OmegaT | 计算机辅助翻译工具 | GPL-3.0 |
+| Poedit | gettext 翻译编辑器 | MIT |
+| Lokalise CLI | 本地化命令行工具 | Apache-2.0 |
+
+### 165. 代码格式化与 Lint 补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Biome | 前端格式化与 Lint 工具链 | MIT |
+| Oxlint | 高性能 JavaScript Linter | MIT |
+| Stylelint | CSS 样式检查工具 | MIT |
+| markdownlint | Markdown 规范检查 | MIT |
+| ShellCheck | Shell 脚本静态分析 | GPL-3.0 |
+| Hadolint | Dockerfile 检查工具 | GPL-3.0 |
+| TFLint | Terraform 检查工具 | MPL-2.0 |
+
+### 166. 依赖更新与仓库自动化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Renovate | 自动化依赖更新 | AGPL-3.0 |
+| pre-commit | Git 钩子管理框架 | MIT |
+| Husky | Git 钩子工具 | MIT |
+| lint-staged | 暂存文件 Lint 工具 | MIT |
+| semantic-release | 自动化版本发布 | MIT |
+| Release Please | 自动化发布 PR 生成 | Apache-2.0 |
+| Changesets | 多包版本管理 | MIT |
+
+### 167. 特征开关与实验平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Unleash | 特征开关管理平台 | Apache-2.0 |
+| Flagsmith | 特征开关与远程配置 | BSD-3-Clause |
+| GrowthBook | 特征开关与 A/B 测试 | MIT |
+| OpenFeature | 特征开关开放标准 SDK | Apache-2.0 |
+| Flipt | 自托管特征开关服务 | GPL-3.0 |
+| Flagr | 特征开关与 A/B 测试服务 | Apache-2.0 |
+| GoFeatureFlag | 特征开关工具 | MIT |
+
+### 168. 通知与消息推送
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Novu | 通知基础设施平台 | MIT |
+| Apprise | 多渠道通知库 | BSD-2-Clause |
+| ntfy | 推送通知服务 | Apache-2.0 |
+| Gotify | 自托管推送服务器 | MIT |
+| UnifiedPush | 去中心化推送协议 | Apache-2.0 |
+| Pushsafer | 推送通知服务客户端 | MIT |
+| Matterbridge | 聊天平台消息桥接 | Apache-2.0 |
 
 ## 许可证说明
 
