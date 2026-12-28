@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3402 个工具**，分为 486 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3444 个工具**，分为 492 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5839,6 +5839,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | DCASE Utilities | 声音事件检测工具 | MIT |
 | SEDNet | 声音事件检测模型 | MIT |
 | HEAR | 音频表征评测基准 | MIT |
+
+### 487. 文本分类模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| fastText | 文本分类与词向量工具 | MIT |
+| SetFit | 少样本文本分类框架 | Apache-2.0 |
+| ModernBERT | 编码器语言模型 | Apache-2.0 |
+| EuroBERT | 多语言编码器模型 | Apache-2.0 |
+| NeoBERT | 编码器语言模型 | MIT |
+| Ettin | 编码器语言模型 | Apache-2.0 |
+| mmBERT | 多语言编码器模型 | MIT |
+
+### 488. 命名实体识别模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GLiNER | 通用实体识别模型 | Apache-2.0 |
+| Flair | 序列标注框架 | MIT |
+| UniNER | 通用实体识别模型 | MIT |
+| NuNER | 实体识别模型 | MIT |
+| SpanMarker | 实体识别框架 | Apache-2.0 |
+| LUKE | 实体感知语言模型 | MIT |
+| W2NER | 实体识别模型 | MIT |
+
+### 489. 关系与事件抽取模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| REBEL | 关系抽取模型 | 源码可用 |
+| DeepKE | 知识抽取工具 | Apache-2.0 |
+| OpenNRE | 关系抽取框架 | MIT |
+| CasRel | 关系抽取模型 | MIT |
+| TPLinker | 关系抽取模型 | MIT |
+| OneIE | 事件抽取系统 | MIT |
+| Text2Event | 事件抽取模型 | MIT |
+
+### 490. 文本摘要模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| BART | 序列到序列预训练模型 | MIT |
+| PEGASUS | 摘要预训练模型 | Apache-2.0 |
+| ProphetNet | 序列到序列模型 | MIT |
+| LongT5 | 长文本摘要模型 | Apache-2.0 |
+| LED | 长文档摘要模型 | MIT |
+| BigBird | 长文本 Transformer | Apache-2.0 |
+| PRIMERA | 多文档摘要模型 | MIT |
+
+### 491. 问答与检索模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DPR | 稠密段落检索模型 | MIT |
+| FiD | 融合解码问答模型 | MIT |
+| REALM | 检索增强语言模型 | Apache-2.0 |
+| ORQA | 开放域问答模型 | Apache-2.0 |
+| RocketQA | 检索问答模型 | Apache-2.0 |
+| ANCE | 稠密检索模型 | MIT |
+| TAS-Balanced | 稠密检索模型 | Apache-2.0 |
+
+### 492. 文本生成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GPT-2 | 文本生成模型 | MIT |
+| GPT-Neo | 文本生成模型 | MIT |
+| GPT-J | 文本生成模型 | Apache-2.0 |
+| BLOOM | 多语言大模型 | BigScience RAIL |
+| OPT | 开放预训练模型 | 源码可用 |
+| Pythia | 语言模型套件 | Apache-2.0 |
+| MPT | 语言模型 | Apache-2.0 |
 
 ## 许可证说明
 
