@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **210 个工具**，分为 30 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **252 个工具**，分为 36 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -365,6 +365,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Autoware | 开源自动驾驶软件栈 | Apache-2.0 |
 | CARLA | 开源自动驾驶仿真模拟器 | MIT |
 | Waymo Open Dataset | Waymo 自动驾驶感知数据集 | Waymo Dataset License（非商业） |
+
+### 31. 提示词与结构化生成
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DSPy | 以程序化方式编写与优化提示词的框架 | MIT |
+| Outlines | 约束大模型生成结构化文本与 JSON | Apache-2.0 |
+| Instructor | 用 Pydantic 模型提取结构化输出 | MIT |
+| Pydantic AI | 类型安全的智能体框架，强调结构化结果校验 | MIT |
+| Mirascope | 以函数装饰器组织提示词与工具调用 | MIT |
+| Marvin | 面向结构化提取、分类与生成的 AI 工具库 | Apache-2.0 |
+| TypeChat | 微软的类型化自然语言接口与结构化响应库 | MIT |
+
+### 32. 嵌入与重排序
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Sentence Transformers | 文本与多模态嵌入模型训练和推理框架 | Apache-2.0 |
+| FlagEmbedding | BGE 系列嵌入与重排序模型的官方工具库 | MIT |
+| FastEmbed | 轻量快速的本地文本嵌入推理库 | Apache-2.0 |
+| Text Embeddings Inference | Hugging Face 的高性能嵌入模型推理服务 | Apache-2.0 |
+| Infinity | 高吞吐的嵌入与重排序模型推理服务 | MIT |
+| ColBERT | 基于后期交互的高效神经检索模型 | MIT |
+| ColPali | 面向文档页面图像的多模态检索模型 | MIT |
+
+### 33. AI 网关与模型路由
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LiteLLM | 以统一接口调用多家大模型并做路由与计费 | MIT |
+| Portkey AI Gateway | 多模型路由、回退与可观测性网关 | MIT |
+| Helicone | 大模型请求日志、缓存与成本分析平台 | Apache-2.0 |
+| Bifrost | 高性能多模型网关与负载均衡工具 | Apache-2.0 |
+| TensorZero | 大模型网关、评估与反馈优化平台 | Apache-2.0 |
+| Envoy AI Gateway | 基于 Envoy 的生成式 AI 流量网关 | Apache-2.0 |
+| Apache APISIX | 可扩展的 API 网关，支持 AI 代理插件 | Apache-2.0 |
+
+### 34. 机器翻译与本地化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Argos Translate | 可离线运行的开源神经机器翻译库 | MIT |
+| LibreTranslate | 自托管的机器翻译 API 服务 | AGPL-3.0 |
+| OpenNMT | 神经机器翻译与序列建模工具包 | MIT |
+| Marian | 高效的神经机器翻译训练与推理框架 | MIT |
+| MADLAD-400 | 谷歌的多语言机器翻译模型系列 | Apache-2.0 |
+| SeamlessM4T | Meta 的多语言语音与文本翻译模型 | CC-BY-NC 4.0 |
+| NLLB-200 | Meta 的 200 种语言机器翻译模型 | CC-BY-NC 4.0 |
+
+### 35. 图像修复与增强
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IOPaint | AI 图像修复、擦除与扩图工具 | Apache-2.0 |
+| rembg | 自动去除图片背景的工具与模型库 | MIT |
+| backgroundremover | 命令行与服务化的图片去背景工具 | MIT |
+| GFPGAN | 人脸照片修复与增强模型 | Apache-2.0 |
+| CodeFormer | 面向人脸复原的码本先验模型 | S-Lab License 1.0 |
+| Real-ESRGAN | 通用图像超分辨率与画质增强模型 | BSD-3-Clause |
+| Upscayl | 跨平台 AI 图片放大桌面应用 | AGPL-3.0 |
+
+### 36. 知识图谱与 GraphRAG
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Microsoft GraphRAG | 基于知识图谱的检索增强生成系统 | MIT |
+| LightRAG | 轻量快速的图结构检索增强生成框架 | MIT |
+| nano-graphrag | 简洁易读的 GraphRAG 参考实现 | MIT |
+| Neo4j | 主流图数据库，适合构建知识图谱 | GPL-3.0 |
+| Kuzu | 嵌入式图数据库，支持 Cypher 查询 | MIT |
+| Memgraph | 内存图数据库，面向实时图分析 | BSL 1.1 |
+| Apache AGE | 为 PostgreSQL 增加图查询能力的扩展 | Apache-2.0 |
 
 ## 许可证说明
 
