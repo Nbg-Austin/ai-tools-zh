@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **546 个工具**，分为 78 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **588 个工具**，分为 84 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -253,7 +253,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | RecBole | 统一的推荐系统算法与评测框架 | MIT |
 | LightFM | 混合推荐算法库，结合协同过滤与内容特征 | Apache-2.0 |
 | implicit | 隐式反馈协同过滤算法库 | MIT |
-| Sphinx | 高性能全文搜索引擎 | GPL-2.0 |
+| Stork | 极速的静态站点搜索库 | Apache-2.0 |
 | Vespa | 大规模实时搜索、推荐与排序引擎 | Apache-2.0 |
 | Meilisearch | 轻量快速的全文搜索引擎 | MIT |
 | Typesense | 面向开发者的容错全文搜索引擎 | GPL-3.0 |
@@ -563,7 +563,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | Dagster | 数据资产编排与管道平台 | Apache-2.0 |
-| PowerJob | 分布式任务调度与计算框架 | Apache-2.0 |
+| ElasticJob | 分布式弹性任务调度框架 | Apache-2.0 |
 | Temporal | 持久化工作流编排平台 | MIT |
 | Flyte | 机器学习与数据管道编排平台 | Apache-2.0 |
 | Kestra | 声明式数据与 AI 工作流编排平台 | Apache-2.0 |
@@ -786,7 +786,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | XXL-JOB | 分布式任务调度平台 | GPL-3.0 |
 | Apache DolphinScheduler | 分布式可视化工作流调度平台 | Apache-2.0 |
 | Azkaban | 批处理工作流调度器 | Apache-2.0 |
-| PowerJob | 分布式任务调度与计算框架 | Apache-2.0 |
+| ElasticJob | 分布式弹性任务调度框架 | Apache-2.0 |
 
 ### 66. API 网关与微服务
 
@@ -804,7 +804,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
-| Sphinx | 高性能全文搜索引擎 | GPL-2.0 |
+| Stork | 极速的静态站点搜索库 | Apache-2.0 |
 | Sonic | 轻量快速的搜索后端 | MPL-2.0 |
 | Quickwit | 云原生日志与全文搜索引擎 | AGPL-3.0 |
 | Apache Solr | 企业级全文搜索平台 | Apache-2.0 |
@@ -943,6 +943,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | MapLibre GL JS | 开源 Web 地图渲染库 | BSD-3-Clause |
 | GeoServer | 发布地理空间数据的服务器 | GPL-2.0 |
 | TileServer GL | 矢量与栅格地图瓦片服务器 | BSD-3-Clause |
+
+### 79. 备份与灾难恢复
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Restic | 快速安全的增量备份工具 | BSD-2-Clause |
+| BorgBackup | 去重压缩的备份工具 | BSD-3-Clause |
+| Duplicati | 加密增量备份到云存储的工具 | LGPL-2.1 |
+| Kopia | 快速安全的备份与恢复工具 | Apache-2.0 |
+| Velero | Kubernetes 集群备份与迁移工具 | Apache-2.0 |
+| Bacula | 企业级网络备份系统 | AGPL-3.0 |
+| Duplicity | 加密增量备份工具 | GPL-2.0 |
+
+### 80. 网络工具与代理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WireGuard | 现代高效的 VPN 协议与工具 | GPL-2.0 |
+| OpenVPN | 开源 VPN 解决方案 | GPL-2.0 |
+| Tailscale | 基于 WireGuard 的零配置组网工具 | BSD-3-Clause |
+| frp | 快速反向代理与内网穿透工具 | Apache-2.0 |
+| Caddy | 自动 HTTPS 的 Web 服务器 | Apache-2.0 |
+| HAProxy | 高可用负载均衡与代理服务器 | GPL-2.0 |
+| Squid | Web 代理缓存服务器 | GPL-2.0 |
+
+### 81. 媒体服务器与流媒体
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Jellyfin | 自托管媒体服务器 | GPL-2.0 |
+| Kodi | 跨平台媒体中心软件 | GPL-2.0 |
+| Navidrome | 自托管音乐服务器 | GPL-3.0 |
+| Owncast | 自托管直播服务器 | MIT |
+| PeerTube | 去中心化视频平台 | AGPL-3.0 |
+| Immich | 自托管照片与视频管理平台 | AGPL-3.0 |
+| PhotoPrism | AI 驱动的照片管理应用 | AGPL-3.0 |
+
+### 82. 智能家居与物联网
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Home Assistant | 开源智能家居自动化平台 | Apache-2.0 |
+| openHAB | 厂商中立的智能家居平台 | EPL-2.0 |
+| ESPHome | 以配置生成 ESP 设备固件的工具 | GPL-3.0 |
+| Eclipse Mosquitto | 轻量 MQTT 消息代理 | EPL-2.0 / EDL-1.0 |
+| Zigbee2MQTT | 将 Zigbee 设备桥接到 MQTT 的工具 | GPL-3.0 |
+| Node-RED | 可视化流程编程工具 | Apache-2.0 |
+| ThingsBoard | 开源物联网平台 | Apache-2.0 |
+
+### 83. 财务与记账
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GnuCash | 个人与小企业财务软件 | GPL-2.0 |
+| Firefly III | 自托管个人财务管理工具 | AGPL-3.0 |
+| Actual Budget | 本地优先的预算管理工具 | MIT |
+| Beancount | 纯文本复式记账工具 | GPL-2.0 |
+| Ledger | 命令行复式记账工具 | BSD-3-Clause |
+| ERPNext | 开源企业资源计划系统 | GPL-3.0 |
+| Akaunting | 在线会计软件 | GPL-3.0 |
+
+### 84. 内容管理与建站
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WordPress | 全球广泛使用的内容管理系统 | GPL-2.0 |
+| Ghost | 面向出版与博客的内容平台 | MIT |
+| Strapi | 无头内容管理系统 | MIT |
+| Payload | TypeScript 无头 CMS 与应用框架 | MIT |
+| Keystone | 面向开发者的无头 CMS | MIT |
+| Wagtail | 基于 Django 的内容管理系统 | BSD-3-Clause |
+| Directus | 开源数据平台与无头 CMS | MSCL（源码可用） |
 
 ## 许可证说明
 
