@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1302 个工具**，分为 186 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1344 个工具**，分为 192 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2239,6 +2239,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Islandora | 数字仓储框架 | GPL-3.0 |
 | Hyrax | 数字仓储应用 | Apache-2.0 |
 | DSpace | 机构知识库系统 | BSD-3-Clause |
+
+### 187. 气象数据与天气工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Open-Meteo | 开源天气预报 API | AGPL-3.0 |
+| wttr.in | 终端天气预报服务 | Apache-2.0 |
+| Meteostat | 历史气象数据工具 | MIT |
+| Herbie | 气象模式数据获取 | MIT |
+| cfgrib | GRIB 气象数据读取 | Apache-2.0 |
+| Py-ART | 天气雷达数据处理 | BSD-3-Clause |
+| wgrib2 | GRIB2 数据处理工具 | GPL-2.0 |
+
+### 188. 地震与地质科学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ObsPy | 地震学数据处理框架 | LGPL-3.0 |
+| SeisComP | 地震监测系统 | AGPL-3.0 |
+| GMT | 地球科学绘图工具 | LGPL-3.0 |
+| GemPy | 三维地质建模 | EUPL-1.2 |
+| LoopStructural | 地质结构建模 | MIT |
+| SimPEG | 地球物理模拟与反演 | MIT |
+| Madagascar | 地球物理数据处理 | GPL-2.0 |
+
+### 189. 化学工程与过程模拟
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DWSIM | 化工过程模拟器 | GPL-3.0 |
+| Cantera | 化学动力学与热力学 | BSD-3-Clause |
+| CoolProp | 热物理性质计算库 | MIT |
+| OpenModelica | 系统建模与仿真 | OSMC-PL |
+| IDAES | 过程系统工程平台 | BSD-3-Clause |
+| BioSTEAM | 生物精炼过程模拟 | UIUC |
+| Thermo | 热力学性质计算库 | MIT |
+
+### 190. 土木与结构工程
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenSees | 地震工程模拟框架 | BSD-3-Clause |
+| Code_Aster | 结构力学有限元软件 | GPL-3.0 |
+| CalculiX | 有限元分析软件 | GPL-2.0 |
+| Elmer FEM | 多物理场有限元软件 | GPL-2.0 |
+| FEniCS | 有限元计算平台 | LGPL-3.0 |
+| deal.II | 有限元计算库 | LGPL-2.1 |
+| MFEM | 有限元方法库 | BSD-3-Clause |
+
+### 191. 机械工程与网格生成
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Salome | 仿真前后处理平台 | LGPL-2.1 |
+| Netgen | 网格生成软件 | LGPL-2.1 |
+| Gmsh | 网格生成软件 | GPL-2.0 |
+| OpenCascade | CAD 内核 | LGPL-2.1 |
+| FEBio | 生物力学有限元软件 | MIT |
+| Code_Saturne | 计算流体动力学软件 | GPL-2.0 |
+| preCICE | 多物理场耦合库 | LGPL-3.0 |
+
+### 192. 电子设计与电路仿真
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ngspice | 电路仿真器 | BSD-3-Clause |
+| Qucs-S | 电路仿真软件 | GPL-2.0 |
+| Fritzing | 电子原型设计工具 | GPL-3.0 |
+| gEDA | 电子设计自动化套件 | GPL-2.0 |
+| Xschem | 电路原理图编辑器 | GPL-2.0 |
+| Magic VLSI | 集成电路版图工具 | MIT |
+| OpenROAD | 芯片物理设计工具 | BSD-3-Clause |
 
 ## 许可证说明
 
