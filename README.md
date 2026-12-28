@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1344 个工具**，分为 192 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1386 个工具**，分为 198 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2311,6 +2311,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Xschem | 电路原理图编辑器 | GPL-2.0 |
 | Magic VLSI | 集成电路版图工具 | MIT |
 | OpenROAD | 芯片物理设计工具 | BSD-3-Clause |
+
+### 193. 数学与符号计算补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SageMath | 开源数学软件系统 | GPL-3.0 |
+| Maxima | 计算机代数系统 | GPL-2.0 |
+| GAP | 计算离散代数系统 | GPL-2.0 |
+| PARI/GP | 数论计算系统 | GPL-2.0 |
+| Singular | 交换代数计算系统 | GPL-2.0 |
+| Macaulay2 | 代数几何计算系统 | GPL-2.0 |
+| Rocq | 定理证明助手 | LGPL-2.1 |
+
+### 194. 形式验证与定理证明
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Isabelle | 定理证明助手 | BSD-3-Clause |
+| Agda | 依赖类型编程语言 | MIT |
+| Idris 2 | 依赖类型编程语言 | BSD-3-Clause |
+| Dafny | 验证感知编程语言 | MIT |
+| TLA+ | 系统规约语言 | MIT |
+| Alloy | 轻量形式建模工具 | MIT |
+| K Framework | 语言语义框架 | BSD-3-Clause |
+
+### 195. 编译器与语言工具链
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LLVM | 编译器基础设施 | Apache-2.0 |
+| GCC | GNU 编译器集合 | GPL-3.0 |
+| Clang | C 语言家族前端 | Apache-2.0 |
+| Babel | JavaScript 编译器 | MIT |
+| SWC | 高性能 JavaScript 编译器 | Apache-2.0 |
+| Oxc | JavaScript 工具链 | MIT |
+| TypeScript | 类型化 JavaScript 语言 | Apache-2.0 |
+
+### 196. WebAssembly 工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Wasmtime | WebAssembly 运行时 | Apache-2.0 |
+| Wasmer | WebAssembly 运行时 | MIT |
+| WasmEdge | WebAssembly 运行时 | Apache-2.0 |
+| WABT | WebAssembly 工具包 | Apache-2.0 |
+| wasm-pack | Rust 到 Wasm 构建工具 | MIT |
+| Binaryen | WebAssembly 编译器工具链 | Apache-2.0 |
+| AssemblyScript | TypeScript 到 Wasm 编译器 | Apache-2.0 |
+
+### 197. 数据库代理与连接池
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PgBouncer | PostgreSQL 连接池 | ISC |
+| Pgpool-II | PostgreSQL 中间件 | BSD-3-Clause |
+| ProxySQL | MySQL 代理 | GPL-3.0 |
+| HikariCP | JDBC 连接池 | Apache-2.0 |
+| SQLx | Rust 异步 SQL 工具包 | MIT |
+| Diesel | Rust ORM 框架 | MIT |
+| Odyssey | PostgreSQL 连接池 | BSD-3-Clause |
+
+### 198. 搜索引擎内核补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Elasticsearch | 分布式搜索引擎 | Elastic License 2.0（源码可用） |
+| OpenSearch | 分布式搜索引擎 | Apache-2.0 |
+| Apache Lucene | 全文检索库 | Apache-2.0 |
+| Bleve | Go 全文检索库 | Apache-2.0 |
+| ZincSearch | 轻量搜索引擎 | Apache-2.0 |
+| ParadeDB | PostgreSQL 搜索扩展 | AGPL-3.0 |
+| Xapian | 开源搜索库 | GPL-2.0 |
 
 ## 许可证说明
 
