@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **378 个工具**，分为 54 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **420 个工具**，分为 60 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -653,6 +653,80 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Inspect AI | 英国 AI 安全研究所的模型评测框架 | MIT |
 | SWE-bench | 以真实 GitHub 问题评测代码修复能力的基准 | MIT |
 | LiveCodeBench | 持续更新的代码生成评测基准 | MIT |
+
+
+
+### 55. 数据库与数据基础设施
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PostgreSQL | 功能强大的开源关系型数据库 | PostgreSQL License |
+| MySQL | 广泛使用的开源关系型数据库 | GPL-2.0 |
+| Redis | 内存键值数据库，常作缓存与消息队列 | RSALv2 / SSPL（源码可用） |
+| MongoDB | 文档型 NoSQL 数据库 | SSPL（源码可用） |
+| Apache Kafka | 分布式事件流与消息平台 | Apache-2.0 |
+| Apache Spark | 大规模数据处理与分析引擎 | Apache-2.0 |
+| ClickHouse | 面向分析场景的列式数据库 | Apache-2.0 |
+
+### 56. Web 开发与 API 框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FastAPI | 高性能 Python API 框架，自带交互式文档 | MIT |
+| Django | Python 全栈 Web 框架，含 ORM 与后台 | BSD-3-Clause |
+| Flask | 轻量 Python Web 微框架 | BSD-3-Clause |
+| React | 构建用户界面的 JavaScript 库 | MIT |
+| Vue.js | 渐进式前端 JavaScript 框架 | MIT |
+| Next.js | 基于 React 的全栈 Web 框架 | MIT |
+| Express | Node.js 的极简 Web 框架 | MIT |
+
+### 57. DevOps 与云原生
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Kubernetes | 容器编排平台，自动化部署与扩缩容 | Apache-2.0 |
+| Docker | 容器化打包与运行应用的平台 | Apache-2.0 |
+| Prometheus | 云原生监控与告警系统 | Apache-2.0 |
+| Grafana | 数据可视化与监控仪表盘平台 | AGPL-3.0 |
+| Helm | Kubernetes 的包管理器 | Apache-2.0 |
+| Ansible | 无代理的自动化配置与部署工具 | GPL-3.0 |
+| Terraform | 基础设施即代码工具 | BUSL-1.1（源码可用） |
+
+### 58. 网络安全与渗透测试
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Metasploit | 渗透测试框架 | BSD-3-Clause |
+| Nmap | 网络发现与端口扫描工具 | NPSL |
+| Wireshark | 网络协议分析与抓包工具 | GPL-2.0 |
+| OWASP ZAP | Web 应用安全扫描代理 | Apache-2.0 |
+| sqlmap | SQL 注入自动检测与利用工具 | GPL-2.0 |
+| Hashcat | 高速密码哈希恢复工具 | MIT |
+| John the Ripper | 密码强度审计与破解工具 | GPL-2.0 |
+
+### 59. 终端与开发效率
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ripgrep | 极速的递归文本搜索工具 | MIT / Unlicense |
+| fd | 简单快速的文件查找工具 | MIT / Apache-2.0 |
+| fzf | 命令行模糊查找工具 | MIT |
+| tmux | 终端复用器，支持分屏与会话保持 | ISC |
+| Neovim | 高度可扩展的终端文本编辑器 | Apache-2.0（部分 Vim 许可证） |
+| Git | 分布式版本控制系统 | GPL-2.0 |
+| jq | 命令行 JSON 处理工具 | MIT |
+
+### 60. 静态站点与文档站
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Hugo | 极速的静态站点生成器 | Apache-2.0 |
+| Jekyll | 简单的静态站点与博客生成器 | MIT |
+| Astro | 面向内容站点的现代 Web 框架 | MIT |
+| Docusaurus | Meta 的文档站生成器 | MIT |
+| MkDocs | 以 Markdown 构建项目文档的工具 | BSD-2-Clause |
+| VitePress | Vue 生态的静态站点生成器 | MIT |
+| Hexo | 快速简洁的博客框架 | MIT |
 
 ## 许可证说明
 
