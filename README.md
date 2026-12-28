@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **798 个工具**，分为 114 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **840 个工具**，分为 120 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1375,6 +1375,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Ehcache | Java 缓存库 | Apache-2.0 |
 | Caffeine | 高性能 Java 缓存库 | Apache-2.0 |
 | Garnet | 微软的远程缓存存储 | MIT |
+
+### 115. 图数据库与时序数据库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| InfluxDB | 时序数据库 | MIT |
+| TimescaleDB | PostgreSQL 时序扩展数据库 | Apache-2.0 / TSL |
+| QuestDB | 高性能时序数据库 | Apache-2.0 |
+| TDengine | 面向物联网的时序数据库 | AGPL-3.0 |
+| Apache IoTDB | 物联网时序数据库 | Apache-2.0 |
+| ArangoDB | 多模型数据库 | Apache-2.0 |
+| JanusGraph | 分布式图数据库 | Apache-2.0 |
+
+### 116. 数据仓库与湖仓
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache Hive | 数据仓库软件 | Apache-2.0 |
+| Apache Iceberg | 开放表格式 | Apache-2.0 |
+| Delta Lake | 开放存储框架 | Apache-2.0 |
+| Apache Hudi | 数据湖表格式 | Apache-2.0 |
+| Trino | 分布式 SQL 查询引擎 | Apache-2.0 |
+| Presto | 分布式 SQL 查询引擎 | Apache-2.0 |
+| Apache Doris | 实时分析数据库 | Apache-2.0 |
+
+### 117. ETL 与数据集成
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache NiFi | 数据流自动化系统 | Apache-2.0 |
+| Airbyte | 数据集成平台 | ELv2（源码可用） |
+| Meltano | 开源 ELT 平台 | MIT |
+| Debezium | 变更数据捕获平台 | Apache-2.0 |
+| Apache SeaTunnel | 数据集成工具 | Apache-2.0 |
+| DataX | 异构数据源同步工具 | Apache-2.0 |
+| Apache Flink CDC | 流式数据集成框架 | Apache-2.0 |
+
+### 118. 流处理引擎
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache Flink | 流批一体处理框架 | Apache-2.0 |
+| Apache Storm | 分布式实时计算系统 | Apache-2.0 |
+| Apache Samza | 分布式流处理框架 | Apache-2.0 |
+| ksqlDB | Kafka 流式 SQL 数据库 | Confluent Community License（源码可用） |
+| Materialize | 实时数据仓库 | BSL-1.1（源码可用） |
+| RisingWave | 云原生流数据库 | Apache-2.0 |
+| Bytewax | Python 流处理框架 | MIT |
+
+### 119. 任务队列与后台作业
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Sidekiq | Ruby 后台作业框架 | LGPL-3.0 |
+| BullMQ | Node.js 任务队列 | MIT |
+| RQ | Python 任务队列 | BSD-3-Clause |
+| Huey | 轻量 Python 任务队列 | MIT |
+| Dramatiq | Python 后台任务处理库 | LGPL-3.0 |
+| Asynq | Go 分布式任务队列 | MIT |
+| Faktory | 后台作业服务器 | AGPL-3.0 |
+
+### 120. Web 服务器与应用服务器
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache HTTP Server | 广泛使用的 Web 服务器 | Apache-2.0 |
+| Apache Tomcat | Java Servlet 容器 | Apache-2.0 |
+| Eclipse Jetty | Java Web 服务器与 Servlet 容器 | Apache-2.0 / EPL-2.0 |
+| Undertow | 高性能 Java Web 服务器 | Apache-2.0 |
+| WildFly | Java 应用服务器 | LGPL-2.1 |
+| Eclipse GlassFish | Jakarta EE 应用服务器 | EPL-2.0 / GPL-2.0 |
+| Lighttpd | 轻量 Web 服务器 | BSD-3-Clause |
 
 ## 许可证说明
 
