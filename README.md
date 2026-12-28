@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **504 个工具**，分为 72 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **546 个工具**，分为 78 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -253,7 +253,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | RecBole | 统一的推荐系统算法与评测框架 | MIT |
 | LightFM | 混合推荐算法库，结合协同过滤与内容特征 | Apache-2.0 |
 | implicit | 隐式反馈协同过滤算法库 | MIT |
-| Apache Lucene | 全文搜索核心库 | Apache-2.0 |
+| Sphinx | 高性能全文搜索引擎 | GPL-2.0 |
 | Vespa | 大规模实时搜索、推荐与排序引擎 | Apache-2.0 |
 | Meilisearch | 轻量快速的全文搜索引擎 | MIT |
 | Typesense | 面向开发者的容错全文搜索引擎 | GPL-3.0 |
@@ -563,7 +563,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | Dagster | 数据资产编排与管道平台 | Apache-2.0 |
-| JobRunr | Java 后台任务调度库 | LGPL-3.0 |
+| PowerJob | 分布式任务调度与计算框架 | Apache-2.0 |
 | Temporal | 持久化工作流编排平台 | MIT |
 | Flyte | 机器学习与数据管道编排平台 | Apache-2.0 |
 | Kestra | 声明式数据与 AI 工作流编排平台 | Apache-2.0 |
@@ -786,7 +786,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | XXL-JOB | 分布式任务调度平台 | GPL-3.0 |
 | Apache DolphinScheduler | 分布式可视化工作流调度平台 | Apache-2.0 |
 | Azkaban | 批处理工作流调度器 | Apache-2.0 |
-| JobRunr | Java 后台任务调度库 | LGPL-3.0 |
+| PowerJob | 分布式任务调度与计算框架 | Apache-2.0 |
 
 ### 66. API 网关与微服务
 
@@ -804,7 +804,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
-| Apache Lucene | 全文搜索核心库 | Apache-2.0 |
+| Sphinx | 高性能全文搜索引擎 | GPL-2.0 |
 | Sonic | 轻量快速的搜索后端 | MPL-2.0 |
 | Quickwit | 云原生日志与全文搜索引擎 | AGPL-3.0 |
 | Apache Solr | 企业级全文搜索平台 | Apache-2.0 |
@@ -871,6 +871,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Bazel | 可扩展的构建与测试工具 | Apache-2.0 |
 | CMake | 跨平台构建系统生成器 | BSD-3-Clause |
 | pnpm | 快速节省磁盘空间的包管理器 | MIT |
+
+### 73. 容器与虚拟化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Podman | 无守护进程的容器引擎 | Apache-2.0 |
+| containerd | 行业标准的容器运行时 | Apache-2.0 |
+| runc | OCI 容器运行时 | Apache-2.0 |
+| CRI-O | 面向 Kubernetes 的轻量容器运行时 | Apache-2.0 |
+| QEMU | 通用机器模拟器与虚拟化工具 | GPL-2.0 |
+| VirtualBox | 跨平台虚拟机软件 | GPL-3.0 |
+| Proxmox VE | 开源虚拟化管理平台 | AGPL-3.0 |
+
+### 74. 日志与可观测性
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Grafana Loki | 高效的日志聚合系统 | AGPL-3.0 |
+| Fluent Bit | 轻量日志与指标采集处理器 | Apache-2.0 |
+| Vector | 高性能可观测性数据管道 | MPL-2.0 |
+| OpenTelemetry | 遥测数据采集的厂商中立标准与工具集 | Apache-2.0 |
+| Jaeger | 分布式链路追踪系统 | Apache-2.0 |
+| Zipkin | 分布式链路追踪系统 | Apache-2.0 |
+| Graylog | 日志管理与分析平台 | SSPL（源码可用） |
+
+### 75. 配置管理与基础设施
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| etcd | 分布式键值存储，Kubernetes 的数据后端 | Apache-2.0 |
+| OpenTofu | Terraform 的开源分支，基础设施即代码工具 | MPL-2.0 |
+| Pulumi | 以通用编程语言定义云基础设施 | Apache-2.0 |
+| Crossplane | 以 Kubernetes 方式管理云资源的框架 | Apache-2.0 |
+| Argo CD | Kubernetes 的声明式 GitOps 持续交付工具 | Apache-2.0 |
+| Consul | 服务发现与服务网格工具 | BUSL-1.1（源码可用） |
+| Vault | 密钥与敏感数据管理工具 | BUSL-1.1（源码可用） |
+
+### 76. 持续集成与交付
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Jenkins | 老牌自动化服务器，支持 CI/CD 流水线 | MIT |
+| Drone | 容器原生持续集成平台 | Apache-2.0 |
+| Woodpecker CI | 简单的容器原生持续集成引擎 | Apache-2.0 |
+| Concourse | 基于资源的持续集成系统 | Apache-2.0 |
+| Spinnaker | 多云持续交付平台 | Apache-2.0 |
+| Tekton | Kubernetes 原生 CI/CD 框架 | Apache-2.0 |
+| Dagger | 可编程的 CI/CD 引擎 | Apache-2.0 |
+
+### 77. 邮件与通信工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Postfix | 高性能邮件传输代理 | EPL-2.0 / IPL-1.0 |
+| Dovecot | 安全的 IMAP 与 POP3 邮件服务器 | LGPL-2.1 / MIT |
+| mailcow | 容器化的邮件服务器套件 | GPL-3.0 |
+| Rocket.Chat | 可自托管的团队聊天平台 | MIT |
+| Mattermost | 开源团队协作与消息平台 | MIT |
+| Matrix Synapse | Matrix 协议的参考服务器实现 | AGPL-3.0 |
+| Zulip | 以话题组织讨论的团队聊天工具 | Apache-2.0 |
+
+### 78. 地理信息与地图
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| QGIS | 桌面地理信息系统 | GPL-2.0 |
+| PostGIS | PostgreSQL 的空间数据库扩展 | GPL-2.0 |
+| Leaflet | 轻量交互式地图 JavaScript 库 | BSD-2-Clause |
+| OpenLayers | 高性能 Web 地图库 | BSD-2-Clause |
+| MapLibre GL JS | 开源 Web 地图渲染库 | BSD-3-Clause |
+| GeoServer | 发布地理空间数据的服务器 | GPL-2.0 |
+| TileServer GL | 矢量与栅格地图瓦片服务器 | BSD-3-Clause |
 
 ## 许可证说明
 
