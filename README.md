@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2436 个工具**，分为 348 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2478 个工具**，分为 354 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4183,6 +4183,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | FundusScope | 眼底影像分析工具 | MIT |
 | RetiZero | 视网膜基础模型 | MIT |
 | OphthaNet | 眼科影像模型 | MIT |
+
+### 349. 心血管影像分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Segment | 心脏磁共振分析软件 | 源码可用 |
+| Circle CVI | 心脏磁共振分析软件 | 源码可用 |
+| QAngio | 冠脉造影定量分析软件 | 源码可用 |
+| Medis Suite | 心血管影像分析平台 | 源码可用 |
+| cvi42 | 心脏磁共振分析软件 | 源码可用 |
+| VMTK | 血管建模工具包 | BSD-3-Clause |
+| SimVascular | 心血管建模仿真平台 | BSD-3-Clause |
+
+### 350. 骨科与生物力学补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AnyBody Modeling System | 肌肉骨骼建模软件 | 源码可用 |
+| ArtiSynth | 生物力学建模平台 | GPL-3.0 |
+| FEBio Studio | 有限元建模软件 | MIT |
+| OpenSim Creator | 肌肉骨骼模型编辑器 | Apache-2.0 |
+| SCONE | 预测仿真优化工具 | Apache-2.0 |
+| Hyfydy | 肌肉骨骼仿真引擎 | 源码可用 |
+| CEINMS | 神经肌肉骨骼建模工具箱 | GPL-3.0 |
+
+### 351. 皮肤科影像分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ISIC Archive | 皮肤镜影像档案 | CC BY 4.0 |
+| DermEngine | 皮肤科影像平台 | 源码可用 |
+| DermaVision | 皮肤病变分析工具 | MIT |
+| SkinVision | 皮肤病变筛查应用 | 源码可用 |
+| MoleMapper | 痣监测研究应用 | MIT |
+| HAM10000 | 皮肤镜影像数据集 | CC BY-NC 4.0 |
+| Derm7pt | 皮肤病变数据集 | CC BY 4.0 |
+
+### 352. 内窥镜与手术视频分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| EndoVis | 内窥镜视觉挑战平台 | CC BY 4.0 |
+| Cholec80 | 腹腔镜手术视频数据集 | 源码可用 |
+| HeiChole | 手术视频数据集 | CC BY 4.0 |
+| SurgicalDataScience | 手术数据科学平台 | MIT |
+| EndoSLAM | 内窥镜同步定位数据集 | CC BY 4.0 |
+| ColonSegNet | 结肠镜息肉分割模型 | MIT |
+| Kvasir-SEG | 息肉分割数据集 | CC BY 4.0 |
+
+### 353. 超声影像分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| UltraSound ToolKit | 超声影像处理库 | GPL-3.0 |
+| PLUS Toolkit | 影像引导干预工具包 | BSD-3-Clause |
+| SlicerIGT | 影像引导治疗扩展 | BSD-3-Clause |
+| OpenIGTLink | 影像引导治疗通信协议 | BSD-3-Clause |
+| MUST | 超声仿真工具箱 | GPL-3.0 |
+| Field II | 超声场仿真程序 | 源码可用 |
+| k-Wave | 声波仿真工具箱 | LGPL-3.0 |
+
+### 354. 麻醉与重症监护数据
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| VitalDB | 手术生命体征数据集 | CC BY 4.0 |
+| MIMIC-IV | 重症监护数据库 | 源码可用 |
+| eICU Collaborative Research Database | 重症监护数据库 | 源码可用 |
+| OpenICE | 医疗设备互操作平台 | Apache-2.0 |
+| MD PnP | 医疗设备即插即用框架 | Apache-2.0 |
+| VitalRecorder | 生命体征记录软件 | MIT |
+| PhysioNet | 生理信号资源平台 | ODbL |
 
 ## 许可证说明
 
