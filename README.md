@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **336 个工具**，分为 48 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **378 个工具**，分为 54 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -581,6 +581,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | SRS | 实时流媒体服务器，支持 RTMP/WebRTC 等协议 | MIT |
 | OBS Studio | 直播与录屏软件 | GPL-2.0 |
 | GStreamer | 多媒体管线框架 | LGPL-2.1 | 
+
+### 49. 智能体记忆与上下文管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mem0 | 为智能体提供长期记忆层，支持记忆的增删与检索 | Apache-2.0 |
+| Letta | 有状态智能体平台，支持长期记忆与上下文管理 | Apache-2.0 |
+| Zep | 面向智能体的长期记忆与知识图谱服务 | Apache-2.0 |
+| Graphiti | 构建时序知识图谱，为智能体提供动态记忆 | Apache-2.0 |
+| Cognee | 将数据转为知识图谱与向量记忆的框架 | Apache-2.0 |
+| LangMem | LangChain 生态的智能体长期记忆工具库 | MIT |
+| Memobase | 用户画像与长期记忆后端服务 | Apache-2.0 |
+
+### 50. 模型量化与压缩
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AutoGPTQ | GPTQ 量化模型的加载与推理工具 | MIT |
+| AutoAWQ | AWQ 激活感知权重量化工具 | MIT |
+| bitsandbytes | 8 位与 4 位量化及优化器库 | MIT |
+| HQQ | 无校准数据的半二次量化方法库 | Apache-2.0 |
+| torchao | PyTorch 官方的量化与稀疏化优化库 | BSD-3-Clause |
+| Optimum | Hugging Face 的模型加速与量化工具集 | Apache-2.0 |
+| SmoothQuant | 平滑激活分布以实现 W8A8 量化的方法与代码 | MIT |
+
+### 51. 大模型训练基础设施
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DeepSpeed | 微软的分布式训练优化库，含 ZeRO 与流水线并行 | Apache-2.0 |
+| Megatron-LM | NVIDIA 的大规模 Transformer 训练框架 | BSD-3-Clause（见上游） |
+| Colossal-AI | 大模型并行训练系统，支持多种并行策略 | Apache-2.0 |
+| FairScale | PyTorch 的分布式训练与模型并行扩展库 | MIT |
+| Accelerate | Hugging Face 的分布式训练简化库 | Apache-2.0 |
+| torchtune | PyTorch 官方的大模型微调库 | BSD-3-Clause |
+| SWIFT | 魔搭社区的大模型训练与微调框架 | Apache-2.0 |
+
+### 52. 语音克隆与实时对话
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GPT-SoVITS | 少样本语音克隆与文本转语音工具 | MIT |
+| CosyVoice | 阿里的多语言语音合成与克隆模型 | Apache-2.0 |
+| Fish Speech | 零样本语音克隆与合成模型 | CC BY-NC-SA 4.0 |
+| ChatTTS | 面向对话场景的生成式语音合成模型 | CC BY-NC 4.0 |
+| OpenVoice | 跨语言即时语音克隆工具 | MIT |
+| RealtimeTTS | 低延迟流式文本转语音库 | MIT |
+| Pipecat | 构建实时语音与多模态智能体的框架 | BSD-2-Clause |
+
+### 53. AI 搜索与深度研究
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Perplexica | 开源 AI 搜索引擎，聚合网络检索与大模型回答 | MIT |
+| SearXNG | 可自托管的元搜索引擎，注重隐私 | AGPL-3.0 |
+| GPT Researcher | 自主网络调研并生成研究报告的智能体 | Apache-2.0 |
+| STORM | 斯坦福的长文研究与大纲生成系统 | MIT |
+| MindSearch | 多智能体协作的深度网络搜索框架 | Apache-2.0 |
+| Open Deep Research | LangChain 的开源深度研究智能体 | MIT |
+| Jina Reader | 将网页转换为大模型可读文本的阅读器 | Apache-2.0 |
+
+### 54. 模型评测与基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenCompass | 上海人工智能实验室的大模型评测平台 | Apache-2.0 |
+| VLMEvalKit | 多模态大模型评测工具包 | Apache-2.0 |
+| EvalScope | 魔搭社区的模型评测与性能测试框架 | Apache-2.0 |
+| lighteval | Hugging Face 的大模型评测框架 | MIT |
+| Inspect AI | 英国 AI 安全研究所的模型评测框架 | MIT |
+| SWE-bench | 以真实 GitHub 问题评测代码修复能力的基准 | MIT |
+| LiveCodeBench | 持续更新的代码生成评测基准 | MIT |
 
 ## 许可证说明
 
