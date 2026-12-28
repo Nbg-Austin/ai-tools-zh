@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3150 个工具**，分为 450 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3192 个工具**，分为 456 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5407,6 +5407,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Continuous Batching | 连续批处理技术 | Apache-2.0 |
 | Chunked Prefill | 分块预填充技术 | Apache-2.0 |
 | Prefix Caching | 前缀缓存技术 | Apache-2.0 |
+
+### 451. 混合专家模型技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mixtral | 混合专家语言模型 | Apache-2.0 |
+| DeepSeekMoE | 混合专家架构 | MIT |
+| Switch Transformer | 稀疏混合专家模型 | Apache-2.0 |
+| GShard | 混合专家模型框架 | Apache-2.0 |
+| Tutel | 混合专家优化库 | MIT |
+| Fairseq MoE | 混合专家训练工具 | MIT |
+| MegaBlocks | 稀疏混合专家系统 | Apache-2.0 |
+
+### 452. 状态空间模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mamba | 状态空间语言模型 | Apache-2.0 |
+| Mamba-2 | 状态空间语言模型 | Apache-2.0 |
+| S4 | 结构化状态空间模型 | Apache-2.0 |
+| Hyena | 长卷积序列模型 | Apache-2.0 |
+| RWKV | 线性注意力语言模型 | Apache-2.0 |
+| RetNet | 保留网络架构 | MIT |
+| Griffin | 门控线性循环模型 | Apache-2.0 |
+
+### 453. 扩散模型技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DDPM | 去噪扩散概率模型 | MIT |
+| DDIM | 去噪扩散隐式模型 | MIT |
+| Stable Diffusion | 文本到图像扩散模型 | CreativeML Open RAIL-M |
+| SDXL | 高分辨率图像扩散模型 | CreativeML Open RAIL++-M |
+| ControlNet | 扩散模型控制技术 | Apache-2.0 |
+| IP-Adapter | 图像提示适配器 | Apache-2.0 |
+| AnimateDiff | 视频生成扩散工具 | Apache-2.0 |
+
+### 454. 生成模型技术补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Flow Matching | 流匹配生成技术 | MIT |
+| Rectified Flow | 整流生成技术 | MIT |
+| Consistency Models | 一致性生成模型 | MIT |
+| GAN | 生成对抗网络 | MIT |
+| VAE | 变分自编码器 | MIT |
+| Normalizing Flows | 归一化流模型 | MIT |
+| Energy-Based Models | 能量生成模型 | MIT |
+
+### 455. 令牌化工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SentencePiece | 子词令牌化工具 | Apache-2.0 |
+| tiktoken | 快速令牌化工具 | MIT |
+| Tokenizers | 令牌化库 | Apache-2.0 |
+| BPE | 字节对编码技术 | MIT |
+| WordPiece | 子词令牌化技术 | Apache-2.0 |
+| Unigram | 子词令牌化技术 | Apache-2.0 |
+| YouTokenToMe | 令牌化工具 | MIT |
+
+### 456. 嵌入模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| BGE | 中英双语嵌入模型 | MIT |
+| E5 | 文本嵌入模型 | MIT |
+| GTE | 通用文本嵌入模型 | Apache-2.0 |
+| Jina Embeddings | 多语言嵌入模型 | Apache-2.0 |
+| Nomic Embed | 开放嵌入模型 | Apache-2.0 |
+| Voyage AI Embeddings | 嵌入模型服务 | 源码可用 |
+| Cohere Embed | 嵌入模型服务 | 源码可用 |
 
 ## 许可证说明
 
