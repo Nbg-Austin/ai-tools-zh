@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2478 个工具**，分为 354 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2520 个工具**，分为 360 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4255,6 +4255,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | MD PnP | 医疗设备即插即用框架 | Apache-2.0 |
 | VitalRecorder | 生命体征记录软件 | MIT |
 | PhysioNet | 生理信号资源平台 | ODbL |
+
+### 355. 儿科与新生儿工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PediTools | 儿科临床计算工具 | MIT |
+| WHO Anthro | 儿童生长评估软件 | 源码可用 |
+| CDC Growth Charts | 儿童生长曲线工具 | Public Domain |
+| NeoFax | 新生儿药物参考 | 源码可用 |
+| Lexicomp | 药物信息参考 | 源码可用 |
+| Harriet Lane Handbook | 儿科临床手册 | 源码可用 |
+| CHOP Clinical Pathways | 儿科临床路径 | CC BY 4.0 |
+
+### 356. 精神健康数字工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Woebot | 心理健康对话机器人 | 源码可用 |
+| Wysa | 心理健康对话应用 | 源码可用 |
+| MindDoc | 情绪追踪应用 | 源码可用 |
+| Daylio | 情绪日记应用 | 源码可用 |
+| Bearable | 症状与情绪追踪应用 | 源码可用 |
+| PTSD Coach | 创伤后应激自助应用 | Public Domain |
+| CBT-i Coach | 失眠认知行为治疗应用 | Public Domain |
+
+### 357. 营养与饮食管理补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MyFitnessPal | 饮食与运动记录应用 | 源码可用 |
+| Lose It! | 热量记录应用 | 源码可用 |
+| Yazio | 饮食记录应用 | 源码可用 |
+| FatSecret | 营养数据库平台 | 源码可用 |
+| Nutrium | 营养师管理软件 | 源码可用 |
+| Eat This Much | 膳食计划工具 | 源码可用 |
+| Fooducate | 食品营养评分应用 | 源码可用 |
+
+### 358. 听力与言语康复
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Praat | 语音分析软件 | GPL-3.0 |
+| VoiceLab | 语音分析工具 | MIT |
+| VoiceSauce | 语音声学分析工具 | GPL-3.0 |
+| Snack Sound Toolkit | 语音处理工具包 | BSD-3-Clause |
+| Auditory Modelling Toolbox | 听觉模型工具箱 | GPL-3.0 |
+| LARYNX | 喉部影像分析工具 | MIT |
+| Speech Filing System | 言语处理系统 | 源码可用 |
+
+### 359. 辅助沟通与无障碍补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Cboard | 辅助沟通应用 | GPL-3.0 |
+| AsTeRICS | 辅助技术框架 | GPL-3.0 |
+| Grid 3 | 辅助沟通软件 | 源码可用 |
+| Tobii Dynavox | 眼动辅助沟通平台 | 源码可用 |
+| Proloquo2Go | 辅助沟通应用 | 源码可用 |
+| Talkitt | 言语障碍沟通应用 | 源码可用 |
+| Verbally | 文字转语音沟通应用 | 源码可用 |
+
+### 360. 远程医疗平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenTeleHealth | 远程健康平台 | Apache-2.0 |
+| Doxy.me | 远程医疗视频平台 | 源码可用 |
+| Teladoc | 远程医疗平台 | 源码可用 |
+| Amwell | 远程医疗平台 | 源码可用 |
+| SimplePractice | 诊所管理与远程医疗平台 | 源码可用 |
+| Doctolib | 医疗预约平台 | 源码可用 |
+| Zocdoc | 医疗预约平台 | 源码可用 |
 
 ## 许可证说明
 
