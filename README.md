@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2268 个工具**，分为 324 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2310 个工具**，分为 330 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3895,6 +3895,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | PAML | 分子演化分析包 | GPL-3.0 |
 | HyPhy | 分子演化假设检验包 | MIT |
 | RevBayes | 贝叶斯系统发育推断工具 | GPL-3.0 |
+
+### 325. 基因编辑设计
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CRISPick | CRISPR 向导 RNA 设计工具 | 源码可用 |
+| CHOPCHOP | CRISPR 向导 RNA 设计工具 | MIT |
+| CRISPOR | CRISPR 向导 RNA 设计工具 | GPL-3.0 |
+| GuideScan | CRISPR 向导 RNA 设计工具 | GPL-3.0 |
+| Cas-OFFinder | CRISPR 脱靶位点搜索工具 | GPL-3.0 |
+| CRISPRitz | CRISPR 脱靶分析工具 | MIT |
+| DeepCRISPR | CRISPR 活性预测框架 | MIT |
+
+### 326. 合成生物学工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SBOL | 合成生物学开放语言标准 | CC BY 4.0 |
+| libSBOLj | SBOL Java 库 | Apache-2.0 |
+| SynBioHub | 合成生物学设计仓库 | MIT |
+| ICE | 生物部件注册平台 | BSD-3-Clause |
+| Antha | 生物协议编程语言 | Apache-2.0 |
+| TeselaGen | DNA 设计平台 | 源码可用 |
+| Geneious | 序列分析软件 | 源码可用 |
+
+### 327. 生物铸造厂自动化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Opentrons | 液体处理机器人平台 | Apache-2.0 |
+| PyLabRobot | 实验室自动化库 | MIT |
+| SiLA2 | 实验室自动化标准 | MIT |
+| LabOP | 实验室协议表示库 | Apache-2.0 |
+| Aquarium | 实验室协议管理平台 | MIT |
+| Strateos | 云实验室平台 | 源码可用 |
+| Emerald Cloud Lab | 云实验室平台 | 源码可用 |
+
+### 328. 蛋白质设计工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ESM-IF | 逆折叠序列设计模型 | MIT |
+| Chroma (Generate Biomedicines) | 蛋白质生成模型 | 源码可用 |
+| ProteinGenerator | 蛋白质序列结构生成工具 | MIT |
+| FrameDiff | 蛋白质骨架扩散模型 | MIT |
+| DiffAb | 抗体序列结构设计模型 | MIT |
+| AbDiffuser | 抗体设计扩散模型 | MIT |
+| IgFold | 抗体结构预测模型 | MIT |
+
+### 329. 抗体工程工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ANARCI | 抗体序列编号工具 | BSD-3-Clause |
+| AbNumber | 抗体序列编号库 | MIT |
+| TAP | 抗体可开发性分析工具 | GPL-3.0 |
+| CamSol | 蛋白质溶解度预测工具 | GPL-3.0 |
+| NanoBodyBuilder2 | 纳米抗体结构预测工具 | GPL-3.0 |
+| ImmuneBuilder | 免疫受体结构预测工具 | GPL-3.0 |
+| DeepAb | 抗体结构预测模型 | MIT |
+
+### 330. 酶工程工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| EnzymeML | 酶催化数据交换格式 | MIT |
+| BRENDA | 酶信息数据库 | 源码可用 |
+| SABIO-RK | 生化反应动力学数据库 | 源码可用 |
+| EC-BLAST | 酶反应相似性搜索工具 | 源码可用 |
+| ProSAR | 蛋白质序列活性分析工具 | 源码可用 |
+| FireProt | 蛋白质稳定性设计工具 | GPL-3.0 |
+| HotSpot Wizard | 酶工程设计工具 | 源码可用 |
 
 ## 许可证说明
 
