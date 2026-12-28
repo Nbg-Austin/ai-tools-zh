@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3612 个工具**，分为 516 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3654 个工具**，分为 522 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6199,6 +6199,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Loss Spike Detection | 损失尖峰检测 | MIT |
 | μP | 最大更新参数化 | MIT |
 | Tensor Programs | 张量程序理论 | MIT |
+
+### 517. 归一化方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RMSNorm | 均方根归一化 | MIT |
+| LayerNorm | 层归一化 | MIT |
+| BatchNorm | 批归一化 | MIT |
+| GroupNorm | 组归一化 | MIT |
+| DeepNorm | 深层归一化方法 | MIT |
+| Sandwich-LN | 三明治层归一化 | MIT |
+| Pre-LN | 前置层归一化 | MIT |
+
+### 518. 位置编码补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Sinusoidal Encoding | 正弦位置编码 | MIT |
+| Learned Positional Embedding | 可学习位置嵌入 | MIT |
+| T5 Relative Position | T5 相对位置编码 | Apache-2.0 |
+| Shaw Relative Position | Shaw 相对位置编码 | MIT |
+| Transformer-XL Relative | Transformer-XL 相对编码 | Apache-2.0 |
+| NoPE | 无位置编码方法 | MIT |
+| FoPE | 傅里叶位置编码 | MIT |
+
+### 519. 激活函数补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GELU | 高斯误差线性激活 | MIT |
+| SwiGLU | 门控线性激活 | MIT |
+| GeGLU | GELU 门控激活 | MIT |
+| ReGLU | ReLU 门控激活 | MIT |
+| SiLU | Sigmoid 线性激活 | MIT |
+| Mish | 自正则激活函数 | MIT |
+| ELU | 指数线性激活 | MIT |
+
+### 520. 损失函数补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Focal Loss | 焦点损失函数 | MIT |
+| Dice Loss | Dice 损失函数 | MIT |
+| Contrastive Loss | 对比损失函数 | MIT |
+| Triplet Loss | 三元组损失函数 | MIT |
+| InfoNCE | 对比学习损失 | MIT |
+| CTC Loss | 连接时序分类损失 | MIT |
+| KL Divergence Loss | KL 散度损失 | MIT |
+
+### 521. 正则化方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Dropout | 随机失活正则化 | MIT |
+| Weight Decay | 权重衰减正则化 | MIT |
+| Label Smoothing | 标签平滑正则化 | MIT |
+| Mixup | 样本混合正则化 | MIT |
+| CutMix | 区域混合正则化 | MIT |
+| Stochastic Depth | 随机深度正则化 | MIT |
+| NEFTune | 噪声嵌入微调 | MIT |
+
+### 522. 批处理与序列打包
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Gradient Accumulation | 梯度累积方法 | MIT |
+| Micro-batching | 微批次处理方法 | MIT |
+| Sequence Packing | 序列打包方法 | Apache-2.0 |
+| Dynamic Batching | 动态批处理方法 | MIT |
+| Length Grouping | 长度分组批处理 | Apache-2.0 |
+| Token Budgeting | 令牌预算批处理 | MIT |
+| Bucketing | 分桶批处理方法 | MIT |
 
 ## 许可证说明
 
