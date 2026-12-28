@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2520 个工具**，分为 360 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2562 个工具**，分为 366 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4327,6 +4327,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | SimplePractice | 诊所管理与远程医疗平台 | 源码可用 |
 | Doctolib | 医疗预约平台 | 源码可用 |
 | Zocdoc | 医疗预约平台 | 源码可用 |
+
+### 361. 在线课程创作
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Teachable | 在线课程平台 | 源码可用 |
+| Thinkific | 在线课程平台 | 源码可用 |
+| Kajabi | 在线课程与营销平台 | 源码可用 |
+| LearnDash | WordPress 学习管理插件 | 源码可用 |
+| Tutor LMS | WordPress 学习管理插件 | GPL-3.0 |
+| LifterLMS | WordPress 学习管理插件 | GPL-3.0 |
+| Sensei LMS | WordPress 学习管理插件 | GPL-2.0 |
+
+### 362. 语言学习应用
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Duolingo | 语言学习应用 | 源码可用 |
+| Memrise | 语言学习应用 | 源码可用 |
+| Babbel | 语言学习应用 | 源码可用 |
+| Busuu | 语言学习应用 | 源码可用 |
+| HelloTalk | 语言交换应用 | 源码可用 |
+| Tandem | 语言交换应用 | 源码可用 |
+| LingQ | 语言学习平台 | 源码可用 |
+
+### 363. 数学教育工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GeoGebra | 动态数学软件 | 源码可用 |
+| Desmos | 在线图形计算器 | 源码可用 |
+| Wolfram Alpha | 计算知识引擎 | 源码可用 |
+| Khan Academy | 在线学习平台 | MIT |
+| Photomath | 数学解题应用 | 源码可用 |
+| Symbolab | 数学求解工具 | 源码可用 |
+| Brilliant | 互动学习平台 | 源码可用 |
+
+### 364. 编程教育平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| freeCodeCamp | 编程学习平台 | BSD-3-Clause |
+| Codecademy | 编程学习平台 | 源码可用 |
+| LeetCode | 编程刷题平台 | 源码可用 |
+| HackerRank | 编程测评平台 | 源码可用 |
+| Exercism | 编程练习平台 | AGPL-3.0 |
+| Codewars | 编程挑战平台 | 源码可用 |
+| Scratch | 图形化编程平台 | GPL-2.0 |
+
+### 365. 考试与测评系统
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TAO Testing | 测评平台 | GPL-2.0 |
+| Inspera | 数字考试平台 | 源码可用 |
+| Proctorio | 在线监考软件 | 源码可用 |
+| Honorlock | 在线监考软件 | 源码可用 |
+| ExamSoft | 数字考试平台 | 源码可用 |
+| Gradescope | 作业评分平台 | 源码可用 |
+| PrairieLearn | 在线测评学习平台 | MIT |
+
+### 366. 图书馆与学术资源
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Open Library | 开放图书目录 | AGPL-3.0 |
+| Project Gutenberg | 公版电子书库 | Public Domain |
+| Internet Archive | 数字档案馆 | AGPL-3.0 |
+| HathiTrust | 数字图书馆 | CC BY 4.0 |
+| WorldCat | 全球图书馆目录 | 源码可用 |
+| JSTOR | 学术期刊档案 | 源码可用 |
+| Semantic Scholar | 学术搜索引擎 | ODC-BY |
 
 ## 许可证说明
 
