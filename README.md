@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **4032 个工具**，分为 576 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **4074 个工具**，分为 582 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6919,6 +6919,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Genie | 生成式交互环境 | Apache-2.0 |
 | Oasis | 实时生成世界模型 | MIT |
 | GameNGen | 神经游戏引擎 | MIT |
+
+### 577. 机器人操作模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RT-1 | 机器人变换器模型 | Apache-2.0 |
+| RT-2 | 视觉语言动作模型 | Apache-2.0 |
+| Open X-Embodiment | 跨机器人数据集 | Apache-2.0 |
+| BridgeData V2 | 机器人操作数据集 | MIT |
+| DROID | 分布式机器人数据集 | MIT |
+| RoboCasa | 家庭机器人仿真 | MIT |
+| LIBERO | 机器人终身学习基准 | MIT |
+
+### 578. 自动驾驶模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| UniAD | 统一自动驾驶框架 | Apache-2.0 |
+| VAD | 向量化自动驾驶 | Apache-2.0 |
+| BEVFormer | 鸟瞰图变换器感知 | Apache-2.0 |
+| BEVFusion | 鸟瞰图多传感器融合 | Apache-2.0 |
+| DriveLM | 驾驶语言模型 | MIT |
+| EMMA | 端到端多模态驾驶模型 | 源码可用 |
+| GAIA-1 | 生成式自动驾驶世界模型 | 源码可用 |
+
+### 579. 人形机器人工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Humanoid-Gym | 人形机器人训练环境 | MIT |
+| HOVER | 人形全身控制 | MIT |
+| ExBody | 表现力人形控制 | MIT |
+| ASAP | 人形技能对齐模拟 | MIT |
+| HumanPlus | 人形影子学习 | MIT |
+| Mobile ALOHA | 移动双臂机器人 | MIT |
+| ALOHA | 低成本双臂遥操作 | MIT |
+
+### 580. 灵巧手与抓取工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DexCap | 灵巧手动作捕捉 | MIT |
+| DexMV | 灵巧手模仿学习 | MIT |
+| GraspNet | 抓取姿态数据集 | MIT |
+| AnyGrasp | 通用抓取检测 | MIT |
+| Contact-GraspNet | 接触抓取网络 | MIT |
+| 6-DoF GraspNet | 六自由度抓取网络 | MIT |
+| DexGraspNet | 灵巧抓取数据集 | MIT |
+
+### 581. 导航模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ViNT | 视觉导航变换器 | MIT |
+| NoMaD | 导航扩散模型 | MIT |
+| GNM | 通用导航模型 | MIT |
+| CityWalker | 城市步行导航模型 | MIT |
+| NaVILA | 视觉语言导航模型 | MIT |
+| Uni-NaVid | 统一导航视频模型 | MIT |
+| NavDP | 导航扩散策略 | MIT |
+
+### 582. 空间智能模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SpatialVLM | 空间视觉语言模型 | MIT |
+| SpatialLM | 空间语言模型 | MIT |
+| VLM-3R | 三维重建视觉语言模型 | MIT |
+| SpatialRGPT | 区域空间理解模型 | MIT |
+| SceneLLM | 场景语言模型 | MIT |
+| 3D-LLM | 三维大语言模型 | MIT |
+| PointLLM | 点云大语言模型 | MIT |
 
 ## 许可证说明
 
