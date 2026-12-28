@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2730 个工具**，分为 390 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2772 个工具**，分为 396 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4687,6 +4687,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | spdep | R 空间依赖分析包 | GPL-2.0 |
 | GWmodel | R 地理加权模型包 | GPL-3.0 |
 | gstat | R 地统计分析包 | GPL-2.0 |
+
+### 391. 人口与社会调查数据
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IPUMS | 人口普查微观数据平台 | 源码可用 |
+| NHANES | 美国健康营养调查数据 | CC BY 4.0 |
+| UK Biobank | 英国生物样本库数据 | 源码可用 |
+| CHARLS | 中国健康与养老追踪调查 | 源码可用 |
+| CFPS | 中国家庭追踪调查数据 | 源码可用 |
+| General Social Survey | 美国综合社会调查数据 | CC BY 4.0 |
+| World Values Survey | 世界价值观调查数据 | CC BY 4.0 |
+
+### 392. 经济数据与指标
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FRED | 美联储经济数据库 | CC BY 4.0 |
+| World Bank Data | 世界银行开放数据 | CC BY 4.0 |
+| IMF Data | 国际货币基金组织数据 | CC BY 4.0 |
+| OECD Data | 经合组织数据平台 | CC BY 4.0 |
+| Penn World Table | 宾大世界表经济数据 | CC BY 4.0 |
+| Maddison Project Database | 历史经济增长数据库 | CC BY 4.0 |
+| DBnomics | 经济时间序列数据聚合平台 | AGPL-3.0 |
+
+### 393. 政策文本与立法数据
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Congress.gov | 美国国会立法数据平台 | CC BY 4.0 |
+| GovTrack | 美国国会法案追踪平台 | CC BY 4.0 |
+| OpenStates | 美国州立法数据平台 | MIT |
+| ParlParse | 英国议会数据解析工具 | GPL-3.0 |
+| Comparative Agendas Project | 政策议程比较数据库 | CC BY 4.0 |
+| Manifesto Project | 政党竞选纲领数据库 | CC BY 4.0 |
+| ParlGov | 议会与政府数据库 | CC BY 4.0 |
+
+### 394. 新闻与媒体数据
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GDELT | 全球事件与新闻数据库 | CC BY 4.0 |
+| Media Cloud | 媒体生态分析平台 | MIT |
+| Common Crawl News | 新闻网页爬取数据集 | CC BY 4.0 |
+| LexisNexis | 新闻与法律数据库 | 源码可用 |
+| Factiva | 全球新闻数据库 | 源码可用 |
+| NewsAPI | 新闻数据接口服务 | 源码可用 |
+| Event Registry | 全球新闻事件平台 | 源码可用 |
+
+### 395. 社交媒体数据工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| twarc | 社交媒体数据采集工具 | MIT |
+| snscrape | 社交媒体抓取工具 | GPL-3.0 |
+| Instaloader | Instagram 数据下载工具 | MIT |
+| YouTube Data Tools | YouTube 数据分析工具 | MIT |
+| 4CAT | 社交媒体数据分析工具 | GPL-3.0 |
+| Zeeschuimer | 浏览器社交数据采集工具 | GPL-3.0 |
+| Facepager | 社交媒体数据采集工具 | MIT |
+
+### 396. 数字人文工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Neatline | 数字人文叙事地图工具 | GPL-3.0 |
+| Palladio | 历史数据可视化工具 | MIT |
+| TimelineJS | 交互式时间线工具 | MPL-2.0 |
+| StoryMapJS | 交互式故事地图工具 | MPL-2.0 |
+| Recogito | 数字人文地理标注平台 | Apache-2.0 |
+| nodegoat | 数字人文数据管理平台 | GPL-3.0 |
+| Transkribus | 历史文献转录平台 | 源码可用 |
 
 ## 许可证说明
 
