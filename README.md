@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2142 个工具**，分为 306 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2184 个工具**，分为 312 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3679,6 +3679,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Mastodon (Fiji) | 大规模细胞追踪框架 | BSD-3-Clause |
 | CellProfiler Analyst | 细胞表型分析工具 | BSD-3-Clause |
 | QuPath Image Analysis | 病理图像分析扩展 | GPL-3.0 |
+
+### 307. 差异表达分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DESeq2 | RNA 测序差异表达包 | GPL-3.0 |
+| edgeR | 差异表达分析包 | GPL-3.0 |
+| limma | 微阵列与测序分析包 | GPL-3.0 |
+| sleuth | 转录本差异分析工具 | MIT |
+| Ballgown | 转录本差异表达包 | Artistic-2.0 |
+| NOISeq | 差异表达分析包 | GPL-3.0 |
+| EBSeq | 差异表达分析包 | Artistic-2.0 |
+
+### 308. 单细胞分析补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Monocle3 | 单细胞轨迹分析包 | MIT |
+| Slingshot | 单细胞谱系推断包 | Artistic-2.0 |
+| tradeSeq | 单细胞轨迹差异表达包 | MIT |
+| SoupX | 单细胞环境 RNA 去除包 | GPL-3.0 |
+| DoubletFinder | 单细胞双细胞检测包 | GPL-3.0 |
+| scDblFinder | 单细胞双细胞检测包 | MIT |
+| CellChat | 细胞通讯分析包 | GPL-3.0 |
+
+### 309. 基因组浏览器
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IGV | 整合基因组查看器 | MIT |
+| UCSC Genome Browser | 基因组浏览器 | 源码可用 |
+| JBrowse | 网页基因组浏览器 | MIT |
+| WashU Epigenome Browser | 表观基因组浏览器 | MIT |
+| Dalliance | 网页基因组浏览器 | MIT |
+| igv.js | 网页基因组查看器组件 | MIT |
+| Gosling | 基因组可视化语法库 | MIT |
+
+### 310. 表观基因组分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MACS2 | ChIP 测序峰检测工具 | BSD-3-Clause |
+| HOMER | 基序发现与 ChIP 分析工具 | GPL-3.0 |
+| deepTools | 高通量测序可视化工具 | GPL-3.0 |
+| ChIPseeker | ChIP 峰注释包 | Artistic-2.0 |
+| DiffBind | ChIP 差异结合分析包 | Artistic-2.0 |
+| methylKit | DNA 甲基化分析包 | Artistic-2.0 |
+| Bismark | 亚硫酸氢盐测序比对工具 | GPL-3.0 |
+
+### 311. 群体遗传学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PLINK | 全基因组关联分析工具 | GPL-3.0 |
+| VCFtools | 变异文件处理工具 | LGPL-3.0 |
+| ADMIXTURE | 群体结构分析工具 | 源码可用 |
+| STRUCTURE | 群体结构分析软件 | 源码可用 |
+| TreeMix | 群体分化与基因流推断工具 | GPL-3.0 |
+| msprime | 祖先重组图模拟库 | GPL-3.0 |
+| SLiM | 进化模拟框架 | GPL-3.0 |
+
+### 312. 结构变异检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Manta | 结构变异检测工具 | GPL-3.0 |
+| Delly | 结构变异检测工具 | GPL-3.0 |
+| LUMPY | 结构变异检测框架 | MIT |
+| GRIDSS | 结构变异检测工具 | GPL-3.0 |
+| SvABA | 结构变异检测工具 | GPL-3.0 |
+| Sniffles | 长读长结构变异检测工具 | MIT |
+| cuteSV | 长读长结构变异检测工具 | MIT |
 
 ## 许可证说明
 
