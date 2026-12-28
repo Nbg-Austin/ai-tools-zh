@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3108 个工具**，分为 444 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3150 个工具**，分为 450 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5335,6 +5335,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | OWQ | 大模型量化工具 | MIT |
 | HAWQ | 混合精度量化工具 | MIT |
 | LLM.int8 | 大模型量化工具 | MIT |
+
+### 445. 参数高效微调补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LoRA | 低秩适配微调技术 | MIT |
+| QLoRA | 量化低秩适配微调 | MIT |
+| DoRA | 权重分解低秩适配 | Apache-2.0 |
+| VeRA | 向量随机矩阵适配 | MIT |
+| IA3 | 激活缩放微调技术 | MIT |
+| Prompt Tuning | 提示微调技术 | Apache-2.0 |
+| Prefix Tuning | 前缀微调技术 | MIT |
+
+### 446. 强化学习后训练方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PPO | 近端策略优化算法 | MIT |
+| DPO | 直接偏好优化算法 | MIT |
+| GRPO | 组相对策略优化算法 | Apache-2.0 |
+| ORPO | 赔率比偏好优化算法 | Apache-2.0 |
+| KTO | 卡尼曼-特沃斯基优化 | Apache-2.0 |
+| SimPO | 简单偏好优化算法 | MIT |
+| RLOO | 留一法强化学习算法 | MIT |
+
+### 447. 模型合并工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| mergekit | 模型合并工具 | LGPL-3.0 |
+| Model Stock | 模型合并技术 | MIT |
+| TIES-Merging | 模型合并技术 | MIT |
+| DARE | 模型合并技术 | MIT |
+| Task Arithmetic | 任务向量编辑技术 | MIT |
+| Git Re-Basin | 模型合并技术 | MIT |
+| Model Breadcrumbs | 模型合并技术 | MIT |
+
+### 448. 长上下文技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RoPE | 旋转位置编码技术 | MIT |
+| ALiBi | 线性偏置注意力技术 | MIT |
+| YaRN | 长上下文扩展技术 | MIT |
+| LongRoPE | 长上下文扩展技术 | MIT |
+| PoSE | 位置跳跃训练技术 | MIT |
+| Ring Attention | 环形注意力技术 | MIT |
+| FlashAttention | 高效注意力技术 | BSD-3-Clause |
+
+### 449. 注意力优化技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PagedAttention | 分页注意力技术 | Apache-2.0 |
+| Multi-Query Attention | 多查询注意力技术 | Apache-2.0 |
+| Grouped-Query Attention | 分组查询注意力技术 | Apache-2.0 |
+| Sliding Window Attention | 滑动窗口注意力技术 | Apache-2.0 |
+| Sparse Attention | 稀疏注意力技术 | MIT |
+| Linear Attention | 线性注意力技术 | MIT |
+| Multi-Head Latent Attention | 多头潜在注意力技术 | MIT |
+
+### 450. 推理加速技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Speculative Decoding | 投机解码技术 | Apache-2.0 |
+| Medusa | 多头投机解码技术 | Apache-2.0 |
+| EAGLE | 投机解码技术 | Apache-2.0 |
+| Lookahead Decoding | 前瞻解码技术 | MIT |
+| Continuous Batching | 连续批处理技术 | Apache-2.0 |
+| Chunked Prefill | 分块预填充技术 | Apache-2.0 |
+| Prefix Caching | 前缀缓存技术 | Apache-2.0 |
 
 ## 许可证说明
 
