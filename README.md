@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **462 个工具**，分为 66 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **504 个工具**，分为 72 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -253,7 +253,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | RecBole | 统一的推荐系统算法与评测框架 | MIT |
 | LightFM | 混合推荐算法库，结合协同过滤与内容特征 | Apache-2.0 |
 | implicit | 隐式反馈协同过滤算法库 | MIT |
-| OpenSearch | 分布式搜索与分析引擎 | Apache-2.0 |
+| Apache Lucene | 全文搜索核心库 | Apache-2.0 |
 | Vespa | 大规模实时搜索、推荐与排序引擎 | Apache-2.0 |
 | Meilisearch | 轻量快速的全文搜索引擎 | MIT |
 | Typesense | 面向开发者的容错全文搜索引擎 | GPL-3.0 |
@@ -563,7 +563,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | Dagster | 数据资产编排与管道平台 | Apache-2.0 |
-| Apache Oozie | Hadoop 工作流调度系统 | Apache-2.0 |
+| JobRunr | Java 后台任务调度库 | LGPL-3.0 |
 | Temporal | 持久化工作流编排平台 | MIT |
 | Flyte | 机器学习与数据管道编排平台 | Apache-2.0 |
 | Kestra | 声明式数据与 AI 工作流编排平台 | Apache-2.0 |
@@ -786,7 +786,7 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | XXL-JOB | 分布式任务调度平台 | GPL-3.0 |
 | Apache DolphinScheduler | 分布式可视化工作流调度平台 | Apache-2.0 |
 | Azkaban | 批处理工作流调度器 | Apache-2.0 |
-| Apache Oozie | Hadoop 工作流调度系统 | Apache-2.0 |
+| JobRunr | Java 后台任务调度库 | LGPL-3.0 |
 
 ### 66. API 网关与微服务
 
@@ -799,6 +799,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Istio | Kubernetes 服务网格平台 | Apache-2.0 |
 | Linkerd | 轻量级 Kubernetes 服务网格 | Apache-2.0 |
 | gRPC | 高性能远程过程调用框架 | Apache-2.0 |
+
+### 67. 搜索引擎与全文检索
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache Lucene | 全文搜索核心库 | Apache-2.0 |
+| Sonic | 轻量快速的搜索后端 | MPL-2.0 |
+| Quickwit | 云原生日志与全文搜索引擎 | AGPL-3.0 |
+| Apache Solr | 企业级全文搜索平台 | Apache-2.0 |
+| Manticore Search | 高性能全文搜索引擎 | GPL-3.0 |
+| Tantivy | Rust 的全文搜索引擎库 | MIT |
+| Whoosh | 纯 Python 全文搜索库 | BSD-2-Clause |
+
+### 68. 对象存储与文件同步
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MinIO | 兼容 S3 的高性能对象存储 | AGPL-3.0 |
+| Ceph | 分布式存储系统，含对象、块与文件存储 | LGPL-2.1 |
+| SeaweedFS | 简单快速的分布式文件与对象存储 | Apache-2.0 |
+| JuiceFS | 云原生分布式文件系统 | Apache-2.0 |
+| Garage | 轻量级分布式对象存储 | AGPL-3.0 |
+| rclone | 在云存储间同步与传输文件的工具 | MIT |
+| Syncthing | 去中心化的连续文件同步工具 | MPL-2.0 |
+
+### 69. 身份认证与授权
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Keycloak | 开源身份与访问管理平台 | Apache-2.0 |
+| Zitadel | 云原生身份管理平台 | Apache-2.0 |
+| Ory Kratos | 无头身份与用户管理服务 | Apache-2.0 |
+| Authelia | 单点登录与双因素认证门户 | Apache-2.0 |
+| Casbin | 多模型访问控制授权库 | Apache-2.0 |
+| OpenFGA | 细粒度授权系统 | Apache-2.0 |
+| SuperTokens | 可自托管的用户认证服务 | Apache-2.0 |
+
+### 70. 测试工具与质量保障
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TestCafe | 无需 WebDriver 的端到端测试框架 | MIT |
+| Cypress | 前端端到端测试框架 | MIT |
+| Jest | JavaScript 测试框架 | MIT |
+| pytest | Python 测试框架 | MIT |
+| Vitest | Vite 生态的单元测试框架 | MIT |
+| k6 | 开发者友好的负载测试工具 | AGPL-3.0 |
+| Locust | Python 编写的分布式负载测试工具 | MIT |
+
+### 71. 代码质量与静态分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ESLint | JavaScript 与 TypeScript 代码检查工具 | MIT |
+| Prettier | 多语言代码格式化工具 | MIT |
+| Ruff | 极速的 Python 代码检查与格式化工具 | MIT |
+| SonarQube | 代码质量与安全持续检查平台 | LGPL-3.0 |
+| Bandit | Python 代码安全问题检查工具 | Apache-2.0 |
+| Pylint | Python 静态代码分析工具 | GPL-2.0 |
+| RuboCop | Ruby 代码风格检查与格式化工具 | MIT |
+
+### 72. 构建工具与包管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Vite | 现代前端构建工具与开发服务器 | MIT |
+| Webpack | JavaScript 模块打包工具 | MIT |
+| Rollup | JavaScript 模块打包器 | MIT |
+| esbuild | 极速的 JavaScript 与 TypeScript 打包工具 | MIT |
+| Bazel | 可扩展的构建与测试工具 | Apache-2.0 |
+| CMake | 跨平台构建系统生成器 | BSD-3-Clause |
+| pnpm | 快速节省磁盘空间的包管理器 | MIT |
 
 ## 许可证说明
 
