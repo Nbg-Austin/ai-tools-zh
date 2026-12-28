@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1974 个工具**，分为 282 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2016 个工具**，分为 288 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3391,6 +3391,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | OpenSeaMap | 开放海图项目 | ODbL |
 | Freeboard-SK | 船舶仪表盘应用 | Apache-2.0 |
 | AvNav | 船舶导航软件 | GPL-3.0 |
+
+### 283. 铁路与轨道交通
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OSRD | 铁路基础设施模拟工具 | LGPL-3.0 |
+| OpenRailwayMap | 开放铁路地图 | ODbL |
+| OpenTTD | 运输模拟游戏 | GPL-2.0 |
+| Simutrans | 运输模拟游戏 | Artistic-1.0 |
+| OpenBVE | 列车模拟器 | GPL-2.0 |
+| SimRail | 列车模拟游戏 | 源码可用 |
+| BVE Trainsim | 列车模拟器 | 源码可用 |
+
+### 284. 公交与客运调度
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OneBusAway | 公交实时信息平台 | Apache-2.0 |
+| TransitClock | 公交到站预测系统 | GPL-3.0 |
+| Conveyal Analysis | 交通可达性分析工具 | MIT |
+| R5 | 多模式交通路由引擎 | MIT |
+| GTFS Editor | GTFS 数据编辑工具 | MIT |
+| OpenTransit | 公交数据平台 | MIT |
+| TransSee | 公交追踪服务 | 源码可用 |
+
+### 285. 充电桩与电动出行
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Open Charge Map | 充电站地图数据库 | ODbL |
+| SteVe | 充电站管理系统 | GPL-3.0 |
+| CitrineOS | 充电站管理平台 | Apache-2.0 |
+| EVerest | 电动汽车充电软件栈 | Apache-2.0 |
+| OCPI | 充电漫游协议 | CC-BY-4.0 |
+| Monta | 电动汽车充电平台 | 源码可用 |
+| ChargePoint | 充电网络平台 | 源码可用 |
+
+### 286. 配送路径优化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| VROOM | 车辆路径优化引擎 | BSD-2-Clause |
+| jsprit | 车辆路径问题求解库 | LGPL-3.0 |
+| OptaPlanner | 约束优化求解器 | Apache-2.0 |
+| Timefold | 约束优化求解器 | Apache-2.0 |
+| ALNS | 大邻域搜索框架 | MIT |
+| PyVRP | 车辆路径问题求解器 | MIT |
+| OR-Tools Routing | 路径优化模块 | Apache-2.0 |
+
+### 287. 制造执行与生产计划
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| frePPLe | 生产计划与排程工具 | AGPL-3.0 |
+| ERP5 | 企业资源计划系统 | GPL-3.0 |
+| OpenMES | 制造执行系统 | GPL-3.0 |
+| MRPeasy | 制造资源计划软件 | 源码可用 |
+| Katana | 制造库存管理软件 | 源码可用 |
+| Prodsmart | 制造执行平台 | 源码可用 |
+| MachineMetrics | 制造数据平台 | 源码可用 |
+
+### 288. 实验室信息管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SENAITE | 实验室信息管理系统 | GPL-2.0 |
+| OpenELIS | 实验室信息系统 | MPL-2.0 |
+| Bika LIMS | 实验室信息管理系统 | GPL-2.0 |
+| LabKey Server | 研究数据管理平台 | Apache-2.0 |
+| openBIS | 实验室数据管理平台 | Apache-2.0 |
+| Benchling | 生命科学研发平台 | 源码可用 |
+| LabWare | 实验室信息管理系统 | 源码可用 |
 
 ## 许可证说明
 
