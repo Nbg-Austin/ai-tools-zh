@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **672 个工具**，分为 96 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **714 个工具**，分为 102 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1159,6 +1159,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Huginn | 自托管网络自动化代理系统 | MIT |
 | Wallabag | 稍后阅读与网页收藏工具 | MIT |
 | Karakeep | 自托管书签与稍后阅读工具 | AGPL-3.0 |
+
+### 97. 编程语言与运行时
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Python | 广泛使用的通用编程语言 | PSF License |
+| Go | Google 开发的静态类型编程语言 | BSD-3-Clause |
+| Rust | 注重安全与性能的系统编程语言 | MIT / Apache-2.0 |
+| Node.js | JavaScript 运行时环境 | MIT |
+| Deno | 安全的 JavaScript 与 TypeScript 运行时 | MIT |
+| Bun | 极速的 JavaScript 运行时与工具链 | MIT |
+| Ruby | 动态面向对象编程语言 | BSD-2-Clause |
+
+### 98. 数据库客户端与管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DBeaver | 通用数据库管理工具 | GPL-2.0 |
+| pgAdmin | PostgreSQL 管理工具 | PostgreSQL License |
+| Adminer | 单文件数据库管理工具 | Apache-2.0 / GPL-2.0 |
+| Beekeeper Studio | 跨平台 SQL 编辑器与数据库管理工具 | MIT |
+| HeidiSQL | Windows 数据库管理工具 | GPL-2.0 |
+| DB Browser for SQLite | SQLite 数据库可视化管理工具 | GPL-3.0 |
+| DbGate | 跨平台数据库管理工具 | GPL-3.0 |
+
+### 99. API 开发与调试
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Insomnia | API 设计与调试客户端 | MIT |
+| Hoppscotch | 开源 API 开发与测试工具 | MIT |
+| Bruno | 以文件存储集合的 API 客户端 | MIT |
+| HTTPie | 命令行 HTTP 客户端 | BSD-3-Clause |
+| curl | 命令行数据传输工具 | curl License |
+| Swagger UI | OpenAPI 文档交互式界面 | Apache-2.0 |
+| Redoc | OpenAPI 文档生成工具 | MIT |
+
+### 100. 版本控制与代码托管
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GitLab | 一体化 DevOps 与代码托管平台 | MIT（社区版） |
+| Gitea | 轻量自托管 Git 服务 | MIT |
+| Forgejo | Gitea 的社区分支代码托管平台 | GPL-3.0 |
+| Gerrit | 代码审查与仓库管理工具 | Apache-2.0 |
+| Phabricator | 代码审查与项目管理套件 | Apache-2.0 |
+| Gogs | 极易搭建的自托管 Git 服务 | MIT |
+| GitBucket | 基于 Scala 的 Git 平台 | Apache-2.0 |
+
+### 101. 监控告警与状态页
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Uptime Kuma | 自托管可用性监控工具 | MIT |
+| Gatus | 开发者友好的健康检查与状态页工具 | Apache-2.0 |
+| Statping | 服务状态页与监控工具 | GPL-3.0 |
+| Cachet | 开源状态页系统 | BSD-3-Clause |
+| Healthchecks | 定时任务监控与告警服务 | BSD-3-Clause |
+| Alertmanager | Prometheus 的告警管理组件 | Apache-2.0 |
+| Netdata | 实时基础设施监控平台 | GPL-3.0 |
+
+### 102. 浏览器与隐私工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Firefox | 开源网页浏览器 | MPL-2.0 |
+| Chromium | 开源浏览器项目 | BSD-3-Clause |
+| Brave | 注重隐私的浏览器 | MPL-2.0 |
+| Tor Browser | 通过 Tor 网络匿名浏览的浏览器 | MPL-2.0 |
+| Mullvad Browser | 注重隐私的浏览器 | MPL-2.0 |
+| LibreWolf | Firefox 的隐私强化分支 | MPL-2.0 |
+| Ungoogled Chromium | 去除 Google 服务的 Chromium 分支 | BSD-3-Clause |
 
 ## 许可证说明
 
