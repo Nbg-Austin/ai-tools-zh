@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2394 个工具**，分为 342 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2436 个工具**，分为 348 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4111,6 +4111,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Apple HealthKit | 健康数据框架 | 源码可用 |
 | Google Fit | 健康数据平台 | 源码可用 |
 | OpenAPS | 人工胰腺系统 | MIT |
+
+### 343. 脑影像分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FSL | 脑影像分析库 | 源码可用 |
+| FreeSurfer | 脑结构分析软件 | 源码可用 |
+| SPM | 统计参数映射工具箱 | GPL-2.0 |
+| AFNI | 功能神经影像分析软件 | GPL-2.0 |
+| ANTs | 医学影像配准工具 | Apache-2.0 |
+| MRtrix3 | 扩散磁共振分析工具 | MPL-2.0 |
+| BrainSuite | 脑影像分析软件 | GPL-2.0 |
+
+### 344. 睡眠与生理信号分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| YASA | 睡眠分析工具箱 | BSD-3-Clause |
+| Luna | 睡眠脑电分析工具 | GPL-3.0 |
+| Visbrain | 脑信号可视化工具 | BSD-3-Clause |
+| EDFbrowser | 生理信号查看器 | GPL-3.0 |
+| SigViewer | 生物信号查看器 | GPL-3.0 |
+| Brainstorm | 脑电分析平台 | GPL-3.0 |
+| EEGLAB | 脑电分析工具箱 | BSD-2-Clause |
+
+### 345. 康复与运动分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenSim | 肌肉骨骼建模仿真软件 | Apache-2.0 |
+| OpenCap | 无标记运动捕捉平台 | MIT |
+| Pose2Sim | 姿态估计运动学工具 | BSD-3-Clause |
+| Sports2D | 二维运动分析工具 | BSD-3-Clause |
+| pyCGM2 | 步态分析库 | GPL-3.0 |
+| BTK | 生物力学工具包 | LGPL-3.0 |
+| Mokka | 运动捕捉数据查看器 | GPL-3.0 |
+
+### 346. 医学机器人
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| da Vinci Research Kit | 手术机器人研究平台 | MIT |
+| AMBF | 异步多体仿真框架 | MIT |
+| SOFA Framework | 医学仿真框架 | LGPL-2.1 |
+| iMSTK | 交互式医学仿真工具包 | Apache-2.0 |
+| CHAI3D | 力触觉渲染框架 | BSD-3-Clause |
+| Raven II | 手术机器人平台 | GPL-3.0 |
+| SurRoL | 手术机器人强化学习平台 | MIT |
+
+### 347. 牙科与口腔医学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DentalSegmentator | 牙科影像分割工具 | MIT |
+| SlicerDental | 牙科影像分析扩展 | BSD-3-Clause |
+| Open Dental | 牙科诊所管理软件 | GPL-2.0 |
+| Dentrix | 牙科诊所管理软件 | 源码可用 |
+| Curve Dental | 云牙科管理平台 | 源码可用 |
+| Planmeca Romexis | 牙科影像软件 | 源码可用 |
+| exocad | 牙科 CAD 软件 | 源码可用 |
+
+### 348. 眼科影像分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AutoMorph | 视网膜血管分析工具 | MIT |
+| OCTolyzer | 眼科 OCT 分析工具 | MIT |
+| Eye2Gene | 眼病基因诊断工具 | MIT |
+| DeepEye | 眼科影像分析工具 | MIT |
+| FundusScope | 眼底影像分析工具 | MIT |
+| RetiZero | 视网膜基础模型 | MIT |
+| OphthaNet | 眼科影像模型 | MIT |
 
 ## 许可证说明
 
