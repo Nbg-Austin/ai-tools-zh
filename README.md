@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **252 个工具**，分为 36 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **294 个工具**，分为 42 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -437,6 +437,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Kuzu | 嵌入式图数据库，支持 Cypher 查询 | MIT |
 | Memgraph | 内存图数据库，面向实时图分析 | BSL 1.1 |
 | Apache AGE | 为 PostgreSQL 增加图查询能力的扩展 | Apache-2.0 |
+
+### 37. 智能体技能与插件生态
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| linkedin-skills | Claude/Codex 的 LinkedIn 内容技能包，含写作、评论与发布节奏 | MIT |
+| Gemini DemoLab | 复现 Gemini 模型演示的技能、提示词与脚本 | Apache-2.0 |
+| Anthropic Skills | Anthropic 官方技能示例与规范 | Apache-2.0（部分技能另有条款） |
+| Superpowers | 面向编码智能体的技能与工作流集合 | MIT |
+| OpenClaw | 个人 AI 助手与多渠道智能体网关 | MIT |
+| MCP Servers | Model Context Protocol 官方参考服务器集合 | MIT |
+| A2A | Agent2Agent 智能体互操作协议与 SDK | Apache-2.0 |
+
+### 38. 运筹优化与决策智能
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OR-Tools | Google 运筹优化套件，含 CP-SAT、路径与线性规划 | Apache-2.0 |
+| PuLP | Python 线性规划建模库 | MIT |
+| CVXPY | 凸优化建模语言与求解接口 | Apache-2.0 |
+| SciPy | 科学计算库，含优化、统计与信号处理 | BSD-3-Clause |
+| Pyomo | Python 代数建模与优化框架 | BSD-3-Clause |
+| HiGHS | 高性能线性规划与混合整数规划求解器 | MIT |
+| Z3 | SMT 约束求解器 | MIT |
+
+### 39. AI 演示与数据可视化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Gradio | 快速为机器学习模型构建 Web 演示界面 | Apache-2.0 |
+| Streamlit | 用 Python 构建数据与 AI 应用 | Apache-2.0 |
+| Plotly.py | 交互式图表与仪表盘库 | MIT |
+| Apache ECharts | 浏览器端交互式可视化图表库 | Apache-2.0 |
+| D3.js | 数据驱动文档与定制可视化库 | ISC |
+| Vega | 声明式可视化语法与渲染工具 | BSD-3-Clause |
+| Manim | 数学动画与讲解视频生成引擎 | MIT |
+
+### 40. 代码理解与仓库智能
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| tree-sitter | 增量式代码解析器生成工具 | MIT |
+| ast-grep | 基于语法树的代码搜索与重写工具 | MIT |
+| Semgrep | 静态分析与代码安全扫描工具 | LGPL-2.1 |
+| Zoekt | 快速的代码搜索索引与检索服务 | Apache-2.0 |
+| Universal Ctags | 生成代码符号索引的标签工具 | GPL-2.0 |
+| Gitingest | 将 Git 仓库转换为适合 LLM 的文本摘要 | MIT |
+| Repomix | 打包代码仓库为 AI 可读文件的工具 | MIT |
+
+### 41. 文档生成与办公自动化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Pandoc | 通用文档格式转换工具 | GPL-2.0-or-later |
+| Typst | 现代排版系统与标记语言 | Apache-2.0 |
+| python-docx | 创建与修改 Word 文档的 Python 库 | MIT |
+| openpyxl | 读写 Excel 文件的 Python 库 | MIT |
+| ReportLab | Python PDF 生成库 | BSD-3-Clause |
+| Marp | 用 Markdown 制作演示文稿 | MIT |
+| reveal.js | HTML 演示文稿框架 | MIT |
+
+### 42. 游戏 AI 与交互内容
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Godot | 开源 2D/3D 游戏引擎 | MIT |
+| Unity ML-Agents | 在 Unity 中训练强化学习智能体 | Apache-2.0 |
+| PettingZoo | 多智能体强化学习环境 API | MIT |
+| OpenSpiel | 博弈与强化学习研究框架 | Apache-2.0 |
+| pygame | Python 游戏开发库 | LGPL-2.1 |
+| Ren'Py | 视觉小说与叙事游戏引擎 | MIT |
+| Ink | 交互叙事脚本语言与运行时 | MIT |
 
 ## 许可证说明
 
