@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3738 个工具**，分为 534 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3780 个工具**，分为 540 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6415,6 +6415,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Self-Verification | 自我验证方法 | MIT |
 | Self-Correction | 自我纠错方法 | MIT |
 | Iterative Refinement | 迭代精炼方法 | MIT |
+
+### 535. 思维链提示方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Chain-of-Thought | 思维链提示方法 | MIT |
+| Zero-Shot CoT | 零样本思维链 | MIT |
+| Few-Shot CoT | 少样本思维链 | MIT |
+| Least-to-Most | 由易到难提示 | MIT |
+| Self-Ask | 自我提问推理 | MIT |
+| Analogical Prompting | 类比提示方法 | MIT |
+| EmotionPrompt | 情感提示方法 | MIT |
+
+### 536. 程序辅助推理方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Program-of-Thoughts | 程序思维推理 | MIT |
+| PAL | 程序辅助语言模型 | MIT |
+| Chain-of-Code | 代码链推理 | MIT |
+| CodeAct | 代码行动智能体 | MIT |
+| InterCode | 交互代码推理 | MIT |
+| ViperGPT | 视觉程序推理 | MIT |
+| Chameleon | 组合工具推理 | MIT |
+
+### 537. 检索推理方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IRCoT | 交错检索思维链 | MIT |
+| ITER-RETGEN | 迭代检索生成 | MIT |
+| FLARE | 前瞻主动检索 | MIT |
+| Self-RAG | 自反思检索增强 | MIT |
+| Adaptive-RAG | 自适应检索增强 | MIT |
+| Corrective RAG | 纠正型检索增强 | MIT |
+| Speculative RAG | 推测型检索增强 | MIT |
+
+### 538. 智能体记忆方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Generative Agents | 生成式智能体记忆 | MIT |
+| MemoryBank | 智能体记忆库 | MIT |
+| LongMemEval | 长记忆评测基准 | MIT |
+| LoCoMo | 长对话记忆基准 | MIT |
+| PersonaMem | 人设记忆基准 | MIT |
+| MemBench | 记忆评测基准 | MIT |
+| MemoryOS | 智能体记忆操作系统 | Apache-2.0 |
+
+### 539. 计算机使用智能体补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SeeClick | 界面元素定位模型 | Apache-2.0 |
+| OS-Atlas | 操作系统界面模型 | Apache-2.0 |
+| UI-TARS | 界面智能体模型 | Apache-2.0 |
+| CogAgent | 视觉界面智能体 | Apache-2.0 |
+| Ferret-UI | 移动界面理解模型 | MIT |
+| ScreenSpot | 界面定位基准 | MIT |
+| AndroidControl | 安卓控制数据集 | Apache-2.0 |
+
+### 540. 网页智能体基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mind2Web | 网页任务基准 | MIT |
+| WorkArena | 企业网页任务基准 | MIT |
+| WebVoyager | 网页智能体评测 | MIT |
+| AssistantBench | 助手任务基准 | MIT |
+| SeeAct | 网页智能体评测框架 | MIT |
+| AgentBench | 智能体综合基准 | Apache-2.0 |
+| TheAgentCompany | 企业任务智能体基准 | MIT |
 
 ## 许可证说明
 
