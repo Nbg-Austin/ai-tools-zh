@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2814 个工具**，分为 402 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2856 个工具**，分为 408 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4831,6 +4831,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | VATEX | 视频描述数据集 | CC BY 4.0 |
 | AudioCaps | 音频描述数据集 | CC BY 4.0 |
 | Clotho | 音频描述数据集 | CC BY 4.0 |
+
+### 403. 代码数据集与基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| HumanEval | 代码生成评测基准 | MIT |
+| MBPP | Python 编程问题数据集 | CC BY 4.0 |
+| CodeXGLUE | 代码智能基准集 | MIT |
+| The Stack | 开源代码数据集 | 源码可用 |
+| StarCoderData | 代码训练数据集 | 源码可用 |
+| SWE-Gym | 软件工程智能体数据集 | MIT |
+| CommitPackFT | 代码提交指令数据集 | Apache-2.0 |
+
+### 404. 数学数据集补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MATH | 竞赛数学题数据集 | MIT |
+| AQuA-RAT | 代数问答数据集 | Apache-2.0 |
+| MathQA | 数学问答数据集 | Apache-2.0 |
+| MetaMathQA | 数学指令微调数据集 | MIT |
+| NuminaMath | 数学推理数据集 | Apache-2.0 |
+| Orca-Math | 数学应用题数据集 | MIT |
+| ASDiv | 小学数学应用题数据集 | CC BY 4.0 |
+
+### 405. 指令微调数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Alpaca | 指令微调数据集 | CC BY-NC 4.0 |
+| Dolly | 指令微调数据集 | CC BY-SA 3.0 |
+| OpenAssistant | 对话指令数据集 | Apache-2.0 |
+| ShareGPT | 对话分享数据集 | 源码可用 |
+| UltraChat | 多轮对话数据集 | MIT |
+| Tulu | 指令微调数据混合集 | ODC-BY |
+| WildChat | 真实用户对话数据集 | CC BY 4.0 |
+
+### 406. 偏好与对齐数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Anthropic HH-RLHF | 人类偏好对齐数据集 | MIT |
+| UltraFeedback | 偏好反馈数据集 | MIT |
+| Nectar | 偏好排序数据集 | CC BY-NC 4.0 |
+| Orca DPO Pairs | 偏好优化数据集 | MIT |
+| Argilla DPO Mix | 偏好优化数据集 | Apache-2.0 |
+| Skywork Reward | 奖励模型数据集 | 源码可用 |
+| HelpSteer | 帮助性标注数据集 | CC BY 4.0 |
+
+### 407. 检索与问答数据集补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MS MARCO | 机器阅读理解数据集 | 源码可用 |
+| BEIR | 信息检索基准集 | CC BY-SA 4.0 |
+| TriviaQA |  trivia 问答数据集 | Apache-2.0 |
+| SearchQA | 搜索问答数据集 | 源码可用 |
+| WikiQA | 维基问答数据集 | 源码可用 |
+| FEVER | 事实核查数据集 | CC BY-SA 3.0 |
+| SciQ | 科学问答数据集 | CC BY-NC 4.0 |
+
+### 408. 对话数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DailyDialog | 日常对话数据集 | CC BY-NC-SA 4.0 |
+| MultiWOZ | 任务型对话数据集 | Apache-2.0 |
+| Persona-Chat | 个性化对话数据集 | CC BY 4.0 |
+| Blended Skill Talk | 混合技能对话数据集 | CC BY 4.0 |
+| Wizard of Wikipedia | 知识型对话数据集 | CC BY 4.0 |
+| EmpatheticDialogues | 共情对话数据集 | CC BY 4.0 |
+| DSTC | 对话系统技术挑战赛 | 源码可用 |
 
 ## 许可证说明
 
