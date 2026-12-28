@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1050 个工具**，分为 150 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1092 个工具**，分为 156 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1807,6 +1807,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Dokku | Docker 驱动的迷你 PaaS | MIT |
 | CapRover | 自托管 PaaS 平台 | Apache-2.0 |
 | YunoHost | 自托管服务器系统 | GPL-3.0 |
+
+### 151. 企业管理与人力资源
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Odoo | 企业资源规划套件 | LGPL-3.0 |
+| Dolibarr | 企业资源规划与客户管理 | GPL-3.0 |
+| OrangeHRM | 人力资源管理系统 | GPL-3.0 |
+| Kimai | 工时记录与计费 | AGPL-3.0 |
+| Invoice Ninja | 发票与账单管理 | Elastic License 2.0（源码可用） |
+| Crater | 发票管理应用 | AGPL-3.0 |
+| IceHrm | 人力资源管理软件 | GPL-3.0 |
+
+### 152. 物流与供应链
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenBoxes | 库存与供应链管理 | EPL-1.0 |
+| Tryton | 企业资源规划平台 | GPL-3.0 |
+| metasfresh | 企业资源规划系统 | GPL-3.0 |
+| iDempiere | 企业资源规划与客户管理 | GPL-2.0 |
+| ADempiere | 企业资源规划系统 | GPL-2.0 |
+| Apache OFBiz | 企业自动化框架 | Apache-2.0 |
+| xTuple | 企业资源规划系统 | CPAL-1.0 |
+
+### 153. 能源与电力系统
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenEMS | 能源管理系统 | EPL-2.0 |
+| GridLAB-D | 配电网仿真 | BSD-3-Clause |
+| pandapower | 电力系统分析 | BSD-3-Clause |
+| PyPSA | 电力系统优化建模 | MIT |
+| OpenDSS | 配电系统仿真器 | BSD-3-Clause |
+| HELICS | 能源系统联合仿真 | BSD-3-Clause |
+| EnergyPlus | 建筑能耗模拟 | BSD-3-Clause |
+
+### 154. 交通与出行规划
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenTripPlanner | 多模式出行规划 | LGPL-3.0 |
+| Valhalla | 路径规划引擎 | MIT |
+| OSRM | 开源路径规划机 | BSD-2-Clause |
+| GraphHopper | 路径规划引擎 | Apache-2.0 |
+| openrouteservice | 路径规划服务 | GPL-3.0 |
+| SUMO | 城市交通仿真 | EPL-2.0 |
+| MATSim | 多智能体交通仿真 | GPL-2.0 |
+
+### 155. 农业与环境监测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| farmOS | 农场管理与记录 | GPL-3.0 |
+| LiteFarm | 农场管理应用 | GPL-3.0 |
+| Tania | 农场管理软件 | MIT |
+| Mycodo | 环境监测与调控 | GPL-3.0 |
+| OpenSprinkler | 开源灌溉控制器 | GPL-3.0 |
+| OpenWeedLocator | 杂草检测系统 | MIT |
+| AgOpenGPS | 农业自动导航 | GPL-3.0 |
+
+### 156. 法律与政策建模
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Docassemble | 法律访谈与文档组装 | MIT |
+| OpenFisca | 税收福利规则建模 | AGPL-3.0 |
+| Catala | 法律条文编程语言 | Apache-2.0 |
+| Blawx | 法律规则推理工具 | Apache-2.0 |
+| OpenContracts | 合同文档分析平台 | MIT |
+| LexNLP | 法律文本自然语言处理 | AGPL-3.0 |
+| CourtListener | 判例检索平台 | AGPL-3.0 |
 
 ## 许可证说明
 
