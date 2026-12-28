@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1680 个工具**，分为 240 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1722 个工具**，分为 246 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2887,6 +2887,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ViTPose | 视觉变换器姿态模型 | Apache-2.0 |
 | RTMPose | 实时姿态估计模型 | Apache-2.0 |
 | DWPose | 全身姿态蒸馏模型 | Apache-2.0 |
+
+### 241. 量子计算框架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Qiskit | 量子电路开发框架 | Apache-2.0 |
+| Cirq | 量子电路编程框架 | Apache-2.0 |
+| PennyLane | 量子机器学习框架 | Apache-2.0 |
+| Q# | 量子编程语言 | MIT |
+| QuTiP | 量子系统模拟库 | BSD-3-Clause |
+| Strawberry Fields | 光量子计算框架 | Apache-2.0 |
+| ProjectQ | 量子编译框架 | Apache-2.0 |
+
+### 242. 零知识证明工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| libsnark | zk-SNARK 证明库 | MIT |
+| circom | 零知识电路语言 | GPL-3.0 |
+| snarkjs | 零知识证明 JavaScript 库 | GPL-3.0 |
+| halo2 | 递归零知识证明系统 | MIT/Apache-2.0 |
+| arkworks | 零知识密码学 Rust 生态 | MIT/Apache-2.0 |
+| gnark | Go 零知识证明库 | Apache-2.0 |
+| bellman | zk-SNARK 电路库 | MIT/Apache-2.0 |
+
+### 243. 生物医学信号处理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NeuroKit2 | 生理信号处理工具箱 | MIT |
+| MNE-Python | 脑电与脑磁信号分析 | BSD-3-Clause |
+| WFDB | 生理信号数据库工具 | MIT |
+| BioSPPy | 生物信号处理库 | GPL-3.0 |
+| HeartPy | 心率变异性分析库 | GPL-3.0 |
+| pyHRV | 心率变异性工具箱 | GPL-3.0 |
+| EEG-Pype | 脑电预处理流水线 | GPL-3.0 |
+
+### 244. 脑机接口工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| BrainFlow | 生物信号采集库 | MIT |
+| OpenBCI GUI | 脑电采集可视化界面 | MIT |
+| LabStreamingLayer | 实验数据流同步系统 | MIT |
+| MOABB | 脑机接口基准评测框架 | BSD-3-Clause |
+| pyriemann | 黎曼几何脑信号分类库 | BSD-3-Clause |
+| Timeflux | 实时生物信号处理框架 | MIT |
+| BCI2000 | 脑机接口研究平台 | GPL-3.0 |
+
+### 245. 射电天文与空间探测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CASA | 射电干涉数据处理软件 | GPL-2.0 |
+| pyuvdata | 射电天文数据接口库 | BSD-3-Clause |
+| AOFlagger | 射电干扰标记工具 | GPL-3.0 |
+| WSClean | 射电干涉成像工具 | GPL-3.0 |
+| SAOImage DS9 | 天文影像查看工具 | GPL-2.0 |
+| Aladin | 天文巡天数据浏览器 | GPL-3.0 |
+| TOPCAT | 天文表格分析工具 | GPL-2.0 |
+
+### 246. 粒子加速器模拟
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Xsuite | 加速器束流动力学套件 | Apache-2.0 |
+| pyAT | 加速器工具箱 Python 接口 | LGPL-3.0 |
+| OCELOT | 自由电子激光模拟框架 | GPL-3.0 |
+| MAD-NG | 加速器光学设计工具 | GPL-3.0 |
+| SixTrack | 粒子跟踪模拟程序 | GPL-3.0 |
+| RF-Track | 射频结构束流跟踪代码 | GPL-3.0 |
+| elegant | 加速器模拟程序 | 源码可用 |
 
 ## 许可证说明
 
