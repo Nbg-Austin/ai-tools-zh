@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3696 个工具**，分为 528 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3738 个工具**，分为 534 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6343,6 +6343,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | KVQuant | KV 缓存量化 | MIT |
 | KIVI | KV 缓存量化方法 | MIT |
 | GEAR | KV 缓存压缩框架 | MIT |
+
+### 529. 检索增强方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| HyDE | 假设文档嵌入检索 | MIT |
+| Query2Doc | 查询扩展检索方法 | MIT |
+| Step-Back Prompting | 后退一步提示方法 | MIT |
+| Multi-Query Retrieval | 多查询检索方法 | MIT |
+| Reciprocal Rank Fusion | 倒数排名融合 | MIT |
+| Maximal Marginal Relevance | 最大边际相关性 | MIT |
+| Parent Document Retrieval | 父文档检索方法 | MIT |
+
+### 530. 重排序方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MonoT5 | 单阶段重排序模型 | Apache-2.0 |
+| RankGPT | 大模型列表重排序 | MIT |
+| RankLLaMA | LLaMA 重排序模型 | MIT |
+| BGE Reranker | BGE 重排序模型 | MIT |
+| Cohere Rerank | Cohere 重排序服务 | 源码可用 |
+| Jina Reranker | Jina 重排序模型 | Apache-2.0 |
+| Voyage Rerank | Voyage 重排序服务 | 源码可用 |
+
+### 531. 智能体规划方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ReAct | 推理与行动智能体 | MIT |
+| Plan-and-Solve | 先规划后求解方法 | MIT |
+| HuggingGPT | 模型调度智能体 | MIT |
+| TaskWeaver | 代码优先智能体框架 | MIT |
+| LLMCompiler | 并行函数调用规划 | MIT |
+| ADaPT | 自适应任务分解 | MIT |
+| DEPS | 描述解释规划选择 | MIT |
+
+### 532. 工具调用方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Toolformer | 自监督工具学习 | MIT |
+| Gorilla | API 调用大模型 | Apache-2.0 |
+| ToolLLM | 工具使用大模型 | MIT |
+| ToolBench | 工具使用基准 | MIT |
+| API-Bench | API 调用基准 | Apache-2.0 |
+| TaskBench | 任务工具基准 | MIT |
+| BFCL | 函数调用排行榜基准 | Apache-2.0 |
+
+### 533. 多智能体协作方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ChatDev | 软件开发智能体团队 | Apache-2.0 |
+| AgentVerse | 多智能体协作框架 | MIT |
+| MacNet | 多智能体协作网络 | MIT |
+| DyLAN | 动态智能体网络 | MIT |
+| Multi-Agent Debate | 多智能体辩论方法 | MIT |
+| Mixture-of-Agents | 智能体混合方法 | MIT |
+| AgentPrune | 智能体通信剪枝 | MIT |
+
+### 534. 自我改进与反思方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Self-Refine | 自我精炼方法 | MIT |
+| CRITIC | 工具交互自我修正 | MIT |
+| Self-Debug | 自我调试方法 | MIT |
+| Chain-of-Verification | 验证链方法 | MIT |
+| Self-Verification | 自我验证方法 | MIT |
+| Self-Correction | 自我纠错方法 | MIT |
+| Iterative Refinement | 迭代精炼方法 | MIT |
 
 ## 许可证说明
 
