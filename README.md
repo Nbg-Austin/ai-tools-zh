@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3024 个工具**，分为 432 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3066 个工具**，分为 438 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5191,6 +5191,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Ludwig | 低代码深度学习工具 | Apache-2.0 |
 | Auto-WEKA | 自动机器学习工具 | GPL-3.0 |
 | MLBox | 自动机器学习库 | BSD-3-Clause |
+
+### 433. 特征工程工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Featuretools | 自动化特征工程库 | BSD-3-Clause |
+| tsfresh | 时间序列特征提取库 | MIT |
+| Feature-engine | 特征工程库 | BSD-3-Clause |
+| Category Encoders | 类别编码工具 | BSD-3-Clause |
+| FeatureHub | 特征工程平台 | MIT |
+| Tecton | 特征平台 | 源码可用 |
+| Butterfree | 特征存储工具 | Apache-2.0 |
+
+### 434. 模型监控与漂移检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Evidently | 模型监控与漂移检测 | Apache-2.0 |
+| NannyML | 模型性能监控工具 | Apache-2.0 |
+| WhyLogs | 数据与模型监控工具 | Apache-2.0 |
+| Fiddler | 模型监控平台 | 源码可用 |
+| Arize | 模型可观测平台 | 源码可用 |
+| Arthur | 模型监控平台 | 源码可用 |
+| Alibi Detect | 漂移与异常检测库 | Apache-2.0 |
+
+### 435. 数据质量补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DataProfiler | 数据分析与质量工具 | Apache-2.0 |
+| Soda | 数据质量平台 | Apache-2.0 |
+| Deequ | 数据质量验证库 | Apache-2.0 |
+| Pandera | 数据验证库 | MIT |
+| Datafold | 数据质量平台 | 源码可用 |
+| Monte Carlo | 数据可观测平台 | 源码可用 |
+| Atlan | 数据目录平台 | 源码可用 |
+
+### 436. 实验跟踪补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Weights & Biases | 实验跟踪平台 | MIT |
+| Neptune | 实验跟踪平台 | 源码可用 |
+| Comet | 实验跟踪平台 | 源码可用 |
+| Valohai | 实验管理平台 | 源码可用 |
+| LabML | 实验跟踪工具 | MIT |
+| MLRun | 机器学习运维平台 | Apache-2.0 |
+| Sacred | 实验配置工具 | MIT |
+
+### 437. 模型服务与部署补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Seldon Core | 模型部署平台 | Apache-2.0 |
+| Cortex | 模型部署平台 | Apache-2.0 |
+| Clipper | 模型服务系统 | Apache-2.0 |
+| TensorFlow Serving | 模型服务系统 | Apache-2.0 |
+| OpenVINO Model Server | 模型服务系统 | Apache-2.0 |
+| DeepDetect | 模型服务平台 | LGPL-3.0 |
+| PredictionIO | 机器学习服务平台 | Apache-2.0 |
+
+### 438. 边缘推理补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ONNX Runtime | 跨平台推理引擎 | MIT |
+| TensorRT | GPU 推理优化库 | Apache-2.0 |
+| Apache TVM | 深度学习编译器 | Apache-2.0 |
+| IREE | 机器学习编译器 | Apache-2.0 |
+| XNNPACK | 神经网络推理库 | BSD-3-Clause |
+| QNNPACK | 量化推理库 | BSD-2-Clause |
+| Arm NN | 边缘推理引擎 | MIT |
 
 ## 许可证说明
 
