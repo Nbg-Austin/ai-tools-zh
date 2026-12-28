@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2898 个工具**，分为 414 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2940 个工具**，分为 420 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4975,6 +4975,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Hallucination Leaderboard | 幻觉评测排行榜 | Apache-2.0 |
 | FaithDial | 对话忠实性数据集 | MIT |
 | SummEval | 摘要评测基准 | MIT |
+
+### 415. 模型排行榜与竞技场
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LMSYS Chatbot Arena | 大模型竞技场排行榜 | Apache-2.0 |
+| Open LLM Leaderboard | 开源大模型排行榜 | Apache-2.0 |
+| AlpacaEval | 指令模型自动评测 | Apache-2.0 |
+| MT-Bench | 多轮对话评测基准 | Apache-2.0 |
+| Arena-Hard | 模型竞技场评测基准 | Apache-2.0 |
+| WildBench | 真实任务评测基准 | MIT |
+| LiveBench | 动态污染-free 评测基准 | MIT |
+
+### 416. 提示词工程工具补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PromptPerfect | 提示词优化平台 | 源码可用 |
+| PromptLayer | 提示词管理平台 | 源码可用 |
+| PromptHub | 提示词管理平台 | 源码可用 |
+| Vellum | 提示词工程平台 | 源码可用 |
+| Humanloop | 提示词工程平台 | 源码可用 |
+| Agenta | 开源提示词工程平台 | MIT |
+| Prompt Engineering Guide | 提示词工程指南 | MIT |
+
+### 417. 合成数据生成补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Gretel | 合成数据生成平台 | 源码可用 |
+| Mostly AI | 合成数据生成平台 | 源码可用 |
+| SDV | 合成数据生成库 | BSL-1.1（源码可用） |
+| Synthcity | 合成数据生成库 | Apache-2.0 |
+| DataSynthesizer | 差分隐私合成数据工具 | MIT |
+| YData Synthetic | 合成数据生成库 | MIT |
+| Hazy | 合成数据生成平台 | 源码可用 |
+
+### 418. 数据标注平台补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Scale AI | 数据标注平台 | 源码可用 |
+| Labelbox | 数据标注平台 | 源码可用 |
+| Doccano | 开源文本标注工具 | MIT |
+| Prodigy | 数据标注工具 | 源码可用 |
+| Supervisely | 计算机视觉标注平台 | 源码可用 |
+| V7 | 数据标注平台 | 源码可用 |
+| Encord | 数据标注平台 | 源码可用 |
+
+### 419. 主动学习与弱监督
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| modAL | 主动学习框架 | MIT |
+| ALiPy | 主动学习库 | MIT |
+| Snorkel | 弱监督学习框架 | Apache-2.0 |
+| Wrench | 弱监督基准库 | MIT |
+| Skweak | 弱监督标注工具 | MIT |
+| small-text | 主动学习库 | MIT |
+| Baal | 主动学习库 | Apache-2.0 |
+
+### 420. 模型解释与可解释性
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SHAP | 模型解释工具 | MIT |
+| LIME | 模型解释工具 | BSD-2-Clause |
+| Captum | PyTorch 模型解释库 | BSD-3-Clause |
+| Alibi | 模型解释库 | Apache-2.0 |
+| InterpretML | 可解释机器学习工具 | MIT |
+| DiCE | 反事实解释工具 | MIT |
+| ELI5 | 模型调试与解释工具 | MIT |
 
 ## 许可证说明
 
