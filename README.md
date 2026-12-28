@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **84 个工具**，分为 12 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **126 个工具**，分为 18 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -150,6 +150,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Text Generation Inference | Hugging Face 大模型推理服务 | Apache-2.0 |
 | Xinference | 分布式模型推理与服务平台 | Apache-2.0 |
 
+### 13. 文档解析与 OCR
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MinerU | 将 PDF 与 Office 文档转成 LLM 可用的 Markdown/JSON | MinerU Open Source License（基于 Apache-2.0，附附加条款） |
+| PaddleOCR | 多语言 OCR 与文档结构识别工具包 | Apache-2.0 |
+| Tesseract | 经典开源 OCR 引擎，支持多语言文字识别 | Apache-2.0 |
+| Docling | IBM 的文档解析库，输出结构化文档表示 | MIT |
+| Marker | 将 PDF 高质量转换为 Markdown/JSON | GPL-3.0 |
+| Unstructured | 为 RAG 预处理 PDF、HTML 等非结构化文档 | Apache-2.0 |
+| RapidOCR | 基于 ONNX 的轻量跨平台 OCR 工具 | Apache-2.0 |
+
+### 14. 浏览器与网页智能体
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Agent-Reach | 让 AI 智能体读取与搜索 X、Reddit、YouTube、B站、小红书等平台 | MIT |
+| Browser Use | 让 AI 智能体通过浏览器完成网页任务 | MIT |
+| Stagehand | 面向 AI 智能体的浏览器自动化框架 | MIT |
+| Playwright | 微软的浏览器自动化与端到端测试框架 | Apache-2.0 |
+| Selenium | 经典浏览器自动化与 Web 测试框架 | Apache-2.0 |
+| Crawlee | Node.js 网页抓取与浏览器自动化库 | Apache-2.0 |
+| Firecrawl | 将网站抓取并转换为 LLM 可用的 Markdown | AGPL-3.0 |
+
+### 15. 评测与可观测性
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Langfuse | LLM 应用的追踪、评测与提示词管理平台 | MIT（核心，企业功能另有条款） |
+| Phoenix | LLM 可观测性与评测工具，支持追踪分析 | Elastic License 2.0 |
+| Ragas | RAG 系统的自动化评测框架 | Apache-2.0 |
+| DeepEval | LLM 评测框架，类似单元测试的写法 | Apache-2.0 |
+| Promptfoo | 提示词与 LLM 应用的评测和红队测试工具 | MIT |
+| lm-evaluation-harness | 大语言模型基准评测框架 | MIT |
+| HELM | 斯坦福的语言模型整体评测框架 | Apache-2.0 |
+
+### 16. 视频生成与处理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Wan2.1 | 阿里开源的文生视频与图生视频模型 | Apache-2.0 |
+| CogVideoX | 智谱开源的文生视频扩散模型 | Apache-2.0 |
+| Open-Sora | 开源视频生成模型与训练框架 | Apache-2.0 |
+| HunyuanVideo | 腾讯混元开源视频生成模型 | Tencent Hunyuan Community License |
+| FFmpeg | 音视频编解码、转码与流处理工具 | LGPL-2.1+（部分组件为 GPL） |
+| MoviePy | Python 视频剪辑与合成库 | MIT |
+| PySceneDetect | 视频场景切分与镜头检测工具 | BSD-3-Clause |
+
+### 17. 图像理解与多模态模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Qwen2.5-VL | 通义千问视觉语言模型，理解图像与文档 | Apache-2.0 |
+| LLaVA | 视觉指令微调的多模态大模型 | Apache-2.0 |
+| InternVL | 书生万象多模态大模型系列 | MIT |
+| Florence-2 | 微软的多任务视觉基础模型 | MIT |
+| Grounding DINO | 以文本提示进行开放词汇目标检测 | Apache-2.0 |
+| Moondream | 轻量视觉语言模型，可本地运行 | Apache-2.0 |
+| BLIP-2 | 图像描述与视觉问答多模态模型 | BSD-3-Clause |
+
+### 18. 本地 AI 界面与知识管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Horizon | AI 新闻雷达，生成中英文每日简报 | MIT |
+| Open WebUI | 自托管的 LLM 聊天 Web 界面 | BSD-3-Clause（附品牌条款） |
+| AnythingLLM | 本地文档问答与智能体桌面应用 | MIT |
+| LibreChat | 可自托管的多模型 AI 聊天平台 | MIT |
+| Jan | 离线运行开源大模型的桌面应用 | AGPL-3.0 |
+| Cherry Studio | 多模型 AI 桌面客户端，支持知识库 | AGPL-3.0 |
+| Khoj | 个人 AI 助手，可索引本地文档与笔记 | AGPL-3.0 |
+
 ## 许可证说明
 
 - **MIT**：宽松许可证，可自由使用、修改与商用，需保留版权与许可声明。
@@ -159,6 +231,8 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 - **PostgreSQL License**：宽松许可证，类似 MIT/BSD，可自由使用与商用。
 - **GPL-3.0 / AGPL-3.0**：强 copyleft 许可证，分发衍生作品（AGPL 还包括通过网络提供服务）时通常需以相同许可证开源。
 - **Sustainable Use License**：源码可用许可证，并非 OSI 认定的开源许可证，使用范围受上游条款限制。
+- **LGPL-2.1+**：弱 copyleft 许可证，以库形式链接通常不要求自身代码开源，修改该库本身需开源。
+- **Elastic License 2.0 / 自定义社区许可证**：源码可用但附带使用限制（如不得提供托管服务），并非 OSI 认定的开源许可证，商用前请核查上游条款。
 - **模型权重许可证**：代码许可证不等于模型权重许可证。许多模型另有使用限制，下载与商用前请单独核查模型卡与权重条款。
 - 本清单的许可证标注仅供选型参考，不构成法律意见；以各上游仓库最新 LICENSE 为准。
 
