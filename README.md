@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3990 个工具**，分为 570 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **4032 个工具**，分为 576 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6847,6 +6847,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | AlphaZero | 通用棋类智能体 | MIT |
 | EfficientZero | 高效模型强化学习 | MIT |
 | TD-MPC | 时序差分模型预测控制 | MIT |
+
+### 571. 探索与内在动机方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ICM | 内在好奇心模块 | MIT |
+| RND | 随机网络蒸馏探索 | MIT |
+| Go-Explore | 归档式探索方法 | MIT |
+| NovelPath | 新颖路径探索 | MIT |
+| Plan2Explore | 规划探索方法 | MIT |
+| Disagreement | 集成不一致探索 | MIT |
+| APT | 无监督预训练探索 | MIT |
+
+### 572. 奖励建模与偏好学习补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Bradley-Terry Model | 偏好比较模型 | MIT |
+| Preference Transformer | 偏好变换器 | MIT |
+| Trajectory Ranking | 轨迹排序偏好学习 | MIT |
+| Dueling Bandits | 决斗老虎机偏好学习 | MIT |
+| PbRL | 偏好强化学习 | MIT |
+| SURF | 半监督奖励学习 | MIT |
+| RLAIF | AI 反馈强化学习 | MIT |
+
+### 573. 安全强化学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Constrained Policy Optimization | 约束策略优化 | MIT |
+| Lagrangian RL | 拉格朗日强化学习 | MIT |
+| Shielding | 安全屏蔽方法 | MIT |
+| Recovery RL | 恢复强化学习 | MIT |
+| Safe Exploration | 安全探索方法 | MIT |
+| Risk-Sensitive RL | 风险敏感强化学习 | MIT |
+| CVaR RL | 条件风险价值强化学习 | MIT |
+
+### 574. 目标条件强化学习
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| HER | 事后经验回放 | MIT |
+| Universal Value Function Approximators | 通用价值函数逼近 | MIT |
+| GoFAR | 目标条件强化学习方法 | MIT |
+| RIG | 奖励内在引导 | MIT |
+| Skew-Fit | 偏斜拟合探索 | MIT |
+| MEGA | 最大熵目标成就 | MIT |
+| PEG | 规划探索目标方法 | MIT |
+
+### 575. 技能发现方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SPiRL | 技能先验强化学习 | MIT |
+| SkiLD | 技能动力学学习 | MIT |
+| DADS | 动力学感知技能发现 | MIT |
+| APS | 主动预训练技能 | MIT |
+| LSD | 线性技能发现 | MIT |
+| CeSD | 中心技能发现 | MIT |
+| METRA | 度量技能发现 | MIT |
+
+### 576. 世界模型方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DreamerV3 | 通用世界模型智能体 | MIT |
+| IRIS | 变换器世界模型 | MIT |
+| DIAMOND | 扩散世界模型 | MIT |
+| STEVE-1 | 指令跟随世界智能体 | MIT |
+| Genie | 生成式交互环境 | Apache-2.0 |
+| Oasis | 实时生成世界模型 | MIT |
+| GameNGen | 神经游戏引擎 | MIT |
 
 ## 许可证说明
 
