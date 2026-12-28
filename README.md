@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2940 个工具**，分为 420 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2982 个工具**，分为 426 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5047,6 +5047,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | InterpretML | 可解释机器学习工具 | MIT |
 | DiCE | 反事实解释工具 | MIT |
 | ELI5 | 模型调试与解释工具 | MIT |
+
+### 421. 公平性与偏差检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Fairlearn | 公平性评估与缓解工具 | MIT |
+| AIF360 | AI 公平性工具包 | Apache-2.0 |
+| Aequitas | 偏差审计工具包 | MIT |
+| Fairness Indicators | 公平性指标工具 | Apache-2.0 |
+| What-If Tool | 模型公平性可视化工具 | Apache-2.0 |
+| Themis-ML | 公平性机器学习工具 | MIT |
+| FairBench | 公平性基准工具 | MIT |
+
+### 422. 差分隐私工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenDP | 差分隐私库 | MIT |
+| Google Differential Privacy | 差分隐私库 | Apache-2.0 |
+| Diffprivlib | 差分隐私机器学习库 | MIT |
+| Tumult Analytics | 差分隐私分析平台 | Apache-2.0 |
+| PipelineDP | 差分隐私数据管道 | Apache-2.0 |
+| SmartNoise | 差分隐私工具 | MIT |
+| Chorus | 差分隐私框架 | MIT |
+
+### 423. 联邦学习补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FedML | 联邦学习框架 | Apache-2.0 |
+| OpenFed | 联邦学习框架 | Apache-2.0 |
+| FedScope | 联邦学习平台 | Apache-2.0 |
+| APPFL | 联邦学习框架 | Apache-2.0 |
+| FLEX | 联邦学习框架 | MIT |
+| Fed-BioMed | 生物医学联邦学习框架 | Apache-2.0 |
+| NVFlare | 联邦学习框架 | Apache-2.0 |
+
+### 424. 对抗鲁棒性工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Adversarial Robustness Toolbox | 对抗鲁棒性工具箱 | MIT |
+| Foolbox | 对抗攻击工具箱 | MIT |
+| CleverHans | 对抗样本库 | MIT |
+| RobustBench | 对抗鲁棒性基准 | MIT |
+| TextAttack | 文本对抗攻击框架 | MIT |
+| OpenAttack | 文本对抗攻击工具 | MIT |
+| AutoAttack | 对抗攻击评测工具 | MIT |
+
+### 425. 模型水印与溯源
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MarkLLM | 大模型水印工具 | Apache-2.0 |
+| AudioSeal | 音频水印工具 | MIT |
+| Stable Signature | 图像水印工具 | CC BY-NC 4.0 |
+| Tree-Ring Watermarks | 扩散模型水印工具 | MIT |
+| SynthID | AI 内容水印技术 | 源码可用 |
+| Invisible Watermark | 隐形水印工具 | MIT |
+| C2PA | 内容溯源标准 | CC BY 4.0 |
+
+### 426. AI 内容检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GPTZero | AI 文本检测平台 | 源码可用 |
+| Originality.ai | AI 内容检测平台 | 源码可用 |
+| Turnitin AI Detection | AI 写作检测服务 | 源码可用 |
+| Winston AI | AI 内容检测平台 | 源码可用 |
+| Sapling AI Detector | AI 文本检测工具 | 源码可用 |
+| ZeroGPT | AI 文本检测平台 | 源码可用 |
+| Pangram | AI 文本检测平台 | 源码可用 |
 
 ## 许可证说明
 
