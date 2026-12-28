@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2982 个工具**，分为 426 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3024 个工具**，分为 432 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5119,6 +5119,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Sapling AI Detector | AI 文本检测工具 | 源码可用 |
 | ZeroGPT | AI 文本检测平台 | 源码可用 |
 | Pangram | AI 文本检测平台 | 源码可用 |
+
+### 427. 深度伪造检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FaceForensics++ | 人脸伪造检测数据集 | 源码可用 |
+| DeepfakeBench | 深度伪造检测基准 | MIT |
+| SBI | 自混合图像伪造检测 | MIT |
+| AltFreezing | 视频伪造检测工具 | MIT |
+| GenConViT | 生成内容检测工具 | MIT |
+| FakeCatcher | 深度伪造检测工具 | 源码可用 |
+| Reality Defender | 深度伪造检测平台 | 源码可用 |
+
+### 428. 模型剪枝与稀疏化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Torch-Pruning | 模型剪枝工具 | MIT |
+| SparseML | 稀疏模型训练工具 | Apache-2.0 |
+| DeepSparse | 稀疏模型推理引擎 | Apache-2.0 |
+| LLM-Pruner | 大模型剪枝工具 | MIT |
+| Wanda | 大模型剪枝工具 | MIT |
+| Neural Compressor | 模型压缩工具 | Apache-2.0 |
+| NNCF | 神经网络压缩框架 | Apache-2.0 |
+
+### 429. 知识蒸馏工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| KD-Lib | 知识蒸馏库 | MIT |
+| DistillKit | 大模型蒸馏工具 | Apache-2.0 |
+| TextBrewer | 文本知识蒸馏工具 | Apache-2.0 |
+| OpenDistillation | 知识蒸馏框架 | MIT |
+| Distiller | 模型压缩与蒸馏工具 | Apache-2.0 |
+| TinyBERT | 轻量语言模型蒸馏 | Apache-2.0 |
+| DistilBERT | 蒸馏语言模型 | Apache-2.0 |
+
+### 430. 神经架构搜索
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AutoGluon | 自动机器学习框架 | Apache-2.0 |
+| AutoKeras | 自动机器学习框架 | Apache-2.0 |
+| NNI | 神经网络智能工具 | MIT |
+| NASLib | 神经架构搜索库 | Apache-2.0 |
+| Archai | 神经架构搜索平台 | MIT |
+| Auto-PyTorch | 自动深度学习工具 | Apache-2.0 |
+| FLAML | 自动机器学习库 | MIT |
+
+### 431. 超参数优化补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Optuna | 超参数优化框架 | MIT |
+| Hyperopt | 超参数优化库 | BSD-3-Clause |
+| Ray Tune | 超参数调优库 | Apache-2.0 |
+| Katib | Kubernetes 超参数调优 | Apache-2.0 |
+| SMAC3 | 超参数优化工具 | BSD-3-Clause |
+| Nevergrad | 无梯度优化平台 | MIT |
+| Ax | 自适应实验平台 | MIT |
+
+### 432. 自动机器学习补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| H2O AutoML | 自动机器学习平台 | Apache-2.0 |
+| TPOT | 自动机器学习工具 | LGPL-3.0 |
+| auto-sklearn | 自动机器学习工具 | BSD-3-Clause |
+| PyCaret | 低代码机器学习库 | MIT |
+| Ludwig | 低代码深度学习工具 | Apache-2.0 |
+| Auto-WEKA | 自动机器学习工具 | GPL-3.0 |
+| MLBox | 自动机器学习库 | BSD-3-Clause |
 
 ## 许可证说明
 
