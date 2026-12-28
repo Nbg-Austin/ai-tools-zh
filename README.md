@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **714 个工具**，分为 102 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **756 个工具**，分为 108 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1231,6 +1231,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Mullvad Browser | 注重隐私的浏览器 | MPL-2.0 |
 | LibreWolf | Firefox 的隐私强化分支 | MPL-2.0 |
 | Ungoogled Chromium | 去除 Google 服务的 Chromium 分支 | BSD-3-Clause |
+
+### 103. 操作系统与发行版
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Debian | 稳定的通用 Linux 发行版 | 多种自由许可证 |
+| Ubuntu | 面向桌面与服务器的 Linux 发行版 | 多种自由许可证 |
+| Fedora | 社区驱动的 Linux 发行版 | 多种自由许可证 |
+| Arch Linux | 滚动更新的轻量 Linux 发行版 | 多种自由许可证 |
+| NixOS | 基于 Nix 的声明式 Linux 发行版 | MIT |
+| Alpine Linux | 面向安全与轻量的 Linux 发行版 | 多种自由许可证 |
+| openSUSE | 社区 Linux 发行版 | 多种自由许可证 |
+
+### 104. 终端模拟器与 Shell
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Alacritty | GPU 加速的终端模拟器 | Apache-2.0 |
+| Kitty | 功能丰富的 GPU 终端模拟器 | GPL-3.0 |
+| WezTerm | 跨平台终端模拟器 | MIT |
+| Ghostty | 快速原生的终端模拟器 | MIT |
+| Fish | 用户友好的命令行 Shell | GPL-2.0 |
+| Zsh | 功能强大的 Shell | MIT-like |
+| Nushell | 以结构化数据为核心的 Shell | MIT |
+
+### 105. 文本编辑器与 IDE
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Visual Studio Code | 微软的开源代码编辑器 | MIT |
+| Vim | 高度可配置的文本编辑器 | Vim License |
+| GNU Emacs | 可扩展的文本编辑器 | GPL-3.0 |
+| Helix | 后模态终端文本编辑器 | MPL-2.0 |
+| Zed | 高性能多人协作代码编辑器 | GPL-3.0 / Apache-2.0 |
+| Lapce | 极速的 Rust 代码编辑器 | Apache-2.0 |
+| Kate | KDE 高级文本编辑器 | GPL-2.0 / LGPL-2.0 |
+
+### 106. 包管理器与环境管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Homebrew | macOS 与 Linux 的包管理器 | BSD-2-Clause |
+| Nix | 函数式包管理器 | LGPL-2.1 |
+| Conda | 跨语言包与环境管理器 | BSD-3-Clause |
+| uv | 极速的 Python 包与项目管理器 | MIT / Apache-2.0 |
+| Poetry | Python 依赖管理与打包工具 | MIT |
+| npm | JavaScript 包管理器 | Artistic-2.0 |
+| Yarn | JavaScript 包管理器 | BSD-2-Clause |
+
+### 107. 系统监控与性能分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| htop | 交互式进程查看器 | GPL-2.0 |
+| btop | 资源监控工具 | Apache-2.0 |
+| Glances | 跨平台系统监控工具 | LGPL-3.0 |
+| bottom | 跨平台系统监视器 | MIT |
+| bpytop | Python 资源监控工具 | Apache-2.0 |
+| nmon | 系统性能监控工具 | GPL-3.0 |
+| atop | 高级系统与进程监控工具 | GPL-2.0 |
+
+### 108. 剪贴板与效率启动器
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Albert | Linux 快速启动器 | GPL-3.0 |
+| Ulauncher | Linux 应用启动器 | GPL-3.0 |
+| PowerToys | Windows 效率工具集 | MIT |
+| Espanso | 跨平台文本扩展工具 | GPL-3.0 |
+| CopyQ | 高级剪贴板管理器 | GPL-3.0 |
+| Ditto | Windows 剪贴板扩展工具 | GPL-3.0 |
+| Flameshot | 功能强大的截图工具 | GPL-3.0 |
 
 ## 许可证说明
 
