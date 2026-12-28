@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3780 个工具**，分为 540 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3822 个工具**，分为 546 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6487,6 +6487,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | SeeAct | 网页智能体评测框架 | MIT |
 | AgentBench | 智能体综合基准 | Apache-2.0 |
 | TheAgentCompany | 企业任务智能体基准 | MIT |
+
+### 541. 代码智能体基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SWE-Gym | 代码智能体训练环境 | MIT |
+| SWE-smith | 合成代码任务生成 | MIT |
+| Commit0 | 从零构建库基准 | MIT |
+| RepoBench | 仓库级代码基准 | MIT |
+| CrossCodeEval | 跨文件代码补全基准 | MIT |
+| Multi-SWE-bench | 多语言代码修复基准 | Apache-2.0 |
+| SWE-Lancer | 自由职业代码基准 | MIT |
+
+### 542. 数学推理基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SVAMP | 数学应用题变体基准 | MIT |
+| MATH (基准) | 竞赛数学基准 | MIT |
+| AIME | 美国数学邀请赛题集 | MIT |
+| AMC | 美国数学竞赛题集 | MIT |
+| OlympiadBench | 奥林匹克竞赛基准 | MIT |
+| MathVista | 数学视觉推理基准 | MIT |
+| MathVision | 数学视觉基准 | MIT |
+
+### 543. 科学推理基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GPQA | 研究生级科学问答 | MIT |
+| SciBench | 大学科学问题基准 | MIT |
+| TheoremQA | 定理问答基准 | MIT |
+| MMLU-Pro | 增强多任务语言理解 | MIT |
+| ARC-AGI | 抽象推理基准 | Apache-2.0 |
+| Humanity's Last Exam | 人类最后考试基准 | MIT |
+| FrontierMath | 前沿数学研究基准 | 源码可用 |
+
+### 544. 多模态基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MMMU | 大规模多学科多模态基准 | Apache-2.0 |
+| MMStar | 多模态能力基准 | MIT |
+| Video-MME | 视频多模态基准 | MIT |
+| MLVU | 长视频理解基准 | MIT |
+| MVBench | 视频理解基准 | MIT |
+| TempCompass | 视频时序理解基准 | MIT |
+| Perception Test | 感知测试基准 | CC-BY-4.0 |
+
+### 545. 长上下文基准补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SCROLLS | 长文本基准套件 | MIT |
+| NarrativeQA | 长篇叙事问答基准 | MIT |
+| NovelQA | 长篇小说问答基准 | MIT |
+| QuALITY | 长文本阅读理解基准 | MIT |
+| Loong | 长上下文多任务基准 | MIT |
+| HELMET | 长上下文评测套件 | MIT |
+| LongICLBench | 长上下文学习基准 | MIT |
+
+### 546. 智能体安全基准
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AgentHarm | 智能体危害基准 | MIT |
+| ASB | 智能体安全基准 | MIT |
+| AgentDojo | 智能体提示注入基准 | MIT |
+| InjecAgent | 间接提示注入基准 | MIT |
+| ToolEmu | 工具智能体风险评测 | MIT |
+| SafeArena | 网页智能体安全基准 | MIT |
+| RedCode | 代码智能体安全基准 | MIT |
 
 ## 许可证说明
 
