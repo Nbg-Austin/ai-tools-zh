@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2562 个工具**，分为 366 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2604 个工具**，分为 372 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4399,6 +4399,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | WorldCat | 全球图书馆目录 | 源码可用 |
 | JSTOR | 学术期刊档案 | 源码可用 |
 | Semantic Scholar | 学术搜索引擎 | ODC-BY |
+
+### 367. 学术写作与引用管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Zotero | 文献管理工具 | AGPL-3.0 |
+| Mendeley | 文献管理工具 | 源码可用 |
+| EndNote | 文献管理软件 | 源码可用 |
+| JabRef | BibTeX 文献管理工具 | MIT |
+| Paperpile | 文献管理工具 | 源码可用 |
+| Citavi | 文献管理软件 | 源码可用 |
+| BibDesk | BibTeX 文献管理工具 | BSD-3-Clause |
+
+### 368. 科研数据管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Dataverse | 科研数据仓库平台 | Apache-2.0 |
+| CKAN | 开放数据门户平台 | AGPL-3.0 |
+| Figshare | 科研数据共享平台 | 源码可用 |
+| Zenodo | 科研数据仓库 | GPL-3.0 |
+| Dryad | 科研数据仓库 | CC0 |
+| OSF | 开放科学项目平台 | Apache-2.0 |
+| DataONE | 地球科学数据网络 | Apache-2.0 |
+
+### 369. 实验室电子记录本
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| eLabFTW | 电子实验记录本 | AGPL-3.0 |
+| LabArchives | 电子实验记录本 | 源码可用 |
+| RSpace | 电子实验记录本 | 源码可用 |
+| SciNote | 电子实验记录本 | MPL-2.0 |
+| LabCollector | 实验室信息管理软件 | 源码可用 |
+| Labfolder | 电子实验记录本 | 源码可用 |
+| Benchling Notebook | 电子实验记录本 | 源码可用 |
+
+### 370. 科研写作协作平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Overleaf | 在线 LaTeX 编辑器 | AGPL-3.0 |
+| Authorea | 学术写作平台 | 源码可用 |
+| Manubot | 学术稿件自动化工具 | BSD-3-Clause |
+| Jupyter Book | 计算型书籍工具 | BSD-3-Clause |
+| Quarto | 科学出版系统 | MIT |
+| R Markdown | 动态文档工具 | GPL-3.0 |
+| Curvenote | 科学写作平台 | MIT |
+
+### 371. 文献计量分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| bibliometrix | 文献计量分析包 | GPL-3.0 |
+| VOSviewer | 文献计量可视化工具 | GPL-3.0 |
+| CiteSpace | 科学计量可视化工具 | 源码可用 |
+| Litmaps | 文献地图工具 | 源码可用 |
+| Connected Papers | 文献关联图工具 | 源码可用 |
+| Research Rabbit | 文献发现工具 | 源码可用 |
+| OpenAlex | 学术知识图谱 | CC0 |
+
+### 372. 开放科学基础设施
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenAIRE | 开放科学基础设施 | Apache-2.0 |
+| CORE | 开放获取文献聚合平台 | Apache-2.0 |
+| Unpaywall | 开放获取文献查找工具 | MIT |
+| Crossref | 学术元数据注册机构 | CC0 |
+| ORCID | 研究者标识系统 | CC0 |
+| ROR | 研究机构注册系统 | CC0 |
+| DOAJ | 开放获取期刊目录 | CC BY-SA 4.0 |
 
 ## 许可证说明
 
