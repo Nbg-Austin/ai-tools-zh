@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **168 个工具**，分为 24 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **210 个工具**，分为 30 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -293,6 +293,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Darts | 时间序列预测与异常检测库 | Apache-2.0 |
 | Prophet | Meta 的可解释时间序列预测工具 | MIT |
 | Chronos | 亚马逊的时间序列基础预测模型 | Apache-2.0 |
+
+### 25. 边缘 AI 与模型压缩
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NCNN | 腾讯的移动端高性能神经网络推理框架 | BSD-3-Clause |
+| MNN | 阿里的端侧深度学习推理引擎 | Apache-2.0 |
+| OpenVINO | Intel 的模型优化与边缘推理工具包 | Apache-2.0 |
+| ExecuTorch | PyTorch 的端侧推理运行时 | BSD-3-Clause |
+| TensorFlow Lite | 移动与嵌入式设备上的模型推理框架 | Apache-2.0 |
+| Core ML Tools | 将模型转换到 Apple Core ML 格式的工具 | BSD-3-Clause |
+| GGML | 面向机器学习的张量库，llama.cpp 的基础 | MIT |
+
+### 26. 3D 生成与空间智能
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TRELLIS | 微软的文本/图像生成 3D 资产模型 | MIT |
+| TripoSR | 单张图像快速重建 3D 模型 | MIT |
+| InstantMesh | 单图生成带纹理的 3D 网格 | Apache-2.0 |
+| Nerfstudio | 神经辐射场 NeRF 的训练与可视化框架 | Apache-2.0 |
+| COLMAP | 运动恢复结构与多视图立体三维重建 | BSD-3-Clause |
+| Open3D | 3D 数据处理与可视化库 | MIT |
+| PyTorch3D | 基于 PyTorch 的 3D 深度学习库 | BSD-3-Clause |
+
+### 27. 音乐与音频生成
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AudioCraft | Meta 的音乐与音效生成框架，含 MusicGen | MIT |
+| Bark | Suno 的文本转语音与音频生成模型 | MIT |
+| Tortoise TTS | 高质量多声音文本转语音模型 | Apache-2.0 |
+| Coqui TTS | 开源文本转语音工具包 | MPL-2.0 |
+| Demucs | Meta 的音乐音源分离模型 | MIT |
+| Basic Pitch | Spotify 的音频转 MIDI 旋律转录工具 | Apache-2.0 |
+| Riffusion | 基于扩散模型的音乐生成工具 | MIT |
+
+### 28. 数据集与数据合成
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FineWeb | Hugging Face 的高质量网页预训练数据集 | ODC-By 1.0 |
+| SlimPajama | 清洗去重的开源预训练语料集 | Apache-2.0 |
+| RedPajama | 开源的 LLaMA 风格预训练数据集 | Apache-2.0 |
+| Dolma | AI2 的开放预训练语料与工具 | ODC-By 1.0 |
+| distilabel | 合成数据与 AI 反馈数据生成框架 | Apache-2.0 |
+| DataDreamer | 合成数据生成与可复现工作流工具 | Apache-2.0 |
+| Self-Instruct | 用模型自举生成指令微调数据的方法与代码 | Apache-2.0 |
+
+### 29. 数学推理与科学 AI
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Lean 4 | 定理证明器与编程语言，用于形式化数学 | Apache-2.0 |
+| AlphaFold 2 | DeepMind 的蛋白质结构预测模型 | Apache-2.0 |
+| ESM | Meta 的蛋白质语言模型系列 | MIT |
+| RoseTTAFold | 蛋白质结构预测深度学习方法 | BSD-3-Clause |
+| DeepChem | 分子机器学习与药物发现工具库 | MIT |
+| RDKit | 化学信息学与分子处理工具包 | BSD-3-Clause |
+| MACE | 材料与分子势函数的机器学习框架 | MIT |
+
+### 30. 自动驾驶与感知
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MMDetection | OpenMMLab 目标检测工具箱 | Apache-2.0 |
+| Detectron2 | Meta 的目标检测与分割平台 | Apache-2.0 |
+| OpenPCDet | 点云 3D 目标检测工具箱 | Apache-2.0 |
+| Apollo | 百度的开源自动驾驶平台 | Apache-2.0 |
+| Autoware | 开源自动驾驶软件栈 | Apache-2.0 |
+| CARLA | 开源自动驾驶仿真模拟器 | MIT |
+| Waymo Open Dataset | Waymo 自动驾驶感知数据集 | Waymo Dataset License（非商业） |
 
 ## 许可证说明
 
