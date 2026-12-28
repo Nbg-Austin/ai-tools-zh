@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **966 个工具**，分为 138 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1008 个工具**，分为 144 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1663,6 +1663,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | VTK | 可视化工具包 | BSD-3-Clause |
 | ROOT | 高能物理数据分析框架 | LGPL-2.1 |
 | Geant4 | 粒子输运模拟工具包 | Geant4 License |
+
+### 139. 生物信息学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Biopython | Python 生物信息学库 | Biopython License |
+| BioJava | Java 生物信息学库 | LGPL-2.1 |
+| Galaxy | 生物医学数据分析平台 | AFL-3.0 |
+| Nextflow | 科学工作流系统 | Apache-2.0 |
+| Snakemake | 工作流管理系统 | MIT |
+| SAMtools | 序列比对数据处理工具 | MIT |
+| BWA | 序列比对工具 | GPL-3.0 |
+
+### 140. 化学与材料科学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ASE | 原子模拟环境 | LGPL-2.1 |
+| pymatgen | 材料分析 Python 库 | MIT |
+| Open Babel | 化学文件格式转换工具 | GPL-2.0 |
+| Avogadro | 分子编辑器 | GPL-2.0 |
+| LAMMPS | 分子动力学模拟器 | GPL-2.0 |
+| GROMACS | 分子动力学模拟软件 | LGPL-2.1 |
+| Quantum ESPRESSO | 电子结构计算软件 | GPL-2.0 |
+
+### 141. 气候与地球科学
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| xarray | 多维数组数据分析库 | Apache-2.0 |
+| MetPy | 气象学 Python 工具包 | BSD-3-Clause |
+| Cartopy | 地图投影与地理空间可视化库 | LGPL-3.0 |
+| Iris | 气象海洋数据分析库 | LGPL-3.0 |
+| CDO | 气候数据算子工具 | GPL-2.0 |
+| NCO | netCDF 数据处理工具集 | GPL-3.0 |
+| Pangeo | 地球科学数据分析平台 | BSD-3-Clause |
+
+### 142. 机器人中间件与仿真
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MoveIt | 机器人运动规划框架 | BSD-3-Clause |
+| Nav2 | ROS 2 导航框架 | Apache-2.0 |
+| Gazebo | 机器人仿真器 | Apache-2.0 |
+| Webots | 机器人仿真软件 | Apache-2.0 |
+| CoppeliaSim | 机器人仿真平台 | GPL-3.0 |
+| rosbridge | ROS 与非 ROS 系统的桥梁 | BSD-3-Clause |
+| Foxglove | 机器人数据可视化平台 | MPL-2.0 |
+
+### 143. 嵌入式与硬件开发
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Arduino | 开源电子原型平台 | LGPL-2.1 / GPL-2.0 |
+| PlatformIO | 嵌入式开发平台 | Apache-2.0 |
+| Zephyr | 实时操作系统 | Apache-2.0 |
+| FreeRTOS | 实时操作系统内核 | MIT |
+| ESP-IDF | 乐鑫物联网开发框架 | Apache-2.0 |
+| KiCad | 电子设计自动化软件 | GPL-3.0 |
+| OpenOCD | 片上调试工具 | GPL-2.0 |
+
+### 144. 区块链与 Web3
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| go-ethereum | 以太坊 Go 客户端 | LGPL-3.0 / GPL-3.0 |
+| Hardhat | 以太坊开发环境 | MIT |
+| Foundry | 以太坊开发工具链 | MIT / Apache-2.0 |
+| Truffle | 智能合约开发框架 | MIT |
+| ethers.js | 以太坊 JavaScript 库 | MIT |
+| web3.py | 以太坊 Python 库 | MIT |
+| Hyperledger Fabric | 企业级区块链平台 | Apache-2.0 |
 
 ## 许可证说明
 
