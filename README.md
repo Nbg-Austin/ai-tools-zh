@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **882 个工具**，分为 126 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **924 个工具**，分为 132 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1519,6 +1519,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | StormCrawler | 分布式爬虫框架 | Apache-2.0 |
 | WebMagic | Java 爬虫框架 | Apache-2.0 |
 | Apache ManifoldCF | 内容连接框架 | Apache-2.0 |
+
+### 127. 代码生成与脚手架
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Yeoman | Web 项目脚手架工具 | BSD-2-Clause |
+| Cookiecutter | 项目模板生成工具 | BSD-3-Clause |
+| Plop | 微生成器框架 | MIT |
+| Hygen | 可扩展代码生成器 | MIT |
+| Nx | 单体仓库构建系统 | MIT |
+| Turborepo | 高性能单体仓库构建系统 | MIT |
+| Lerna | JavaScript 单体仓库管理工具 | MIT |
+
+### 128. 文档站点与知识发布
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| VuePress | Vue 驱动的静态站点生成器 | MIT |
+| Sphinx | Python 文档生成工具 | BSD-2-Clause |
+| Read the Docs | 文档托管平台 | MIT |
+| Starlight | Astro 文档主题框架 | MIT |
+| Nextra | Next.js 文档框架 | MIT |
+| Docsify | 动态文档站点生成器 | MIT |
+| Slate | API 文档生成工具 | Apache-2.0 |
+
+### 129. 性能测试与压测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Apache JMeter | 负载与性能测试工具 | Apache-2.0 |
+| Gatling | 负载测试工具 | Apache-2.0 |
+| wrk | HTTP 基准测试工具 | Apache-2.0 |
+| hey | HTTP 负载生成工具 | Apache-2.0 |
+| Vegeta | HTTP 负载测试工具 | MIT |
+| Artillery | 负载与冒烟测试工具 | MPL-2.0 |
+| autocannon | HTTP 基准测试工具 | MIT |
+
+### 130. 安全监测与事件响应
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Wazuh | 安全监测平台 | GPL-2.0 |
+| OSSEC | 主机入侵检测系统 | GPL-2.0 |
+| TheHive | 安全事件响应平台 | AGPL-3.0 |
+| MISP | 威胁情报共享平台 | AGPL-3.0 |
+| Velociraptor | 端点可见性与取证工具 | AGPL-3.0 |
+| Suricata | 网络入侵检测引擎 | GPL-2.0 |
+| Zeek | 网络安全监控框架 | BSD-3-Clause |
+
+### 131. 漏洞扫描与软件供应链
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenVAS | 漏洞扫描器 | GPL-2.0 |
+| Trivy | 容器与文件系统漏洞扫描器 | Apache-2.0 |
+| Grype | 容器镜像漏洞扫描器 | Apache-2.0 |
+| Syft | 软件物料清单生成工具 | Apache-2.0 |
+| OWASP Dependency-Check | 依赖漏洞检查工具 | Apache-2.0 |
+| Nuclei | 基于模板的漏洞扫描器 | MIT |
+| Nikto | Web 服务器扫描器 | GPL-2.0 |
+
+### 132. 密钥与证书管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| cert-manager | Kubernetes 证书管理控制器 | Apache-2.0 |
+| step-ca | 在线证书颁发机构 | Apache-2.0 |
+| CFSSL | Cloudflare 的 PKI 工具包 | BSD-2-Clause |
+| SOPS | 加密文件编辑工具 | MPL-2.0 |
+| git-crypt | Git 仓库透明加密工具 | GPL-3.0 |
+| Sealed Secrets | Kubernetes 加密密钥控制器 | Apache-2.0 |
+| External Secrets Operator | 外部密钥同步到 Kubernetes 的控制器 | Apache-2.0 |
 
 ## 许可证说明
 
