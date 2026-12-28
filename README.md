@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3570 个工具**，分为 510 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3612 个工具**，分为 516 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6127,6 +6127,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | FineWeb2 | 多语言网页语料 | ODC-BY |
 | HPLT | 多语言网页语料 | CC0 |
 | CulturaX | 多语言语料 | 源码可用 |
+
+### 511. 分布式优化与并行训练补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ZeRO | 分片数据并行优化 | MIT |
+| FSDP | 全分片数据并行 | BSD-3-Clause |
+| ZeRO++ | 分片通信优化 | MIT |
+| ZeRO-Infinity | 卸载式分片优化 | MIT |
+| Muon | 矩阵优化器 | MIT |
+| Sophia | 二阶优化器 | MIT |
+| Adafactor | 自适应优化器 | Apache-2.0 |
+
+### 512. 优化器补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AdamW | 权重衰减优化器 | MIT |
+| Lion | 符号动量优化器 | Apache-2.0 |
+| Shampoo | 预条件优化器 | Apache-2.0 |
+| SOAP | 预条件优化器 | MIT |
+| GaLore | 低秩梯度投影优化 | Apache-2.0 |
+| LOMO | 低内存优化方法 | Apache-2.0 |
+| Apollo (优化器) | 低内存优化器 | Apache-2.0 |
+
+### 513. 学习率调度方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Cosine Schedule | 余弦学习率调度 | MIT |
+| WSD Schedule | 预热稳定衰减调度 | MIT |
+| OneCycle | 一周期学习率调度 | MIT |
+| Linear Warmup | 线性预热调度 | MIT |
+| Cyclic LR | 周期学习率调度 | MIT |
+| ReduceLROnPlateau | 平台期学习率衰减 | BSD-3-Clause |
+| LambdaLR | 自定义学习率调度 | BSD-3-Clause |
+
+### 514. 混合精度训练工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PyTorch AMP | 自动混合精度训练 | BSD-3-Clause |
+| GradScaler | 梯度缩放工具 | BSD-3-Clause |
+| Transformer Engine | FP8 混合精度库 | Apache-2.0 |
+| FP8-LM | FP8 训练框架 | MIT |
+| MS-AMP | 混合精度训练工具 | MIT |
+| Apex | 混合精度与分布式库 | BSD-3-Clause |
+| DeepSpeed AMP | 混合精度训练工具 | MIT |
+
+### 515. 显存优化技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Activation Checkpointing | 激活检查点技术 | BSD-3-Clause |
+| CPU Offload | CPU 卸载技术 | MIT |
+| NVMe Offload | NVMe 卸载技术 | MIT |
+| Activation Offloading | 激活卸载技术 | MIT |
+| Selective Checkpointing | 选择性检查点技术 | Apache-2.0 |
+| Paged Optimizer | 分页优化器 | MIT |
+| 8-bit Optimizer | 8 位优化器 | MIT |
+
+### 516. 训练稳定性技术
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| QK-Norm | 注意力归一化技术 | MIT |
+| Z-Loss | 训练稳定性损失 | Apache-2.0 |
+| Logit Softcapping | 输出软截断技术 | Apache-2.0 |
+| Gradient Clipping | 梯度裁剪技术 | MIT |
+| Loss Spike Detection | 损失尖峰检测 | MIT |
+| μP | 最大更新参数化 | MIT |
+| Tensor Programs | 张量程序理论 | MIT |
 
 ## 许可证说明
 
