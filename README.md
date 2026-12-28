@@ -323,9 +323,9 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | 工具 | 用途 | 许可证 |
 | --- | --- | --- |
 | AudioCraft | Meta 的音乐与音效生成框架，含 MusicGen | MIT |
-| Bark | Suno 的文本转语音与音频生成模型 | MIT |
+| ACE-Step | 开源音乐生成基础模型，支持文本生成完整歌曲 | Apache-2.0 |
 | Tortoise TTS | 高质量多声音文本转语音模型 | Apache-2.0 |
-| Coqui TTS | 开源文本转语音工具包 | MPL-2.0 |
+| YuE | 开源歌曲生成模型，由歌词生成完整歌曲 | Apache-2.0 |
 | Demucs | Meta 的音乐音源分离模型 | MIT |
 | Basic Pitch | Spotify 的音频转 MIDI 旋律转录工具 | Apache-2.0 |
 | Riffusion | 基于扩散模型的音乐生成工具 | MIT |
