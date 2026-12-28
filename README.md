@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3528 个工具**，分为 504 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3570 个工具**，分为 510 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6055,6 +6055,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | SummaC | 摘要事实评估模型 | MIT |
 | FactGraph | 事实评估模型 | MIT |
 | Lynx | 幻觉检测模型 | Apache-2.0 |
+
+### 505. 训练数据处理补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| datatrove | 大规模文本数据处理框架 | Apache-2.0 |
+| text-dedup | 文本去重工具 | MIT |
+| Data-Juicer | 数据处理系统 | Apache-2.0 |
+| NeMo Curator | 数据整理工具 | Apache-2.0 |
+| CCNet | 网页语料处理工具 | MIT |
+| KenLM | 语言模型过滤工具 | LGPL-2.1 |
+| RedPajama-Data | 预训练数据处理工具 | Apache-2.0 |
+
+### 506. 数据去重与过滤方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MinHash | 近似去重方法 | MIT |
+| SemDeDup | 语义去重方法 | MIT |
+| D4 | 数据去重方法 | MIT |
+| QuRating | 数据质量评分方法 | MIT |
+| DSIR | 数据选择方法 | MIT |
+| LESS | 数据选择方法 | Apache-2.0 |
+| FineWeb-Edu | 教育文本过滤器 | ODC-BY |
+
+### 507. 数据选择与课程学习
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Rho-1 | 数据选择训练方法 | MIT |
+| DoReMi | 数据配比优化方法 | MIT |
+| RegMix | 数据配比优化方法 | MIT |
+| DataComp-LM | 数据选择基准 | MIT |
+| DCLM | 数据选择方法 | MIT |
+| Selective LM | 数据选择方法 | MIT |
+| Curriculum Learning | 课程学习方法 | MIT |
+
+### 508. 合成训练数据补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Orca | 合成推理数据 | MIT |
+| Phi-1 | 合成数据训练模型 | MIT |
+| TinyStories | 合成故事数据 | CDLA-Sharing |
+| Cosmopedia | 合成教科书数据 | Apache-2.0 |
+| Magpie | 合成指令数据方法 | Apache-2.0 |
+| MathScale | 合成数学数据 | MIT |
+| FineMath | 数学预训练数据 | ODC-BY |
+
+### 509. 合成指令数据补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Evol-Instruct | 指令进化方法 | Apache-2.0 |
+| OSS-Instruct | 代码指令数据方法 | MIT |
+| SelfCodeAlign | 代码指令数据方法 | MIT |
+| Code-Feedback | 代码指令数据 | MIT |
+| WizardCoder-Python | 代码指令模型 | 源码可用 |
+| WebInstruct | 网页指令数据 | MIT |
+| StarCoder-Instruct | 代码指令数据 | 源码可用 |
+
+### 510. 预训练语料补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| The Pile | 预训练语料 | MIT |
+| RefinedWeb | 网页预训练语料 | ODC-BY |
+| RedPajama-V2 | 预训练语料 | Apache-2.0 |
+| DCLM-Baseline | 预训练语料 | MIT |
+| FineWeb2 | 多语言网页语料 | ODC-BY |
+| HPLT | 多语言网页语料 | CC0 |
+| CulturaX | 多语言语料 | 源码可用 |
 
 ## 许可证说明
 
