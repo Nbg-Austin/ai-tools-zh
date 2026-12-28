@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3864 个工具**，分为 552 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3906 个工具**，分为 558 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6631,6 +6631,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ActivityNet | 活动理解基准 | MIT |
 | Moments in Time | 动态场景基准 | MIT |
 | Epic-Kitchens | 第一视角厨房基准 | CC-BY-NC-4.0 |
+
+### 553. 知识蒸馏方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Self-Distillation | 自蒸馏方法 | MIT |
+| Online Distillation | 在线蒸馏方法 | MIT |
+| Co-Distillation | 协同蒸馏方法 | MIT |
+| Deep Mutual Learning | 深度互学习方法 | MIT |
+| Relational KD | 关系知识蒸馏 | MIT |
+| Contrastive Representation Distillation | 对比表征蒸馏 | MIT |
+| Logit Standardization KD | 标准化逻辑蒸馏 | MIT |
+
+### 554. 模型剪枝方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Magnitude Pruning | 幅度剪枝方法 | MIT |
+| Lottery Ticket Hypothesis | 彩票假设剪枝 | MIT |
+| Movement Pruning | 移动剪枝方法 | MIT |
+| SparseGPT | 大模型稀疏剪枝 | Apache-2.0 |
+| LLM-Pruner | 大模型结构剪枝 | MIT |
+| Sheared LLaMA | 剪切式模型压缩 | MIT |
+| SliceGPT | 切片式模型压缩 | MIT |
+
+### 555. 神经架构搜索补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DARTS | 可微架构搜索 | MIT |
+| ENAS | 高效神经架构搜索 | MIT |
+| ProxylessNAS | 无代理架构搜索 | MIT |
+| Once-for-All | 一次训练多架构 | MIT |
+| FBNet | 硬件感知架构搜索 | MIT |
+| MnasNet | 平台感知架构搜索 | Apache-2.0 |
+| ChamNet | 代理模型架构搜索 | MIT |
+
+### 556. 超参数优化方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Random Search | 随机搜索优化 | MIT |
+| Grid Search | 网格搜索优化 | MIT |
+| Bayesian Optimization | 贝叶斯优化方法 | MIT |
+| TPE | 树结构帕森估计 | MIT |
+| Hyperband | 多保真优化方法 | MIT |
+| BOHB | 贝叶斯多保真优化 | Apache-2.0 |
+| ASHA | 异步连续减半优化 | Apache-2.0 |
+
+### 557. 主动学习方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Uncertainty Sampling | 不确定性采样 | MIT |
+| Query-by-Committee | 委员会查询采样 | MIT |
+| Core-Set | 核心集主动学习 | MIT |
+| BADGE | 梯度嵌入主动学习 | MIT |
+| BALD | 贝叶斯主动学习 | MIT |
+| Cluster-Margin | 聚类边际采样 | MIT |
+| TypiClust | 典型聚类采样 | MIT |
+
+### 558. 弱监督方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Data Programming | 数据编程弱监督 | Apache-2.0 |
+| FlyingSquid | 弱监督标签模型 | MIT |
+| Wrench | 弱监督基准工具 | MIT |
+| WeaSEL | 弱监督端到端学习 | MIT |
+| ASTRA | 弱监督规则选择 | MIT |
+| Snuba | 弱监督标注函数生成 | MIT |
+| Denoising Weak Supervision | 弱监督去噪方法 | MIT |
 
 ## 许可证说明
 
