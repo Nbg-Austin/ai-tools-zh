@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1470 个工具**，分为 210 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1512 个工具**，分为 216 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2527,6 +2527,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | CAMEL-AI | 多智能体框架 | Apache-2.0 |
 | Swarm | 轻量多智能体框架 | MIT |
 | Microsoft Agent Framework | 智能体开发框架 | MIT |
+
+### 211. 语音识别补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WhisperX | 语音识别与说话人分离 | BSD-2-Clause |
+| whisper.cpp | Whisper 本地推理实现 | MIT |
+| Vosk | 离线语音识别工具包 | Apache-2.0 |
+| DeepSpeech | 语音转文字引擎 | MPL-2.0 |
+| SpeechBrain | 语音处理工具包 | Apache-2.0 |
+| WeNet | 端到端语音识别工具包 | Apache-2.0 |
+| sherpa-onnx | 跨平台语音处理框架 | Apache-2.0 |
+
+### 212. 图像检测与分割补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Mask2Former | 通用图像分割模型 | MIT |
+| DETR | Transformer 目标检测 | Apache-2.0 |
+| RT-DETR | 实时目标检测模型 | Apache-2.0 |
+| EfficientDet | 高效目标检测模型 | Apache-2.0 |
+| CenterNet | 目标检测模型 | MIT |
+| YOLOv10 | 实时目标检测模型 | AGPL-3.0 |
+| RF-DETR | 实时检测 Transformer | Apache-2.0 |
+
+### 213. 三维重建与高斯溅射
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| gsplat | 高斯溅射 CUDA 库 | Apache-2.0 |
+| Instant-NGP | 快速神经图形基元 | NVIDIA Source Code License（源码可用） |
+| SuGaR | 高斯溅射网格提取 | MIT |
+| 2D Gaussian Splatting | 二维高斯溅射重建 | MIT |
+| Gaussian Splatting | 三维高斯溅射实现 | Gaussian-Splatting License（源码可用） |
+| Brush | 高斯溅射训练工具 | Apache-2.0 |
+| LichtFeld Studio | 高斯溅射编辑工具 | GPL-3.0 |
+
+### 214. 模型压缩与量化补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Pruna | 模型优化框架 | Apache-2.0 |
+| Intel Neural Compressor | 模型量化压缩工具 | Apache-2.0 |
+| NVIDIA Model Optimizer | 模型优化工具包 | Apache-2.0 |
+| LLM Compressor | 大模型压缩工具 | Apache-2.0 |
+| GPTQModel | GPTQ 量化工具 | Apache-2.0 |
+| QuIP | 大模型量化方法 | MIT |
+| SpinQuant | 大模型量化方法 | MIT |
+
+### 215. RAG 知识库平台补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RAGFlow | RAG 引擎与知识库 | Apache-2.0 |
+| MaxKB | 知识库问答系统 | GPL-3.0 |
+| FastGPT | 知识库问答平台 | Apache-2.0 |
+| Kotaemon | 文档问答工具 | Apache-2.0 |
+| Verba | RAG 应用框架 | BSD-3-Clause |
+| Cognita | RAG 框架 | MIT |
+| DB-GPT | 数据库智能体框架 | MIT |
+
+### 216. AI 绘画工作流补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SD.Next | Stable Diffusion Web 界面 | AGPL-3.0 |
+| Stable Diffusion Forge | Stable Diffusion 界面 | AGPL-3.0 |
+| SwarmUI | 图像生成界面 | MIT |
+| Kohya GUI | LoRA 训练界面 | Apache-2.0 |
+| OneTrainer | 扩散模型训练工具 | Apache-2.0 |
+| SimpleTuner | 扩散模型微调工具 | GPL-3.0 |
+| ai-toolkit | 扩散模型训练工具包 | MIT |
 
 ## 许可证说明
 
