@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1218 个工具**，分为 174 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1260 个工具**，分为 180 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2095,6 +2095,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Nikola | 静态站点与博客生成器 | MIT |
 | Grav | 扁平文件内容管理系统 | MIT |
 | October CMS | Laravel 内容管理系统 | MIT |
+
+### 175. 摄影与照片管理补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| digiKam | 专业照片管理软件 | GPL-2.0 |
+| Shotwell | 照片管理器 | LGPL-2.1 |
+| Geeqie | 图像浏览与管理 | GPL-2.0 |
+| Rapid Photo Downloader | 照片批量导入工具 | GPL-3.0 |
+| LightZone | 照片编辑软件 | BSD-3-Clause |
+| PhotoFlow | 非破坏性照片编辑 | GPL-3.0 |
+| ART | Raw 照片处理软件 | GPL-3.0 |
+
+### 176. 音乐播放与播客
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Amberol | 简洁音乐播放器 | GPL-3.0 |
+| Lollypop | 音乐播放与管理 | GPL-3.0 |
+| Rhythmbox | 音乐播放与管理 | GPL-2.0 |
+| Clementine | 音乐播放器 | GPL-3.0 |
+| Strawberry | 音乐收藏播放器 | GPL-3.0 |
+| Elisa | KDE 音乐播放器 | LGPL-3.0 |
+| gPodder | 播客客户端 | GPL-3.0 |
+
+### 177. 动画与小说创作
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenToonz | 二维动画制作软件 | BSD-3-Clause |
+| Pencil2D | 手绘二维动画软件 | GPL-2.0 |
+| Synfig Studio | 二维矢量动画软件 | GPL-2.0 |
+| Storyboarder | 分镜创作工具 | MIT |
+| Manuskript | 小说写作软件 | GPL-3.0 |
+| bibisco | 小说写作软件 | GPL-3.0 |
+| novelWriter | 小说写作编辑器 | GPL-3.0 |
+
+### 178. 健身与健康追踪
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| wger | 健身与营养管理 | AGPL-3.0 |
+| OpenTracks | 运动轨迹记录 | Apache-2.0 |
+| Gadgetbridge | 智能手环伴侣应用 | AGPL-3.0 |
+| Waistline | 饮食与热量记录 | GPL-3.0 |
+| openScale | 体重记录应用 | GPL-3.0 |
+| FitoTrack | 健身活动追踪 | GPL-3.0 |
+| RunnerUp | 跑步记录应用 | GPL-3.0 |
+
+### 179. 旅行与位置记录
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OsmAnd | 离线地图与导航 | GPL-3.0 |
+| Organic Maps | 离线地图应用 | Apache-2.0 |
+| CoMaps | 社区离线地图 | Apache-2.0 |
+| Wanderer | 徒步路线管理 | AGPL-3.0 |
+| AdventureLog | 旅行记录应用 | GPL-3.0 |
+| Dawarich | 位置历史记录 | AGPL-3.0 |
+| Traccar | GPS 追踪平台 | Apache-2.0 |
+
+### 180. 智能合约安全与审计
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Slither | Solidity 静态分析 | AGPL-3.0 |
+| Mythril | 以太坊合约安全分析 | MIT |
+| Echidna | 智能合约模糊测试 | AGPL-3.0 |
+| Aderyn | Solidity 静态分析器 | GPL-3.0 |
+| Wake | Solidity 开发与测试框架 | ISC |
+| Solhint | Solidity 代码规范检查 | MIT |
+| Manticore | 符号执行工具 | AGPL-3.0 |
 
 ## 许可证说明
 
