@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **630 个工具**，分为 90 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **672 个工具**，分为 96 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1087,6 +1087,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Moonlight | 开源游戏串流客户端 | GPL-3.0 |
 | TigerVNC | 高性能 VNC 远程桌面实现 | GPL-2.0 |
 | Remmina | Linux 远程桌面客户端 | GPL-2.0 |
+
+### 91. 图像编辑与设计
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GIMP | 开源图像编辑软件 | GPL-3.0 |
+| Inkscape | 矢量图形编辑器 | GPL-2.0 |
+| Blender | 3D 建模、动画与渲染套件 | GPL-3.0 |
+| darktable | 摄影后期与 RAW 处理软件 | GPL-3.0 |
+| RawTherapee | RAW 照片处理软件 | GPL-3.0 |
+| Penpot | 开源设计与原型工具 | MPL-2.0 |
+| Scribus | 开源桌面出版软件 | GPL-2.0 |
+
+### 92. 音频编辑与制作
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Audacity | 多轨音频编辑软件 | GPL-2.0 |
+| Ardour | 专业数字音频工作站 | GPL-2.0 |
+| LMMS | 数字音频工作站与音乐制作工具 | GPL-2.0 |
+| MuseScore | 乐谱制作软件 | GPL-3.0 |
+| Mixxx | DJ 混音软件 | GPL-2.0 |
+| Tenacity | Audacity 的社区分支音频编辑器 | GPL-2.0 |
+| SoX | 命令行音频处理工具 | GPL-2.0 / LGPL-2.1 |
+
+### 93. 视频编辑与制作
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Kdenlive | 开源视频编辑软件 | GPL-3.0 |
+| Shotcut | 跨平台视频编辑软件 | GPL-3.0 |
+| OpenShot | 易用的视频编辑软件 | GPL-3.0 |
+| Pitivi | Linux 视频编辑软件 | LGPL-2.1 |
+| HandBrake | 视频转码工具 | GPL-2.0 |
+| Avidemux | 简单的视频编辑与转码工具 | GPL-2.0 |
+| LosslessCut | 无损视频剪切工具 | GPL-2.0 |
+
+### 94. 3D 建模与 CAD
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FreeCAD | 参数化 3D CAD 建模软件 | LGPL-2.1 |
+| OpenSCAD | 以代码建模的 3D CAD 工具 | GPL-2.0 |
+| SolveSpace | 参数化 2D 与 3D CAD 软件 | GPL-3.0 |
+| LibreCAD | 2D CAD 制图软件 | GPL-2.0 |
+| QCAD | 跨平台 2D CAD 软件 | GPL-3.0 |
+| Sweet Home 3D | 室内设计软件 | GPL-2.0 |
+| MeshLab | 3D 网格处理软件 | GPL-3.0 |
+
+### 95. 电子书与阅读
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Calibre | 电子书管理与转换工具 | GPL-3.0 |
+| KOReader | 电子墨水设备阅读软件 | AGPL-3.0 |
+| Kavita | 自托管电子书与漫画服务器 | GPL-3.0 |
+| Komga | 漫画与电子书媒体服务器 | MIT |
+| Audiobookshelf | 自托管有声书与播客服务器 | GPL-3.0 |
+| Foliate | Linux 电子书阅读器 | GPL-3.0 |
+| Readest | 现代电子书阅读器 | AGPL-3.0 |
+
+### 96. RSS 与资讯聚合
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FreshRSS | 自托管 RSS 阅读器 | AGPL-3.0 |
+| Miniflux | 极简 RSS 阅读器 | Apache-2.0 |
+| Tiny Tiny RSS | 自托管 RSS 聚合阅读器 | GPL-3.0 |
+| NewsBlur | 个人新闻阅读器 | MIT |
+| Huginn | 自托管网络自动化代理系统 | MIT |
+| Wallabag | 稍后阅读与网页收藏工具 | MIT |
+| Karakeep | 自托管书签与稍后阅读工具 | AGPL-3.0 |
 
 ## 许可证说明
 
