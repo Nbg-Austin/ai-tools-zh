@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1092 个工具**，分为 156 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1134 个工具**，分为 162 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1879,6 +1879,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | OpenContracts | 合同文档分析平台 | MIT |
 | LexNLP | 法律文本自然语言处理 | AGPL-3.0 |
 | CourtListener | 判例检索平台 | AGPL-3.0 |
+
+### 157. 建筑信息与 BIM
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| IfcOpenShell | IFC 建筑信息模型处理库 | LGPL-3.0 |
+| BIMserver | BIM 模型服务器 | GPL-3.0 |
+| OpenStudio | 建筑能耗建模平台 | BSD-3-Clause |
+| Ladybug Tools | 环境设计分析工具集 | GPL-3.0 |
+| Bonsai | Blender 中的 BIM 工具 | GPL-3.0 |
+| Speckle | 建筑数据协作平台 | Apache-2.0 |
+| xeokit | Web BIM 可视化 SDK | AGPL-3.0 |
+
+### 158. 工业控制与 SCADA
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenPLC | 开源可编程逻辑控制器 | GPL-3.0 |
+| ScadaBR | SCADA 监控系统 | GPL-3.0 |
+| FUXA | Web SCADA 与 HMI | MIT |
+| Rapid SCADA | 工业监控平台 | Apache-2.0 |
+| Eclipse 4diac | IEC 61499 工业自动化 | EPL-2.0 |
+| Beremiz | IEC 61131-3 编程环境 | GPL-2.0 |
+| LinuxCNC | 数控机床控制软件 | GPL-2.0 |
+
+### 159. 航空航天与流体仿真
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| JSBSim | 飞行器动力学模型 | LGPL-2.1 |
+| FlightGear | 开源飞行模拟器 | GPL-2.0 |
+| OpenVSP | 飞行器参数化建模 | NOSA-1.3 |
+| SU2 | 计算流体动力学求解器 | LGPL-2.1 |
+| OpenFOAM | 计算流体动力学工具箱 | GPL-3.0 |
+| Basilisk | 航天器动力学仿真 | ISC |
+| GMAT | 任务分析与轨道设计 | Apache-2.0 |
+
+### 160. 海洋与水文模拟
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Delft3D | 水动力与水质模拟 | GPL-3.0 |
+| SWAT | 流域水文模型 | GPL-3.0 |
+| EPANET | 供水管网模拟 | MIT |
+| WNTR | 供水管网韧性分析 | BSD-3-Clause |
+| SCHISM | 海洋环流模型 | Apache-2.0 |
+| GOTM | 海洋湍流模型 | GPL-2.0 |
+| TELEMAC | 水动力模拟系统 | GPL-3.0 |
+
+### 161. 字体设计与排版
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FontForge | 字体编辑器 | GPL-3.0 |
+| Birdfont | 字体编辑器 | GPL-3.0 |
+| Glyphr Studio | Web 字体设计工具 | GPL-3.0 |
+| Fontsource | 开源字体分发 | MIT |
+| Noto Fonts | 多语言字体家族 | OFL-1.1 |
+| Fira Code | 编程连字字体 | OFL-1.1 |
+| JetBrains Mono | 编程字体 | OFL-1.1 |
+
+### 162. 图标库与设计素材
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Lucide | 开源图标库 | ISC |
+| Feather Icons | 简洁开源图标 | MIT |
+| Heroicons | Tailwind 官方图标 | MIT |
+| Tabler Icons | 开源 SVG 图标 | MIT |
+| Phosphor Icons | 灵活图标家族 | MIT |
+| Iconify | 图标框架与集合 | MIT |
+| Simple Icons | 品牌图标库 | CC0-1.0 |
 
 ## 许可证说明
 
