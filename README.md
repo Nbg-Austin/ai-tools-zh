@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3906 个工具**，分为 558 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3948 个工具**，分为 564 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6703,6 +6703,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ASTRA | 弱监督规则选择 | MIT |
 | Snuba | 弱监督标注函数生成 | MIT |
 | Denoising Weak Supervision | 弱监督去噪方法 | MIT |
+
+### 559. 半监督学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FixMatch | 一致性半监督学习 | Apache-2.0 |
+| MixMatch | 混合匹配半监督学习 | MIT |
+| Mean Teacher | 均值教师半监督学习 | MIT |
+| Pseudo-Labeling | 伪标签半监督学习 | MIT |
+| UDA | 无监督数据增强 | Apache-2.0 |
+| FlexMatch | 灵活阈值半监督学习 | MIT |
+| FreeMatch | 自适应半监督学习 | MIT |
+
+### 560. 自监督学习方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SimCLR | 简单对比自监督学习 | Apache-2.0 |
+| MoCo | 动量对比学习 | CC-BY-NC-4.0 |
+| BYOL | 自举潜在表征学习 | Apache-2.0 |
+| VICReg | 方差不变协方差正则 | MIT |
+| Barlow Twins | 冗余约减自监督学习 | MIT |
+| SwAV | 聚类分配自监督学习 | CC-BY-NC-4.0 |
+| SimSiam | 简单孪生自监督学习 | CC-BY-NC-4.0 |
+
+### 561. 对比学习方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| NT-Xent | 归一化温度交叉熵 | MIT |
+| SupCon | 监督对比学习 | MIT |
+| PCL | 原型对比学习 | MIT |
+| Contrastive Predictive Coding | 对比预测编码 | MIT |
+| AMDIM | 增强多尺度信息最大化 | MIT |
+| MoCo v3 | 动量对比第三版 | CC-BY-NC-4.0 |
+| DCL | 解耦对比学习 | MIT |
+
+### 562. 元学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MAML | 模型无关元学习 | MIT |
+| Reptile | 一阶元学习方法 | MIT |
+| Prototypical Networks | 原型网络元学习 | MIT |
+| Matching Networks | 匹配网络元学习 | MIT |
+| Relation Networks | 关系网络元学习 | MIT |
+| Meta-SGD | 元随机梯度下降 | MIT |
+| LEO | 潜在嵌入优化元学习 | MIT |
+
+### 563. 持续学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| EWC | 弹性权重巩固 | MIT |
+| LwF | 无遗忘学习方法 | MIT |
+| iCaRL | 增量分类器表征学习 | MIT |
+| GEM | 梯度情景记忆 | MIT |
+| A-GEM | 平均梯度情景记忆 | MIT |
+| PackNet | 打包网络持续学习 | MIT |
+| DER | 暗经验回放 | MIT |
+
+### 564. 迁移学习方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Domain Adaptation | 领域自适应方法 | MIT |
+| DANN | 领域对抗神经网络 | MIT |
+| CORAL | 相关对齐迁移方法 | MIT |
+| Transfer Component Analysis | 迁移成分分析 | MIT |
+| Multi-Task Learning | 多任务学习方法 | MIT |
+| Zero-Shot Learning | 零样本学习方法 | MIT |
+| Few-Shot Learning | 少样本学习方法 | MIT |
 
 ## 许可证说明
 
