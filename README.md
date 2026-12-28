@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3654 个工具**，分为 522 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3696 个工具**，分为 528 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6271,6 +6271,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Length Grouping | 长度分组批处理 | Apache-2.0 |
 | Token Budgeting | 令牌预算批处理 | MIT |
 | Bucketing | 分桶批处理方法 | MIT |
+
+### 523. 解码策略补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Greedy Decoding | 贪心解码策略 | MIT |
+| Beam Search | 束搜索解码策略 | MIT |
+| Top-k Sampling | Top-k 采样策略 | MIT |
+| Top-p Sampling | 核采样策略 | MIT |
+| Temperature Sampling | 温度采样策略 | MIT |
+| Min-p Sampling | Min-p 采样策略 | MIT |
+| Typical Sampling | 典型采样策略 | MIT |
+
+### 524. 约束解码方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Constrained Decoding | 约束解码方法 | MIT |
+| Grammar-Constrained Decoding | 语法约束解码 | MIT |
+| FSM Decoding | 有限状态机解码 | MIT |
+| Trie-Constrained Decoding | 前缀树约束解码 | MIT |
+| Lexically Constrained Decoding | 词汇约束解码 | MIT |
+| Guided Decoding | 引导式解码方法 | MIT |
+| Structured Generation | 结构化生成方法 | MIT |
+
+### 525. 推理搜索方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Best-of-N | 多候选择优推理 | MIT |
+| Self-Consistency | 自洽性推理方法 | MIT |
+| Majority Voting | 多数投票推理 | MIT |
+| Tree of Thoughts | 思维树推理 | MIT |
+| Graph of Thoughts | 思维图推理 | MIT |
+| Reflexion | 反思式智能体方法 | MIT |
+| MCTS (推理) | 蒙特卡洛树搜索推理 | MIT |
+
+### 526. 提示优化方法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PromptBreeder | 提示词进化优化 | Apache-2.0 |
+| OPRO | 优化器提示优化 | Apache-2.0 |
+| APE | 自动提示工程 | MIT |
+| EvoPrompt | 进化提示优化 | MIT |
+| TextGrad | 文本梯度优化 | MIT |
+| ProTeGi | 提示梯度优化 | MIT |
+| PromptAgent | 提示智能体优化 | MIT |
+
+### 527. 上下文压缩方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LLMLingua | 提示词压缩方法 | MIT |
+| LongLLMLingua | 长上下文压缩方法 | MIT |
+| Selective Context | 选择性上下文压缩 | MIT |
+| RECOMP | 检索上下文压缩 | MIT |
+| AutoCompressor | 自动上下文压缩 | MIT |
+| ICAE | 上下文自编码压缩 | MIT |
+| Gist Tokens | 要旨令牌压缩 | MIT |
+
+### 528. KV 缓存优化补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| H2O | 重击者 KV 缓存淘汰 | MIT |
+| StreamingLLM | 流式长上下文缓存 | MIT |
+| SnapKV | KV 缓存压缩方法 | MIT |
+| PyramidKV | 金字塔 KV 缓存 | MIT |
+| KVQuant | KV 缓存量化 | MIT |
+| KIVI | KV 缓存量化方法 | MIT |
+| GEAR | KV 缓存压缩框架 | MIT |
 
 ## 许可证说明
 
