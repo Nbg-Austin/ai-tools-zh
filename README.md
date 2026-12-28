@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **588 个工具**，分为 84 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **630 个工具**，分为 90 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -1015,6 +1015,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Keystone | 面向开发者的无头 CMS | MIT |
 | Wagtail | 基于 Django 的内容管理系统 | BSD-3-Clause |
 | Directus | 开源数据平台与无头 CMS | MSCL（源码可用） |
+
+### 85. 协作办公与云盘
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LibreOffice | 开源办公套件 | MPL-2.0 |
+| ONLYOFFICE | 在线文档协作套件 | AGPL-3.0 |
+| Nextcloud | 自托管文件同步与协作平台 | AGPL-3.0 |
+| Seafile | 企业级文件同步与共享平台 | GPL-3.0 |
+| Collabora Online | 基于 LibreOffice 的在线办公套件 | MPL-2.0 |
+| Etherpad | 实时协作编辑器 | Apache-2.0 |
+| HedgeDoc | 实时协作 Markdown 编辑器 | AGPL-3.0 |
+
+### 86. 笔记与知识库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Joplin | 开源笔记与待办应用 | AGPL-3.0 |
+| Logseq | 本地优先的知识管理工具 | AGPL-3.0 |
+| Trilium Notes | 层级笔记应用 | AGPL-3.0 |
+| Outline | 团队知识库 | BSD-3-Clause |
+| BookStack | 简单的自托管 Wiki 平台 | MIT |
+| Wiki.js | 现代 Wiki 软件 | AGPL-3.0 |
+| DokuWiki | 无需数据库的 Wiki 引擎 | GPL-2.0 |
+
+### 87. 项目管理与工单
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Redmine | 项目管理与问题跟踪工具 | GPL-2.0 |
+| OpenProject | 开源项目管理软件 | GPL-3.0 |
+| Plane | 开源项目管理工具 | AGPL-3.0 |
+| Taiga | 敏捷项目管理平台 | MPL-2.0 / AGPL-3.0 |
+| Focalboard | 开源看板项目管理工具 | MIT / AGPL-3.0 |
+| Vikunja | 自托管待办与项目管理工具 | AGPL-3.0 |
+| Leantime | 面向非项目经理的项目管理工具 | AGPL-3.0 |
+
+### 88. 密码管理与加密工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Bitwarden | 开源密码管理器 | GPL-3.0 / AGPL-3.0 |
+| KeePassXC | 跨平台密码管理器 | GPL-2.0 |
+| Vaultwarden | 轻量级 Bitwarden 兼容服务器 | AGPL-3.0 |
+| Passbolt | 团队密码管理器 | AGPL-3.0 |
+| age | 简单现代的文件加密工具 | BSD-3-Clause |
+| GnuPG | OpenPGP 加密与签名工具 | GPL-3.0 |
+| OpenSSL | TLS 与加密工具库 | Apache-2.0 |
+
+### 89. 文件传输与下载
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| aria2 | 轻量多协议下载工具 | GPL-2.0 |
+| qBittorrent | 开源 BitTorrent 客户端 | GPL-2.0 |
+| Transmission | 轻量 BitTorrent 客户端 | GPL-2.0 |
+| FileZilla | FTP 与 SFTP 客户端 | GPL-2.0 |
+| WinSCP | Windows 的 SFTP 与 FTP 客户端 | GPL-3.0 |
+| LocalSend | 跨平台局域网文件分享工具 | Apache-2.0 |
+| croc | 安全简单的文件传输工具 | MIT |
+
+### 90. 远程桌面与访问
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RustDesk | 开源远程桌面软件 | AGPL-3.0 |
+| Apache Guacamole | 无客户端远程桌面网关 | Apache-2.0 |
+| MeshCentral | 自托管远程设备管理平台 | Apache-2.0 |
+| Sunshine | 自托管游戏串流服务器 | GPL-3.0 |
+| Moonlight | 开源游戏串流客户端 | GPL-3.0 |
+| TigerVNC | 高性能 VNC 远程桌面实现 | GPL-2.0 |
+| Remmina | Linux 远程桌面客户端 | GPL-2.0 |
 
 ## 许可证说明
 
