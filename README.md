@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2100 个工具**，分为 300 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2142 个工具**，分为 306 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -3607,6 +3607,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Tango Controls | 分布式控制系统 | LGPL-3.0 |
 | EPICS | 实验物理控制系统 | EPICS |
 | Bluesky (NSLS-II) | 实验数据采集框架 | BSD-3-Clause |
+
+### 301. 色谱分析
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenChrom | 色谱数据分析软件 | EPL-1.0 |
+| chromConverter | 色谱数据格式转换包 | MIT |
+| eRah | 气相色谱质谱分析包 | GPL-3.0 |
+| TargetSearch | 气相色谱质谱靶向分析包 | GPL-3.0 |
+| ADAP | 色谱质谱峰检测工具 | MIT |
+| Chromeleon | 色谱数据系统 | 源码可用 |
+| Empower | 色谱数据软件 | 源码可用 |
+
+### 302. 测序数据质控
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| FastQC | 测序数据质量评估工具 | GPL-3.0 |
+| MultiQC | 生物信息报告聚合工具 | GPL-3.0 |
+| fastp | 测序数据预处理工具 | MIT |
+| Trim Galore | 测序接头修剪工具 | GPL-3.0 |
+| Cutadapt | 测序接头去除工具 | MIT |
+| Trimmomatic | 测序数据修剪工具 | GPL-3.0 |
+| Qualimap | 比对数据质量评估工具 | GPL-3.0 |
+
+### 303. 转录组定量
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| RSEM | 转录本丰度估计工具 | GPL-3.0 |
+| HTSeq | 高通量测序计数框架 | GPL-3.0 |
+| featureCounts | 基因读段计数工具 | GPL-3.0 |
+| StringTie | 转录本组装与定量工具 | MIT |
+| Cufflinks | 转录本组装工具 | BSL-1.0 |
+| Sailfish | 转录本定量工具 | GPL-3.0 |
+| tximport | 转录本定量导入包 | Artistic-2.0 |
+
+### 304. 蛋白质结构可视化
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PyMOL | 分子结构可视化软件 | 源码可用 |
+| ChimeraX | 分子结构可视化软件 | 源码可用 |
+| Mol* | 网页分子查看器 | MIT |
+| NGL Viewer | 网页分子查看器 | MIT |
+| Jmol | 分子结构查看器 | LGPL-2.0 |
+| RasMol | 分子图形查看器 | GPL-2.0 |
+| Coot | 大分子模型构建软件 | GPL-3.0 |
+
+### 305. 分子对接补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| smina | 分子对接与打分工具 | Apache-2.0 |
+| QuickVina | 快速分子对接工具 | Apache-2.0 |
+| rDock | 分子对接程序 | LGPL-3.0 |
+| PLANTS | 分子对接软件 | 源码可用 |
+| GOLD | 分子对接软件 | 源码可用 |
+| Glide | 分子对接软件 | 源码可用 |
+| MOE | 分子建模环境 | 源码可用 |
+
+### 306. 生物图像分析补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ImageJ | 生物图像处理软件 | Public Domain |
+| Icy | 生物图像分析平台 | GPL-3.0 |
+| BioImageXD | 生物图像可视化软件 | GPL-2.0 |
+| TrackMate | 细胞追踪插件 | GPL-3.0 |
+| Mastodon (Fiji) | 大规模细胞追踪框架 | BSD-3-Clause |
+| CellProfiler Analyst | 细胞表型分析工具 | BSD-3-Clause |
+| QuPath Image Analysis | 病理图像分析扩展 | GPL-3.0 |
 
 ## 许可证说明
 
