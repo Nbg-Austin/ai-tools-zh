@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3948 个工具**，分为 564 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3990 个工具**，分为 570 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -6775,6 +6775,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Multi-Task Learning | 多任务学习方法 | MIT |
 | Zero-Shot Learning | 零样本学习方法 | MIT |
 | Few-Shot Learning | 少样本学习方法 | MIT |
+
+### 565. 强化学习算法补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| SAC | 软演员评论家算法 | MIT |
+| TD3 | 双延迟确定性策略梯度 | MIT |
+| DDPG | 深度确定性策略梯度 | MIT |
+| TRPO | 信赖域策略优化 | MIT |
+| A2C | 优势演员评论家 | MIT |
+| DQN | 深度 Q 网络 | MIT |
+| Rainbow | Rainbow 强化学习 | MIT |
+
+### 566. 模仿学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Behavioral Cloning | 行为克隆方法 | MIT |
+| DAgger | 数据集聚合模仿学习 | MIT |
+| GAIL | 生成对抗模仿学习 | MIT |
+| AIRL | 对抗逆强化学习 | MIT |
+| Inverse Reinforcement Learning | 逆强化学习方法 | MIT |
+| Inverse Dynamics Model | 逆动力学模型 | MIT |
+| BCO | 行为克隆观察学习 | MIT |
+
+### 567. 离线强化学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CQL | 保守 Q 学习 | MIT |
+| IQL | 隐式 Q 学习 | MIT |
+| BCQ | 批量约束 Q 学习 | MIT |
+| BEAR | 批量误差减少方法 | MIT |
+| TD3+BC | TD3 行为克隆正则 | MIT |
+| Decision Transformer | 决策变换器 | MIT |
+| RvS | 通过监督的强化学习 | MIT |
+
+### 568. 多智能体强化学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MADDPG | 多智能体确定性策略梯度 | MIT |
+| QMIX | 单调价值分解方法 | MIT |
+| MAPPO | 多智能体近端策略优化 | MIT |
+| VDN | 价值分解网络 | MIT |
+| COMA | 反事实多智能体梯度 | MIT |
+| QTRAN | Q 值变换方法 | MIT |
+| MAAC | 多智能体演员注意力评论家 | MIT |
+
+### 569. 层次强化学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Options Framework | 选项框架层次强化学习 | MIT |
+| FeUdal Networks | 封建网络层次学习 | MIT |
+| HIRO | 数据高效层次强化学习 | MIT |
+| HAC | 层次演员评论家 | MIT |
+| Director | 导演层次智能体 | MIT |
+| DIAYN | 多样性即所需技能 | MIT |
+| VIC | 变分内在控制 | MIT |
+
+### 570. 模型强化学习方法
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MBPO | 基于模型的策略优化 | MIT |
+| PETS | 概率集成轨迹采样 | MIT |
+| PlaNet | 深度规划网络 | MIT |
+| MuZero | 无模型规划智能体 | MIT |
+| AlphaZero | 通用棋类智能体 | MIT |
+| EfficientZero | 高效模型强化学习 | MIT |
+| TD-MPC | 时序差分模型预测控制 | MIT |
 
 ## 许可证说明
 
