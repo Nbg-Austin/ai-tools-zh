@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1386 个工具**，分为 198 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1428 个工具**，分为 204 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2383,6 +2383,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | ZincSearch | 轻量搜索引擎 | Apache-2.0 |
 | ParadeDB | PostgreSQL 搜索扩展 | AGPL-3.0 |
 | Xapian | 开源搜索库 | GPL-2.0 |
+
+### 199. 云原生网络与服务网格补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Cilium | eBPF 网络与安全平台 | Apache-2.0 |
+| Calico | 容器网络与安全 | Apache-2.0 |
+| Flannel | Kubernetes 网络插件 | Apache-2.0 |
+| Weave Net | 容器网络插件 | Apache-2.0 |
+| Kuma | 服务网格控制平面 | Apache-2.0 |
+| Open Service Mesh | 轻量服务网格 | MIT |
+| Antrea | Kubernetes 网络插件 | Apache-2.0 |
+
+### 200. 云原生存储
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Longhorn | Kubernetes 分布式存储 | Apache-2.0 |
+| Rook | Kubernetes 存储编排 | Apache-2.0 |
+| OpenEBS | Kubernetes 存储平台 | Apache-2.0 |
+| LINSTOR | 软件定义存储管理 | GPL-3.0 |
+| Mayastor | Kubernetes 存储引擎 | Apache-2.0 |
+| TopoLVM | Kubernetes 本地存储插件 | Apache-2.0 |
+| Piraeus Datastore | Kubernetes 存储平台 | Apache-2.0 |
+
+### 201. GitOps 与渐进交付
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Flux | GitOps 持续交付工具 | Apache-2.0 |
+| Argo Rollouts | 渐进式交付控制器 | Apache-2.0 |
+| Flagger | 渐进式交付工具 | Apache-2.0 |
+| Keptn | 云原生应用生命周期管理 | Apache-2.0 |
+| Kargo | 持续交付编排工具 | Apache-2.0 |
+| Kratix | 平台工程框架 | Apache-2.0 |
+| werf | GitOps 交付工具 | Apache-2.0 |
+
+### 202. 混沌工程与韧性测试
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Chaos Mesh | Kubernetes 混沌工程平台 | Apache-2.0 |
+| LitmusChaos | 云原生混沌工程平台 | Apache-2.0 |
+| Chaos Toolkit | 混沌工程实验工具 | Apache-2.0 |
+| Toxiproxy | 网络故障模拟代理 | MIT |
+| Pumba | 容器混沌测试工具 | MIT |
+| PowerfulSeal | Kubernetes 混沌测试 | Apache-2.0 |
+| ChaosBlade | 混沌工程实验工具 | Apache-2.0 |
+
+### 203. 云成本与资源管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OpenCost | Kubernetes 成本监控 | Apache-2.0 |
+| Infracost | 基础设施成本估算 | Apache-2.0 |
+| Cloud Custodian | 云资源治理引擎 | Apache-2.0 |
+| Komiser | 云资源管理工具 | Elastic License 2.0（源码可用） |
+| Steampipe | 云资源 SQL 查询工具 | AGPL-3.0 |
+| CloudQuery | 云资产数据平台 | MPL-2.0 |
+| OpenInfraQuote | 基础设施成本估算 | Apache-2.0 |
+
+### 204. 内部开发者平台
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Backstage | 开发者门户平台 | Apache-2.0 |
+| KubeVela | 应用交付平台 | Apache-2.0 |
+| Score | 工作负载规约工具 | Apache-2.0 |
+| Radius | 云原生应用平台 | Apache-2.0 |
+| idpbuilder | 内部开发者平台构建工具 | Apache-2.0 |
+| Scaffolder | Backstage 脚手架插件 | Apache-2.0 |
+| Mia-Platform | 内部开发者平台 | Apache-2.0 |
 
 ## 许可证说明
 
