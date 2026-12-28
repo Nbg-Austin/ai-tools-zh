@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3360 个工具**，分为 480 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3402 个工具**，分为 486 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5767,6 +5767,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | RingMo | 遥感基础模型 | 源码可用 |
 | DOFA | 遥感基础模型 | MIT |
 | RemoteCLIP | 遥感图文模型 | MIT |
+
+### 481. 音频分类模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| AST | 音频分类 Transformer | MIT |
+| BEATs | 音频预训练模型 | MIT |
+| PaSST | 音频分类 Transformer | MIT |
+| HTS-AT | 音频分类 Transformer | MIT |
+| AudioMAE | 音频掩码自编码器 | MIT |
+| SSAST | 音频自监督模型 | MIT |
+| CED | 音频分类模型 | MIT |
+
+### 482. 说话人识别模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ECAPA-TDNN | 说话人识别模型 | Apache-2.0 |
+| x-vector | 说话人嵌入模型 | Apache-2.0 |
+| CAM++ | 说话人识别模型 | Apache-2.0 |
+| ERes2Net | 说话人识别模型 | Apache-2.0 |
+| TitaNet | 说话人识别模型 | 源码可用 |
+| WeSpeaker | 说话人识别工具 | Apache-2.0 |
+| ResNetSE | 说话人识别模型 | MIT |
+
+### 483. 语音情感与副语言工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| emotion2vec | 语音情感表征模型 | 源码可用 |
+| EmoBox | 语音情感识别工具 | MIT |
+| EmoNet | 情感识别模型 | MIT |
+| openSMILE | 副语言特征提取工具 | 源码可用 |
+| audeering wav2vec2 | 语音情感模型 | 源码可用 |
+| SER-FIQ | 语音情感质量评估 | MIT |
+| VoxProfile | 语音副语言分析模型 | MIT |
+
+### 484. 自监督语音表征模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WavLM | 语音预训练模型 | MIT |
+| data2vec | 自监督表征模型 | MIT |
+| BEST-RQ | 语音预训练方法 | Apache-2.0 |
+| Mockingjay | 语音表征模型 | MIT |
+| TERA | 语音表征模型 | MIT |
+| DeCoAR | 语音表征模型 | MIT |
+| APC | 语音表征模型 | MIT |
+
+### 485. 音乐理解模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| MERT | 音乐预训练模型 | MIT |
+| Music2Latent | 音乐表征模型 | MIT |
+| Jukebox | 音乐生成模型 | 源码可用 |
+| MusicFM | 音乐基础模型 | MIT |
+| CLAP | 音频文本对比模型 | MIT |
+| MuQ | 音乐表征模型 | MIT |
+| MARBLE | 音乐理解基准 | MIT |
+
+### 486. 环境声与事件检测
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| PANNs | 音频模式识别模型 | MIT |
+| YAMNet | 音频事件分类模型 | Apache-2.0 |
+| VGGish | 音频嵌入模型 | Apache-2.0 |
+| DESED Toolkit | 声音事件检测工具 | MIT |
+| DCASE Utilities | 声音事件检测工具 | MIT |
+| SEDNet | 声音事件检测模型 | MIT |
+| HEAR | 音频表征评测基准 | MIT |
 
 ## 许可证说明
 
