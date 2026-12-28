@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **2772 个工具**，分为 396 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **2814 个工具**，分为 402 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -4759,6 +4759,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Recogito | 数字人文地理标注平台 | Apache-2.0 |
 | nodegoat | 数字人文数据管理平台 | GPL-3.0 |
 | Transkribus | 历史文献转录平台 | 源码可用 |
+
+### 397. 语言资源与语料库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Universal Dependencies | 多语言依存句法树库 | CC BY-SA 4.0 |
+| Penn Treebank | 英语句法树库 | 源码可用 |
+| British National Corpus | 英国国家语料库 | 源码可用 |
+| Corpus of Contemporary American English | 当代美国英语语料库 | 源码可用 |
+| OpenSubtitles | 电影字幕平行语料库 | CC BY 4.0 |
+| Tatoeba | 多语言例句数据库 | CC BY 2.0 |
+| Leipzig Corpora Collection | 莱比锡语料库集 | CC BY 4.0 |
+
+### 398. 词典与词汇资源
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| WordNet | 英语词汇语义网络 | CC BY 4.0 |
+| FrameNet | 框架语义词汇资源 | CC BY 4.0 |
+| ConceptNet | 常识知识图谱 | CC BY-SA 4.0 |
+| BabelNet | 多语言语义网络 | CC BY-NC-SA 4.0 |
+| Wiktionary | 多语言维基词典 | CC BY-SA 4.0 |
+| Open Multilingual Wordnet | 开放多语言 WordNet | CC BY 4.0 |
+| VerbNet | 英语动词词汇资源 | CC BY-SA 4.0 |
+
+### 399. 语音语料与数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LibriSpeech | 英语语音识别语料库 | CC BY 4.0 |
+| Common Voice | 多语言语音数据集 | CC0-1.0 |
+| VoxCeleb | 说话人识别数据集 | CC BY 4.0 |
+| TED-LIUM | TED 演讲语音语料库 | CC BY-NC-ND 3.0 |
+| AISHELL | 中文语音语料库 | Apache-2.0 |
+| THCHS-30 | 中文语音语料库 | 源码可用 |
+| People's Speech | 大规模英语语音数据集 | CC BY 4.0 |
+
+### 400. 计算机视觉数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ImageNet | 图像分类数据集 | 源码可用 |
+| COCO | 目标检测与分割数据集 | CC BY 4.0 |
+| Open Images | 大规模图像标注数据集 | CC BY 4.0 |
+| CIFAR-10 | 图像分类数据集 | CC BY 4.0 |
+| MNIST | 手写数字数据集 | CC BY-SA 3.0 |
+| Kinetics | 人体动作视频数据集 | CC BY 4.0 |
+| Something-Something | 人与物体交互视频数据集 | 源码可用 |
+
+### 401. 自然语言处理数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GLUE | 自然语言理解基准 | CC BY 4.0 |
+| SuperGLUE | 自然语言理解基准 | CC BY 4.0 |
+| SQuAD | 阅读理解问答数据集 | CC BY-SA 4.0 |
+| Natural Questions | 自然问题问答数据集 | CC BY-SA 3.0 |
+| HotpotQA | 多跳问答数据集 | CC BY-SA 4.0 |
+| MMLU | 多任务语言理解基准 | MIT |
+| GSM8K | 小学数学推理数据集 | MIT |
+
+### 402. 多模态数据集
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LAION-5B | 图文对数据集 | CC BY 4.0 |
+| Conceptual Captions | 图文描述数据集 | CC BY 4.0 |
+| Flickr30k | 图像描述数据集 | 源码可用 |
+| MSR-VTT | 视频描述数据集 | 源码可用 |
+| VATEX | 视频描述数据集 | CC BY 4.0 |
+| AudioCaps | 音频描述数据集 | CC BY 4.0 |
+| Clotho | 音频描述数据集 | CC BY 4.0 |
 
 ## 许可证说明
 
