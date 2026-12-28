@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **1260 个工具**，分为 180 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **1302 个工具**，分为 186 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -2167,6 +2167,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Wake | Solidity 开发与测试框架 | ISC |
 | Solhint | Solidity 代码规范检查 | MIT |
 | Manticore | 符号执行工具 | AGPL-3.0 |
+
+### 181. 3D 打印与制造工具
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| OctoPrint | 3D 打印机 Web 控制 | AGPL-3.0 |
+| Klipper | 3D 打印机固件 | GPL-3.0 |
+| PrusaSlicer | 3D 打印切片软件 | AGPL-3.0 |
+| UltiMaker Cura | 3D 打印切片软件 | LGPL-3.0 |
+| OrcaSlicer | 3D 打印切片软件 | AGPL-3.0 |
+| Marlin | 3D 打印机固件 | GPL-3.0 |
+| Slic3r | 3D 打印切片软件 | AGPL-3.0 |
+
+### 182. 无人机与飞行控制
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ArduPilot | 自动驾驶仪软件 | GPL-3.0 |
+| PX4 Autopilot | 飞行控制软件 | BSD-3-Clause |
+| Betaflight | 穿越机飞行控制固件 | GPL-3.0 |
+| INAV | 飞行控制固件 | GPL-3.0 |
+| QGroundControl | 无人机地面站 | Apache-2.0 |
+| MAVLink | 无人机通信协议库 | MIT |
+| DroneKit | 无人机开发工具包 | Apache-2.0 |
+
+### 183. 车辆与车载系统
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| openpilot | 驾驶辅助系统 | MIT |
+| Automotive Grade Linux | 车载 Linux 平台 | GPL-2.0 |
+| OVMS | 车辆监控系统 | MIT |
+| SavvyCAN | CAN 总线分析工具 | MIT |
+| cantools | CAN 数据库工具 | MIT |
+| Open Vehicle Monitoring System | 电动车监控 | MIT |
+| Eclipse Kuksa | 车辆信号抽象平台 | Apache-2.0 |
+
+### 184. 零售收银与库存
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Open Source POS | 销售时点系统 | MIT |
+| uniCenta oPOS | 销售时点系统 | GPL-3.0 |
+| Floreant POS | 餐厅销售时点系统 | GPL-3.0 |
+| PartKeepr | 电子元件库存管理 | GPL-3.0 |
+| InvenTree | 库存管理系统 | MIT |
+| Snipe-IT | 资产管理软件 | AGPL-3.0 |
+| HomeBox | 家庭物品库存管理 | AGPL-3.0 |
+
+### 185. 图书馆与档案管理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Koha | 图书馆集成系统 | GPL-3.0 |
+| Evergreen | 图书馆系统 | GPL-2.0 |
+| ArchivesSpace | 档案信息管理 | ECL-2.0 |
+| AtoM | 档案描述软件 | AGPL-3.0 |
+| Archivematica | 数字保存系统 | AGPL-3.0 |
+| Omeka | 数字收藏发布平台 | GPL-3.0 |
+| CollectiveAccess | 收藏品管理软件 | GPL-3.0 |
+
+### 186. 博物馆与文化遗产
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Arches | 文化遗产数据平台 | AGPL-3.0 |
+| CollectionSpace | 博物馆收藏管理 | ECL-2.0 |
+| Tainacan | 数字收藏平台 | GPL-3.0 |
+| Mukurtu CMS | 原住民文化遗产平台 | GPL-3.0 |
+| Islandora | 数字仓储框架 | GPL-3.0 |
+| Hyrax | 数字仓储应用 | Apache-2.0 |
+| DSpace | 机构知识库系统 | BSD-3-Clause |
 
 ## 许可证说明
 
