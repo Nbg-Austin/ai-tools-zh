@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3192 个工具**，分为 456 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3234 个工具**，分为 462 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5479,6 +5479,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | Nomic Embed | 开放嵌入模型 | Apache-2.0 |
 | Voyage AI Embeddings | 嵌入模型服务 | 源码可用 |
 | Cohere Embed | 嵌入模型服务 | 源码可用 |
+
+### 457. 语音合成模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| VITS | 端到端语音合成模型 | MIT |
+| FastSpeech 2 | 快速语音合成模型 | MIT |
+| Tacotron 2 | 神经语音合成模型 | MIT |
+| Glow-TTS | 流式语音合成模型 | MIT |
+| Matcha-TTS | 流匹配语音合成模型 | MIT |
+| StyleTTS 2 | 风格语音合成模型 | MIT |
+| XTTS | 多语言语音克隆模型 | 源码可用 |
+
+### 458. 视觉基础模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DINOv2 | 自监督视觉特征模型 | Apache-2.0 |
+| CLIP | 图文对比学习模型 | MIT |
+| SigLIP | 图文对比学习模型 | Apache-2.0 |
+| EVA | 视觉基础模型 | MIT |
+| BEiT | 视觉预训练模型 | MIT |
+| MAE | 掩码自编码器视觉模型 | MIT |
+| iBOT | 视觉自监督模型 | MIT |
+
+### 459. 多模态模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| LLaVA-NeXT | 多模态大模型 | Apache-2.0 |
+| MiniCPM-V | 端侧多模态模型 | Apache-2.0 |
+| CogVLM | 多模态理解模型 | 源码可用 |
+| Idefics | 多模态大模型 | Apache-2.0 |
+| PaliGemma | 视觉语言模型 | Gemma 许可证 |
+| Pixtral | 多模态大模型 | Apache-2.0 |
+| Molmo | 多模态大模型 | Apache-2.0 |
+
+### 460. 代码模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CodeGen | 代码生成大模型 | MIT |
+| SantaCoder | 代码生成大模型 | OpenRAIL |
+| CodeT5 | 代码生成大模型 | BSD-3-Clause |
+| InCoder | 代码生成大模型 | MIT |
+| CodeGemma | 代码生成大模型 | Gemma 许可证 |
+| Stable Code | 代码生成大模型 | 源码可用 |
+| PolyCoder | 代码生成大模型 | MIT |
+
+### 461. 推理模型补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| DeepSeek-R1 | 推理大模型 | MIT |
+| QwQ-32B | 推理大模型 | Apache-2.0 |
+| Sky-T1 | 推理大模型 | Apache-2.0 |
+| OpenThinker | 推理大模型 | Apache-2.0 |
+| Bespoke-Stratos | 推理大模型 | Apache-2.0 |
+| s1 | 推理大模型 | Apache-2.0 |
+| LIMO | 推理大模型 | MIT |
+
+### 462. 小语言模型
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Phi-4 | 小语言模型 | MIT |
+| Gemma 3 | 小语言模型 | Gemma 许可证 |
+| SmolLM | 小语言模型 | Apache-2.0 |
+| TinyLlama | 小语言模型 | Apache-2.0 |
+| StableLM | 小语言模型 | Apache-2.0 |
+| OpenELM | 小语言模型 | Apple 源码许可证 |
+| Llama 3.2 | 小语言模型 | Llama Community License |
 
 ## 许可证说明
 
