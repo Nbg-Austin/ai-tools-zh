@@ -2,7 +2,7 @@
 
 AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具，帮助中文开发者快速选型。每个工具标注上游许可证；具体条款以各项目仓库中的 LICENSE 文件为准，商用前请务必复核。
 
-> 本清单共收录 **3066 个工具**，分为 438 个分类，每类 7 个。更新于 2026-12-28。
+> 本清单共收录 **3108 个工具**，分为 444 个分类，每类 7 个。更新于 2026-12-28。
 
 ## 工具分类
 
@@ -5263,6 +5263,78 @@ AI 开源工具中文精选：按使用场景分类整理常用开源 AI 工具�
 | XNNPACK | 神经网络推理库 | BSD-3-Clause |
 | QNNPACK | 量化推理库 | BSD-2-Clause |
 | Arm NN | 边缘推理引擎 | MIT |
+
+### 439. 移动端推理补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| ONNX Runtime Mobile | 移动端推理引擎 | MIT |
+| Paddle Lite | 移动端推理引擎 | Apache-2.0 |
+| TFLite Micro | 微控制器推理框架 | Apache-2.0 |
+| Arm Ethos-U | 边缘 AI 处理器软件 | Apache-2.0 |
+| Snapdragon SNPE | 高通神经处理引擎 | 源码可用 |
+| ML Kit | 移动端机器学习工具包 | 源码可用 |
+| Apple Neural Engine Tools | 苹果神经引擎工具 | 源码可用 |
+
+### 440. 浏览器端推理
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| TensorFlow.js | 浏览器机器学习库 | Apache-2.0 |
+| ONNX Runtime Web | 浏览器推理引擎 | MIT |
+| Transformers.js | 浏览器模型推理库 | Apache-2.0 |
+| WebLLM | 浏览器大模型推理 | Apache-2.0 |
+| ML5.js | 浏览器机器学习库 | MIT |
+| Brain.js | JavaScript 神经网络库 | MIT |
+| ConvNetJS | JavaScript 深度学习库 | MIT |
+
+### 441. GPU 计算库
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| CUDA | GPU 并行计算平台 | 源码可用 |
+| cuDNN | GPU 深度学习库 | 源码可用 |
+| ROCm | AMD GPU 计算平台 | MIT |
+| oneAPI | 跨架构计算平台 | Apache-2.0 |
+| OpenCL | 异构并行计算标准 | Apache-2.0 |
+| SYCL | 异构计算编程模型 | Apache-2.0 |
+| Metal Performance Shaders | 苹果 GPU 计算框架 | 源码可用 |
+
+### 442. 分布式训练补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| Horovod | 分布式深度学习框架 | Apache-2.0 |
+| BytePS | 分布式训练通信框架 | Apache-2.0 |
+| Bagua | 分布式训练框架 | Apache-2.0 |
+| Alpa | 分布式训练系统 | Apache-2.0 |
+| FlexFlow | 分布式深度学习框架 | Apache-2.0 |
+| GSPMD | 分布式编译器 | Apache-2.0 |
+| Mesh TensorFlow | 分布式训练库 | Apache-2.0 |
+
+### 443. 模型格式与转换
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GGUF | 大模型文件格式 | MIT |
+| Safetensors | 模型权重文件格式 | Apache-2.0 |
+| CoreML Format | 苹果模型格式 | 源码可用 |
+| TensorFlow SavedModel | 模型保存格式 | Apache-2.0 |
+| TorchScript | PyTorch 模型格式 | BSD-3-Clause |
+| OpenVINO IR | 模型中间表示格式 | Apache-2.0 |
+| TFLite Format | 移动模型格式 | Apache-2.0 |
+
+### 444. 量化工具补充
+
+| 工具 | 用途 | 许可证 |
+| --- | --- | --- |
+| GPTQ | 大模型量化工具 | Apache-2.0 |
+| AWQ | 大模型量化工具 | MIT |
+| SpQR | 稀疏量化工具 | MIT |
+| SqueezeLLM | 大模型量化工具 | MIT |
+| OWQ | 大模型量化工具 | MIT |
+| HAWQ | 混合精度量化工具 | MIT |
+| LLM.int8 | 大模型量化工具 | MIT |
 
 ## 许可证说明
 
